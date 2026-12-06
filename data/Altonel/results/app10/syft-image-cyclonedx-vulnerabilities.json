@@ -1,0 +1,3311 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22ef6-b729-7bef-ac2e-7f68eb2dfa6b",
+  "CreatedAt": "2026-12-01T00:17:30.409786109Z",
+  "ArtifactName": "/output/syft-image-cyclonedx.json",
+  "ArtifactType": "cyclonedx",
+  "Metadata": {
+    "OS": {
+      "Family": "debian",
+      "Name": "13.8"
+    }
+  },
+  "Results": [
+    {
+      "Target": "/output/syft-image-cyclonedx.json (debian 13.8)",
+      "Class": "os-pkgs",
+      "Type": "debian",
+      "Packages": [
+        {
+          "ID": "adduser@3.152",
+          "Name": "adduser",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/adduser@3.152?arch=all\u0026distro=debian-13.8",
+            "UID": "e9826b293196310b",
+            "BOMRef": "pkg:deb/debian/adduser@3.152?arch=all\u0026distro=debian-13.8\u0026package-id=3d43575450a8f3e7"
+          },
+          "Version": "3.152",
+          "Arch": "all",
+          "SrcName": "adduser",
+          "SrcVersion": "3.152",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "passwd@1:4.17.4-2"
+          ]
+        },
+        {
+          "ID": "apt@3.0.4",
+          "Name": "apt",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/apt@3.0.4?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1cba0fdfb8eb6a61",
+            "BOMRef": "pkg:deb/debian/apt@3.0.4?arch=amd64\u0026distro=debian-13.8\u0026package-id=25ed739a26f45353"
+          },
+          "Version": "3.0.4",
+          "Arch": "amd64",
+          "SrcName": "apt",
+          "SrcVersion": "3.0.4",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "curl",
+            "Expat"
+          ],
+          "DependsOn": [
+            "adduser@3.152",
+            "base-passwd@3.6.7",
+            "debian-archive-keyring@2025.1",
+            "libapt-pkg7.0@3.0.4",
+            "libc6@2.41-12+deb13u5",
+            "libgcc-s1@14.2.0-19",
+            "libseccomp2@2.6.0-2",
+            "libssl3t64@3.5.9-1~deb13u1",
+            "libstdc++6@14.2.0-19",
+            "libsystemd0@257.13-1~deb13u1",
+            "sqv@1.3.0-3+b2"
+          ]
+        },
+        {
+          "ID": "base-files@13.8+deb13u8",
+          "Name": "base-files",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=amd64\u0026distro=debian-13.8",
+            "UID": "740b8743ceb18215",
+            "BOMRef": "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=amd64\u0026distro=debian-13.8\u0026package-id=c61c810b12862bc8"
+          },
+          "Version": "13.8+deb13u8",
+          "Arch": "amd64",
+          "SrcName": "base-files",
+          "SrcVersion": "13.8+deb13u8",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "verbatim"
+          ],
+          "DependsOn": [
+            "mawk@1.3.4.20250131-1"
+          ]
+        },
+        {
+          "ID": "base-passwd@3.6.7",
+          "Name": "base-passwd",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/base-passwd@3.6.7?arch=amd64\u0026distro=debian-13.8",
+            "UID": "e2e097b10c64d4c0",
+            "BOMRef": "pkg:deb/debian/base-passwd@3.6.7?arch=amd64\u0026distro=debian-13.8\u0026package-id=44aca50e14654da9"
+          },
+          "Version": "3.6.7",
+          "Arch": "amd64",
+          "SrcName": "base-passwd",
+          "SrcVersion": "3.6.7",
+          "Licenses": [
+            "GPL-2.0-only",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libdebconfclient0@0.280",
+            "libselinux1@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "bash@5.2.37-2+b10",
+          "Name": "bash",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/bash@5.2.37-2%2Bb10?arch=amd64\u0026distro=debian-13.8\u0026upstream=bash%405.2.37-2",
+            "UID": "dc887e4f81f51d6e",
+            "BOMRef": "pkg:deb/debian/bash@5.2.37-2%2Bb10?arch=amd64\u0026distro=debian-13.8\u0026package-id=1f08d921bacf17ec\u0026upstream=bash%405.2.37-2"
+          },
+          "Version": "5.2.37-2+b10",
+          "Arch": "amd64",
+          "SrcName": "bash",
+          "SrcVersion": "5.2.37-2+b10",
+          "Licenses": [
+            "BSD-4-Clause-UC",
+            "GFDL-1.3-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "Latex2e",
+            "GFDL-NIV-1.3",
+            "MIT-like",
+            "permissive"
+          ],
+          "DependsOn": [
+            "base-files@13.8+deb13u8",
+            "debianutils@5.23.2",
+            "libc6@2.41-12+deb13u5",
+            "libtinfo6@6.5+20250216-2"
+          ]
+        },
+        {
+          "ID": "bsdutils@1:2.41.5-0+deb13u1",
+          "Name": "bsdutils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/bsdutils@1:2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux%402.41.5-0%2Bdeb13u1",
+            "UID": "92ac05c0135f387f",
+            "BOMRef": "pkg:deb/debian/bsdutils@1%3A2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=f5152615a12aeb3d\u0026upstream=util-linux%402.41.5-0%2Bdeb13u1"
+          },
+          "Version": "1:2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "bsdutils",
+          "SrcVersion": "1:2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libsystemd0@257.13-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "ca-certificates@20250419+deb13u1",
+          "Name": "ca-certificates",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all\u0026distro=debian-13.8",
+            "UID": "58c8638d1c52e40a",
+            "BOMRef": "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all\u0026distro=debian-13.8\u0026package-id=1ee747125f437b80"
+          },
+          "Version": "20250419+deb13u1",
+          "Arch": "all",
+          "SrcName": "ca-certificates",
+          "SrcVersion": "20250419+deb13u1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "MPL-2.0"
+          ],
+          "DependsOn": [
+            "debconf@1.5.91",
+            "openssl@3.5.9-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "coreutils@9.7-3",
+          "Name": "coreutils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/coreutils@9.7-3?arch=amd64\u0026distro=debian-13.8",
+            "UID": "f1d921a6d4b80ba8",
+            "BOMRef": "pkg:deb/debian/coreutils@9.7-3?arch=amd64\u0026distro=debian-13.8\u0026package-id=2f8436d480a75c8c"
+          },
+          "Version": "9.7-3",
+          "Arch": "amd64",
+          "SrcName": "coreutils",
+          "SrcVersion": "9.7-3",
+          "Licenses": [
+            "BSD-4-Clause-UC",
+            "FSFULLR",
+            "GFDL-1.3-only",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "GFDL-NIV-1.3"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.2-2+b1",
+            "libattr1@1:2.5.2-3",
+            "libc6@2.41-12+deb13u5",
+            "libcap2@1:2.75-10+deb13u1+b3",
+            "libgmp10@2:6.3.0+dfsg-3",
+            "libselinux1@3.8.1-1",
+            "libssl3t64@3.5.9-1~deb13u1",
+            "libsystemd0@257.13-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "dash@0.5.12-12",
+          "Name": "dash",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/dash@0.5.12-12?arch=amd64\u0026distro=debian-13.8",
+            "UID": "537c23c8b3445475",
+            "BOMRef": "pkg:deb/debian/dash@0.5.12-12?arch=amd64\u0026distro=debian-13.8\u0026package-id=e919b2d690c3a4f3"
+          },
+          "Version": "0.5.12-12",
+          "Arch": "amd64",
+          "SrcName": "dash",
+          "SrcVersion": "0.5.12-12",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debianutils@5.23.2",
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "debconf@1.5.91",
+          "Name": "debconf",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/debconf@1.5.91?arch=all\u0026distro=debian-13.8",
+            "UID": "d9d55633953f54fb",
+            "BOMRef": "pkg:deb/debian/debconf@1.5.91?arch=all\u0026distro=debian-13.8\u0026package-id=0f203ecbcf805e2b"
+          },
+          "Version": "1.5.91",
+          "Arch": "all",
+          "SrcName": "debconf",
+          "SrcVersion": "1.5.91",
+          "Licenses": [
+            "BSD-2-Clause"
+          ]
+        },
+        {
+          "ID": "debian-archive-keyring@2025.1",
+          "Name": "debian-archive-keyring",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/debian-archive-keyring@2025.1?arch=all\u0026distro=debian-13.8",
+            "UID": "8d714b5cfe9b39f1",
+            "BOMRef": "pkg:deb/debian/debian-archive-keyring@2025.1?arch=all\u0026distro=debian-13.8\u0026package-id=7991e18ee6aee390"
+          },
+          "Version": "2025.1",
+          "Arch": "all",
+          "SrcName": "debian-archive-keyring",
+          "SrcVersion": "2025.1",
+          "Licenses": [
+            "sha256:8f918c0bebd1454a084698a95c09d9a03cec8453dad1fc6eab9e6427da9d33a9"
+          ]
+        },
+        {
+          "ID": "debianutils@5.23.2",
+          "Name": "debianutils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/debianutils@5.23.2?arch=amd64\u0026distro=debian-13.8",
+            "UID": "294944f6488d9d5f",
+            "BOMRef": "pkg:deb/debian/debianutils@5.23.2?arch=amd64\u0026distro=debian-13.8\u0026package-id=1a372c2eb99c9c63"
+          },
+          "Version": "5.23.2",
+          "Arch": "amd64",
+          "SrcName": "debianutils",
+          "SrcVersion": "5.23.2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "SMAIL-GPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "diffutils@1:3.10-4",
+          "Name": "diffutils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/diffutils@1:3.10-4?arch=amd64\u0026distro=debian-13.8",
+            "UID": "639b6759f7443249",
+            "BOMRef": "pkg:deb/debian/diffutils@1%3A3.10-4?arch=amd64\u0026distro=debian-13.8\u0026package-id=928a2837cd45ff34"
+          },
+          "Version": "1:3.10-4",
+          "Arch": "amd64",
+          "SrcName": "diffutils",
+          "SrcVersion": "1:3.10-4",
+          "Licenses": [
+            "FSFAP",
+            "FSFULLR",
+            "GFDL-1.3-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "X11",
+            "GFDL-NIV-1.3",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "dpkg@1.22.22",
+          "Name": "dpkg",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/dpkg@1.22.22?arch=amd64\u0026distro=debian-13.8",
+            "UID": "a2caaf50b5c0bdf9",
+            "BOMRef": "pkg:deb/debian/dpkg@1.22.22?arch=amd64\u0026distro=debian-13.8\u0026package-id=3fcb1891109bbf9a"
+          },
+          "Version": "1.22.22",
+          "Arch": "amd64",
+          "SrcName": "dpkg",
+          "SrcVersion": "1.22.22",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "public-domain-s-s-d"
+          ],
+          "DependsOn": [
+            "libbz2-1.0@1.0.8-6",
+            "libc6@2.41-12+deb13u5",
+            "liblzma5@5.8.1-1+deb13u2",
+            "libmd0@1.1.0-2+b1",
+            "libselinux1@3.8.1-1",
+            "libzstd1@1.5.7+dfsg-1",
+            "tar@1.35+dfsg-3.1",
+            "zlib1g@1:1.3.dfsg+really1.3.1-1+deb13u1"
+          ]
+        },
+        {
+          "ID": "findutils@4.10.0-3",
+          "Name": "findutils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/findutils@4.10.0-3?arch=amd64\u0026distro=debian-13.8",
+            "UID": "f00c415290d56a17",
+            "BOMRef": "pkg:deb/debian/findutils@4.10.0-3?arch=amd64\u0026distro=debian-13.8\u0026package-id=d26956c159c0ed3a"
+          },
+          "Version": "4.10.0-3",
+          "Arch": "amd64",
+          "SrcName": "findutils",
+          "SrcVersion": "4.10.0-3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "FSFAP",
+            "FSFULLR",
+            "GFDL-1.3-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "X11",
+            "GFDL-NIV-1.3+",
+            "GPL",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libselinux1@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "gcc-14-base@14.2.0-19",
+          "Name": "gcc-14-base",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/gcc-14-base@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026upstream=gcc-14",
+            "UID": "959dc2e0ae49375f",
+            "BOMRef": "pkg:deb/debian/gcc-14-base@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026package-id=8a928cc6733b8d4c\u0026upstream=gcc-14"
+          },
+          "Version": "14.2.0-19",
+          "Arch": "amd64",
+          "SrcName": "gcc-14-base",
+          "SrcVersion": "14.2.0-19",
+          "Licenses": [
+            "sha256:20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79"
+          ]
+        },
+        {
+          "ID": "grep@3.11-4",
+          "Name": "grep",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/grep@3.11-4?arch=amd64\u0026distro=debian-13.8",
+            "UID": "4080d4c489145add",
+            "BOMRef": "pkg:deb/debian/grep@3.11-4?arch=amd64\u0026distro=debian-13.8\u0026package-id=a92d218620498fb7"
+          },
+          "Version": "3.11-4",
+          "Arch": "amd64",
+          "SrcName": "grep",
+          "SrcVersion": "3.11-4",
+          "Licenses": [
+            "GPL-3.0-only",
+            "GPL-3.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libpcre2-8-0@10.46-1~deb13u3"
+          ]
+        },
+        {
+          "ID": "gzip@1.13-1+deb13u1",
+          "Name": "gzip",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/gzip@1.13-1%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "ed85b85a2ec5202d",
+            "BOMRef": "pkg:deb/debian/gzip@1.13-1%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=f18fb39e19d3dae2"
+          },
+          "Version": "1.13-1+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "gzip",
+          "SrcVersion": "1.13-1+deb13u1",
+          "Licenses": [
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "FSF-manpages",
+            "GFDL-1.3+-no-invariant",
+            "GFDL-3"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "hostname@3.25",
+          "Name": "hostname",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/hostname@3.25?arch=amd64\u0026distro=debian-13.8",
+            "UID": "72a9003d77d9591f",
+            "BOMRef": "pkg:deb/debian/hostname@3.25?arch=amd64\u0026distro=debian-13.8\u0026package-id=99de93ca9ff6e65f"
+          },
+          "Version": "3.25",
+          "Arch": "amd64",
+          "SrcName": "hostname",
+          "SrcVersion": "3.25",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "init-system-helpers@1.69~deb13u1",
+          "Name": "init-system-helpers",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/init-system-helpers@1.69~deb13u1?arch=all\u0026distro=debian-13.8",
+            "UID": "8b53e49613c5a034",
+            "BOMRef": "pkg:deb/debian/init-system-helpers@1.69~deb13u1?arch=all\u0026distro=debian-13.8\u0026package-id=40e23b20a464282c"
+          },
+          "Version": "1.69~deb13u1",
+          "Arch": "all",
+          "SrcName": "init-system-helpers",
+          "SrcVersion": "1.69~deb13u1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ]
+        },
+        {
+          "ID": "libacl1@2.3.2-2+b1",
+          "Name": "libacl1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libacl1@2.3.2-2%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026upstream=acl%402.3.2-2",
+            "UID": "f8eb233be8004c6e",
+            "BOMRef": "pkg:deb/debian/libacl1@2.3.2-2%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026package-id=0af6f2d3417a318d\u0026upstream=acl%402.3.2-2"
+          },
+          "Version": "2.3.2-2+b1",
+          "Arch": "amd64",
+          "SrcName": "libacl1",
+          "SrcVersion": "2.3.2-2+b1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libapt-pkg7.0@3.0.4",
+          "Name": "libapt-pkg7.0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libapt-pkg7.0@3.0.4?arch=amd64\u0026distro=debian-13.8\u0026upstream=apt",
+            "UID": "61bb1bf03040a753",
+            "BOMRef": "pkg:deb/debian/libapt-pkg7.0@3.0.4?arch=amd64\u0026distro=debian-13.8\u0026package-id=8293f5cbaba130a5\u0026upstream=apt"
+          },
+          "Version": "3.0.4",
+          "Arch": "amd64",
+          "SrcName": "libapt-pkg7.0",
+          "SrcVersion": "3.0.4",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "curl",
+            "Expat"
+          ],
+          "DependsOn": [
+            "libbz2-1.0@1.0.8-6",
+            "libc6@2.41-12+deb13u5",
+            "libgcc-s1@14.2.0-19",
+            "liblz4-1@1.10.0-4",
+            "liblzma5@5.8.1-1+deb13u2",
+            "libssl3t64@3.5.9-1~deb13u1",
+            "libstdc++6@14.2.0-19",
+            "libsystemd0@257.13-1~deb13u1",
+            "libudev1@257.13-1~deb13u1",
+            "libxxhash0@0.8.3-2",
+            "libzstd1@1.5.7+dfsg-1",
+            "zlib1g@1:1.3.dfsg+really1.3.1-1+deb13u1"
+          ]
+        },
+        {
+          "ID": "libattr1@1:2.5.2-3",
+          "Name": "libattr1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libattr1@1:2.5.2-3?arch=amd64\u0026distro=debian-13.8\u0026upstream=attr",
+            "UID": "70c25673dd7972ef",
+            "BOMRef": "pkg:deb/debian/libattr1@1%3A2.5.2-3?arch=amd64\u0026distro=debian-13.8\u0026package-id=6f2066ac1c2128fd\u0026upstream=attr"
+          },
+          "Version": "1:2.5.2-3",
+          "Arch": "amd64",
+          "SrcName": "libattr1",
+          "SrcVersion": "1:2.5.2-3",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libaudit-common@1:4.0.2-2+deb13u1",
+          "Name": "libaudit-common",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libaudit-common@1:4.0.2-2%2Bdeb13u1?arch=all\u0026distro=debian-13.8\u0026upstream=audit",
+            "UID": "cf3e205d46d0c226",
+            "BOMRef": "pkg:deb/debian/libaudit-common@1%3A4.0.2-2%2Bdeb13u1?arch=all\u0026distro=debian-13.8\u0026package-id=aa068f3c5068edb0\u0026upstream=audit"
+          },
+          "Version": "1:4.0.2-2+deb13u1",
+          "Arch": "all",
+          "SrcName": "libaudit-common",
+          "SrcVersion": "1:4.0.2-2+deb13u1",
+          "Licenses": [
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ]
+        },
+        {
+          "ID": "libaudit1@1:4.0.2-2+deb13u1",
+          "Name": "libaudit1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libaudit1@1:4.0.2-2%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=audit",
+            "UID": "f54c1f78ecdb8ed3",
+            "BOMRef": "pkg:deb/debian/libaudit1@1%3A4.0.2-2%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=a7a836685570653d\u0026upstream=audit"
+          },
+          "Version": "1:4.0.2-2+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libaudit1",
+          "SrcVersion": "1:4.0.2-2+deb13u1",
+          "Licenses": [
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libaudit-common@1:4.0.2-2+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libcap-ng0@0.8.5-4+b1"
+          ]
+        },
+        {
+          "ID": "libblkid1@2.41.5-0+deb13u1",
+          "Name": "libblkid1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libblkid1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "503223d88b3b0436",
+            "BOMRef": "pkg:deb/debian/libblkid1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=5c8cb5d5c2e5df78\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libblkid1",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libbsd0@0.12.2-2",
+          "Name": "libbsd0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libbsd0@0.12.2-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=libbsd",
+            "UID": "86f5d16810055f3d",
+            "BOMRef": "pkg:deb/debian/libbsd0@0.12.2-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=5421a64a3af7445b\u0026upstream=libbsd"
+          },
+          "Version": "0.12.2-2",
+          "Arch": "amd64",
+          "SrcName": "libbsd0",
+          "SrcVersion": "0.12.2-2",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "Beerware",
+            "ISC",
+            "BSD-2-clause-author",
+            "BSD-2-clause-verbatim",
+            "BSD-3-clause-John-Birrell",
+            "BSD-3-clause-Regents",
+            "BSD-3-clause-author",
+            "BSD-5-clause-Peter-Wemm",
+            "Expat",
+            "ISC-Original",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libmd0@1.1.0-2+b1"
+          ]
+        },
+        {
+          "ID": "libbz2-1.0@1.0.8-6",
+          "Name": "libbz2-1.0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libbz2-1.0@1.0.8-6?arch=amd64\u0026distro=debian-13.8\u0026upstream=bzip2",
+            "UID": "1346ee0e1102edc9",
+            "BOMRef": "pkg:deb/debian/libbz2-1.0@1.0.8-6?arch=amd64\u0026distro=debian-13.8\u0026package-id=6004b03bf692a003\u0026upstream=bzip2"
+          },
+          "Version": "1.0.8-6",
+          "Arch": "amd64",
+          "SrcName": "libbz2-1.0",
+          "SrcVersion": "1.0.8-6",
+          "Licenses": [
+            "GPL-2.0-only",
+            "BSD-variant"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libc-bin@2.41-12+deb13u5",
+          "Name": "libc-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u5?arch=amd64\u0026distro=debian-13.8\u0026upstream=glibc",
+            "UID": "1fb7a8d6606f1a4f",
+            "BOMRef": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u5?arch=amd64\u0026distro=debian-13.8\u0026package-id=ef8bd252c6bbd782\u0026upstream=glibc"
+          },
+          "Version": "2.41-12+deb13u5",
+          "Arch": "amd64",
+          "SrcName": "libc-bin",
+          "SrcVersion": "2.41-12+deb13u5",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSL-1.0",
+            "FSFAP",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "SunPro",
+            "Unicode-DFS-2016",
+            "BSD-3-clause-Berkeley",
+            "BSD-3-clause-Carnegie",
+            "BSD-3-clause-Oracle",
+            "BSD-3-clause-WIDE",
+            "BSD-like-Spencer",
+            "CORE-MATH",
+            "Carnegie",
+            "DEC",
+            "GPL-2+-with-link-exception",
+            "IBM",
+            "Inner-Net",
+            "LGPL-2.1+-with-link-exception",
+            "MIT-like-Lord",
+            "PCRE",
+            "Univ-Coimbra",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libc6@2.41-12+deb13u5",
+          "Name": "libc6",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u5?arch=amd64\u0026distro=debian-13.8\u0026upstream=glibc",
+            "UID": "3ab6d6090a86f35",
+            "BOMRef": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u5?arch=amd64\u0026distro=debian-13.8\u0026package-id=f079e1686377390c\u0026upstream=glibc"
+          },
+          "Version": "2.41-12+deb13u5",
+          "Arch": "amd64",
+          "SrcName": "libc6",
+          "SrcVersion": "2.41-12+deb13u5",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSL-1.0",
+            "FSFAP",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "SunPro",
+            "Unicode-DFS-2016",
+            "BSD-3-clause-Berkeley",
+            "BSD-3-clause-Carnegie",
+            "BSD-3-clause-Oracle",
+            "BSD-3-clause-WIDE",
+            "BSD-like-Spencer",
+            "CORE-MATH",
+            "Carnegie",
+            "DEC",
+            "GPL-2+-with-link-exception",
+            "IBM",
+            "Inner-Net",
+            "LGPL-2.1+-with-link-exception",
+            "MIT-like-Lord",
+            "PCRE",
+            "Univ-Coimbra",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libgcc-s1@14.2.0-19"
+          ]
+        },
+        {
+          "ID": "libcap-ng0@0.8.5-4+b1",
+          "Name": "libcap-ng0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libcap-ng0@0.8.5-4%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libcap-ng%400.8.5-4",
+            "UID": "7ccd1082adfa0b10",
+            "BOMRef": "pkg:deb/debian/libcap-ng0@0.8.5-4%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026package-id=b41a5e7ee674f97b\u0026upstream=libcap-ng%400.8.5-4"
+          },
+          "Version": "0.8.5-4+b1",
+          "Arch": "amd64",
+          "SrcName": "libcap-ng0",
+          "SrcVersion": "0.8.5-4+b1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libcap2@1:2.75-10+deb13u1+b3",
+          "Name": "libcap2",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libcap2@1:2.75-10%2Bdeb13u1%2Bb3?arch=amd64\u0026distro=debian-13.8\u0026upstream=libcap2%401:2.75-10%2Bdeb13u1",
+            "UID": "20b165e104be28e",
+            "BOMRef": "pkg:deb/debian/libcap2@1%3A2.75-10%2Bdeb13u1%2Bb3?arch=amd64\u0026distro=debian-13.8\u0026package-id=08a0ca3e69a0afe7\u0026upstream=libcap2%401%3A2.75-10%2Bdeb13u1"
+          },
+          "Version": "1:2.75-10+deb13u1+b3",
+          "Arch": "amd64",
+          "SrcName": "libcap2",
+          "SrcVersion": "1:2.75-10+deb13u1+b3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libcrypt1@1:4.4.38-1",
+          "Name": "libcrypt1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libcrypt1@1:4.4.38-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libxcrypt",
+            "UID": "b1570461d1602178",
+            "BOMRef": "pkg:deb/debian/libcrypt1@1%3A4.4.38-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=757587ed7bd452da\u0026upstream=libxcrypt"
+          },
+          "Version": "1:4.4.38-1",
+          "Arch": "amd64",
+          "SrcName": "libcrypt1",
+          "SrcVersion": "1:4.4.38-1",
+          "Licenses": [
+            "sha256:5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libdb5.3t64@5.3.28+dfsg2-9",
+          "Name": "libdb5.3t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libdb5.3t64@5.3.28%2Bdfsg2-9?arch=amd64\u0026distro=debian-13.8\u0026upstream=db5.3",
+            "UID": "440a7b5454e9556d",
+            "BOMRef": "pkg:deb/debian/libdb5.3t64@5.3.28%2Bdfsg2-9?arch=amd64\u0026distro=debian-13.8\u0026package-id=691cff16cd9ac9e6\u0026upstream=db5.3"
+          },
+          "Version": "5.3.28+dfsg2-9",
+          "Arch": "amd64",
+          "SrcName": "libdb5.3t64",
+          "SrcVersion": "5.3.28+dfsg2-9",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-3.0-only",
+            "MS-PL",
+            "Sleepycat",
+            "X11",
+            "Zlib",
+            "Artistic",
+            "BSD-3-clause-fjord",
+            "GPL",
+            "MIT-old",
+            "TCL-like"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libdebconfclient0@0.280",
+          "Name": "libdebconfclient0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libdebconfclient0@0.280?arch=amd64\u0026distro=debian-13.8\u0026upstream=cdebconf",
+            "UID": "dbcdca69d494153e",
+            "BOMRef": "pkg:deb/debian/libdebconfclient0@0.280?arch=amd64\u0026distro=debian-13.8\u0026package-id=58dd2cc5f3eff2c7\u0026upstream=cdebconf"
+          },
+          "Version": "0.280",
+          "Arch": "amd64",
+          "SrcName": "libdebconfclient0",
+          "SrcVersion": "0.280",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libffi8@3.4.8-2",
+          "Name": "libffi8",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libffi8@3.4.8-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=libffi",
+            "UID": "fc043b8740139e2",
+            "BOMRef": "pkg:deb/debian/libffi8@3.4.8-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=f169b5e0007ecadc\u0026upstream=libffi"
+          },
+          "Version": "3.4.8-2",
+          "Arch": "amd64",
+          "SrcName": "libffi8",
+          "SrcVersion": "3.4.8-2",
+          "Licenses": [
+            "GPL-2.0-or-later",
+            "GPL-3.0-or-later",
+            "MPL-1.1",
+            "X11",
+            "Expat",
+            "GPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libgcc-s1@14.2.0-19",
+          "Name": "libgcc-s1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libgcc-s1@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026upstream=gcc-14",
+            "UID": "b6f12e975331fbbe",
+            "BOMRef": "pkg:deb/debian/libgcc-s1@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026package-id=2338ed612a82adf3\u0026upstream=gcc-14"
+          },
+          "Version": "14.2.0-19",
+          "Arch": "amd64",
+          "SrcName": "libgcc-s1",
+          "SrcVersion": "14.2.0-19",
+          "Licenses": [
+            "sha256:20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79"
+          ],
+          "DependsOn": [
+            "gcc-14-base@14.2.0-19",
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libgdbm6t64@1.24-2",
+          "Name": "libgdbm6t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libgdbm6t64@1.24-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=gdbm",
+            "UID": "1c726e955a0e1b8b",
+            "BOMRef": "pkg:deb/debian/libgdbm6t64@1.24-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=057243fa006ab11e\u0026upstream=gdbm"
+          },
+          "Version": "1.24-2",
+          "Arch": "amd64",
+          "SrcName": "libgdbm6t64",
+          "SrcVersion": "1.24-2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "GFDL-NIV-1.3+"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libgmp10@2:6.3.0+dfsg-3",
+          "Name": "libgmp10",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libgmp10@2:6.3.0%2Bdfsg-3?arch=amd64\u0026distro=debian-13.8\u0026upstream=gmp",
+            "UID": "116fed5e4e01c152",
+            "BOMRef": "pkg:deb/debian/libgmp10@2%3A6.3.0%2Bdfsg-3?arch=amd64\u0026distro=debian-13.8\u0026package-id=1c7a811a4bd26f31\u0026upstream=gmp"
+          },
+          "Version": "2:6.3.0+dfsg-3",
+          "Arch": "amd64",
+          "SrcName": "libgmp10",
+          "SrcVersion": "2:6.3.0+dfsg-3",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libhogweed6t64@3.10.1-1",
+          "Name": "libhogweed6t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libhogweed6t64@3.10.1-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=nettle",
+            "UID": "a5e9071f3e52f40f",
+            "BOMRef": "pkg:deb/debian/libhogweed6t64@3.10.1-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=149dfd0fe1a0f504\u0026upstream=nettle"
+          },
+          "Version": "3.10.1-1",
+          "Arch": "amd64",
+          "SrcName": "libhogweed6t64",
+          "SrcVersion": "3.10.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "GAP",
+            "GPL",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libgmp10@2:6.3.0+dfsg-3",
+            "libnettle8t64@3.10.1-1"
+          ]
+        },
+        {
+          "ID": "liblastlog2-2@2.41.5-0+deb13u1",
+          "Name": "liblastlog2-2",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/liblastlog2-2@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "f4cafcbb730c9ca5",
+            "BOMRef": "pkg:deb/debian/liblastlog2-2@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=bd4b70ba8c48d583\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "liblastlog2-2",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libsqlite3-0@3.46.1-7+deb13u2"
+          ]
+        },
+        {
+          "ID": "liblz4-1@1.10.0-4",
+          "Name": "liblz4-1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/liblz4-1@1.10.0-4?arch=amd64\u0026distro=debian-13.8\u0026upstream=lz4",
+            "UID": "9fa49042940891bf",
+            "BOMRef": "pkg:deb/debian/liblz4-1@1.10.0-4?arch=amd64\u0026distro=debian-13.8\u0026package-id=4027ba8f2aab9b06\u0026upstream=lz4"
+          },
+          "Version": "1.10.0-4",
+          "Arch": "amd64",
+          "SrcName": "liblz4-1",
+          "SrcVersion": "1.10.0-4",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libxxhash0@0.8.3-2"
+          ]
+        },
+        {
+          "ID": "liblzma5@5.8.1-1+deb13u2",
+          "Name": "liblzma5",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/liblzma5@5.8.1-1%2Bdeb13u2?arch=amd64\u0026distro=debian-13.8\u0026upstream=xz-utils",
+            "UID": "323c7cce8299f792",
+            "BOMRef": "pkg:deb/debian/liblzma5@5.8.1-1%2Bdeb13u2?arch=amd64\u0026distro=debian-13.8\u0026package-id=e9f1cb9905037b05\u0026upstream=xz-utils"
+          },
+          "Version": "5.8.1-1+deb13u2",
+          "Arch": "amd64",
+          "SrcName": "liblzma5",
+          "SrcVersion": "5.8.1-1+deb13u2",
+          "Licenses": [
+            "0BSD",
+            "FSFUL",
+            "FSFULLR",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "GPL-3.0-or-later-WITH-Autoconf-exception-macro",
+            "PD",
+            "PD-debian",
+            "noderivs",
+            "permissive-nowarranty"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libmd0@1.1.0-2+b1",
+          "Name": "libmd0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libmd0@1.1.0-2%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libmd%401.1.0-2",
+            "UID": "f05d9b4d306a2d5e",
+            "BOMRef": "pkg:deb/debian/libmd0@1.1.0-2%2Bb1?arch=amd64\u0026distro=debian-13.8\u0026package-id=ffd304ab77f359f2\u0026upstream=libmd%401.1.0-2"
+          },
+          "Version": "1.1.0-2+b1",
+          "Arch": "amd64",
+          "SrcName": "libmd0",
+          "SrcVersion": "1.1.0-2+b1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "Beerware",
+            "ISC",
+            "BSD-3-clause-Aaron-D-Gifford",
+            "public-domain-md4",
+            "public-domain-md5",
+            "public-domain-sha1"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libmount1@2.41.5-0+deb13u1",
+          "Name": "libmount1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libmount1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "665e9926edaff6b",
+            "BOMRef": "pkg:deb/debian/libmount1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=cfe9c78846143096\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libmount1",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libblkid1@2.41.5-0+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libselinux1@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "libncursesw6@6.5+20250216-2",
+          "Name": "libncursesw6",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libncursesw6@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=ncurses",
+            "UID": "ffb7c137a7ef787",
+            "BOMRef": "pkg:deb/debian/libncursesw6@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=212a71fa16031fdf\u0026upstream=ncurses"
+          },
+          "Version": "6.5+20250216-2",
+          "Arch": "amd64",
+          "SrcName": "libncursesw6",
+          "SrcVersion": "6.5+20250216-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libtinfo6@6.5+20250216-2"
+          ]
+        },
+        {
+          "ID": "libnettle8t64@3.10.1-1",
+          "Name": "libnettle8t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libnettle8t64@3.10.1-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=nettle",
+            "UID": "2268b0c6c45e3fb8",
+            "BOMRef": "pkg:deb/debian/libnettle8t64@3.10.1-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=830df7dec0785e1a\u0026upstream=nettle"
+          },
+          "Version": "3.10.1-1",
+          "Arch": "amd64",
+          "SrcName": "libnettle8t64",
+          "SrcVersion": "3.10.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "GAP",
+            "GPL",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libpam-modules@1.7.0-5",
+          "Name": "libpam-modules",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libpam-modules@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026upstream=pam",
+            "UID": "f6d862a6b967c64a",
+            "BOMRef": "pkg:deb/debian/libpam-modules@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026package-id=1f32975dfd37be95\u0026upstream=pam"
+          },
+          "Version": "1.7.0-5",
+          "Arch": "amd64",
+          "SrcName": "libpam-modules",
+          "SrcVersion": "1.7.0-5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "Beerware",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "BSD-tcp_wrappers",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debconf@1.5.91",
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libcrypt1@1:4.4.38-1",
+            "libdb5.3t64@5.3.28+dfsg2-9",
+            "libpam-modules-bin@1.7.0-5",
+            "libpam0g@1.7.0-5",
+            "libselinux1@3.8.1-1",
+            "libsystemd0@257.13-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "libpam-modules-bin@1.7.0-5",
+          "Name": "libpam-modules-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libpam-modules-bin@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026upstream=pam",
+            "UID": "499f151054f152d4",
+            "BOMRef": "pkg:deb/debian/libpam-modules-bin@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026package-id=cb7fdbb7b6a04bdc\u0026upstream=pam"
+          },
+          "Version": "1.7.0-5",
+          "Arch": "amd64",
+          "SrcName": "libpam-modules-bin",
+          "SrcVersion": "1.7.0-5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "Beerware",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "BSD-tcp_wrappers",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libcrypt1@1:4.4.38-1",
+            "libpam0g@1.7.0-5",
+            "libselinux1@3.8.1-1",
+            "libsystemd0@257.13-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "libpam-runtime@1.7.0-5",
+          "Name": "libpam-runtime",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libpam-runtime@1.7.0-5?arch=all\u0026distro=debian-13.8\u0026upstream=pam",
+            "UID": "b0293b2a485df4a9",
+            "BOMRef": "pkg:deb/debian/libpam-runtime@1.7.0-5?arch=all\u0026distro=debian-13.8\u0026package-id=eb5873c5c35e21b8\u0026upstream=pam"
+          },
+          "Version": "1.7.0-5",
+          "Arch": "all",
+          "SrcName": "libpam-runtime",
+          "SrcVersion": "1.7.0-5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "Beerware",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "BSD-tcp_wrappers",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debconf@1.5.91",
+            "libpam-modules@1.7.0-5"
+          ]
+        },
+        {
+          "ID": "libpam0g@1.7.0-5",
+          "Name": "libpam0g",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libpam0g@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026upstream=pam",
+            "UID": "c803994bd3d9c81",
+            "BOMRef": "pkg:deb/debian/libpam0g@1.7.0-5?arch=amd64\u0026distro=debian-13.8\u0026package-id=1c6c7728b37b94de\u0026upstream=pam"
+          },
+          "Version": "1.7.0-5",
+          "Arch": "amd64",
+          "SrcName": "libpam0g",
+          "SrcVersion": "1.7.0-5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "Beerware",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "BSD-tcp_wrappers",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debconf@1.5.91",
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libpcre2-8-0@10.46-1~deb13u3",
+          "Name": "libpcre2-8-0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libpcre2-8-0@10.46-1~deb13u3?arch=amd64\u0026distro=debian-13.8\u0026upstream=pcre2",
+            "UID": "5cd8370ddf2af091",
+            "BOMRef": "pkg:deb/debian/libpcre2-8-0@10.46-1~deb13u3?arch=amd64\u0026distro=debian-13.8\u0026package-id=64a80a2e1e2b644e\u0026upstream=pcre2"
+          },
+          "Version": "10.46-1~deb13u3",
+          "Arch": "amd64",
+          "SrcName": "libpcre2-8-0",
+          "SrcVersion": "10.46-1~deb13u3",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "X11",
+            "BSD-3-clause-Cambridge",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libreadline8t64@8.2-6",
+          "Name": "libreadline8t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libreadline8t64@8.2-6?arch=amd64\u0026distro=debian-13.8\u0026upstream=readline",
+            "UID": "7767c93cae881d95",
+            "BOMRef": "pkg:deb/debian/libreadline8t64@8.2-6?arch=amd64\u0026distro=debian-13.8\u0026package-id=851027559f660f3d\u0026upstream=readline"
+          },
+          "Version": "8.2-6",
+          "Arch": "amd64",
+          "SrcName": "libreadline8t64",
+          "SrcVersion": "8.2-6",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "GFDL",
+            "GFDL-NIV-1.3+",
+            "ISC-no-attribution"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libtinfo6@6.5+20250216-2",
+            "readline-common@8.2-6"
+          ]
+        },
+        {
+          "ID": "libseccomp2@2.6.0-2",
+          "Name": "libseccomp2",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libseccomp2@2.6.0-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=libseccomp",
+            "UID": "77a08cba39c6b2d1",
+            "BOMRef": "pkg:deb/debian/libseccomp2@2.6.0-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=484580cc24603555\u0026upstream=libseccomp"
+          },
+          "Version": "2.6.0-2",
+          "Arch": "amd64",
+          "SrcName": "libseccomp2",
+          "SrcVersion": "2.6.0-2",
+          "Licenses": [
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libselinux1@3.8.1-1",
+          "Name": "libselinux1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libselinux1@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libselinux",
+            "UID": "1d0a8d1bc0dcff02",
+            "BOMRef": "pkg:deb/debian/libselinux1@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=519cd66aedc85adf\u0026upstream=libselinux"
+          },
+          "Version": "3.8.1-1",
+          "Arch": "amd64",
+          "SrcName": "libselinux1",
+          "SrcVersion": "3.8.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libpcre2-8-0@10.46-1~deb13u3"
+          ]
+        },
+        {
+          "ID": "libsemanage-common@3.8.1-1",
+          "Name": "libsemanage-common",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsemanage-common@3.8.1-1?arch=all\u0026distro=debian-13.8\u0026upstream=libsemanage",
+            "UID": "d329f92c88252b5",
+            "BOMRef": "pkg:deb/debian/libsemanage-common@3.8.1-1?arch=all\u0026distro=debian-13.8\u0026package-id=c638ea9ec05d410a\u0026upstream=libsemanage"
+          },
+          "Version": "3.8.1-1",
+          "Arch": "all",
+          "SrcName": "libsemanage-common",
+          "SrcVersion": "3.8.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ]
+        },
+        {
+          "ID": "libsemanage2@3.8.1-1",
+          "Name": "libsemanage2",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsemanage2@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libsemanage",
+            "UID": "e2f461895ce4d446",
+            "BOMRef": "pkg:deb/debian/libsemanage2@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=48d5af32889b375b\u0026upstream=libsemanage"
+          },
+          "Version": "3.8.1-1",
+          "Arch": "amd64",
+          "SrcName": "libsemanage2",
+          "SrcVersion": "3.8.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libbz2-1.0@1.0.8-6",
+            "libc6@2.41-12+deb13u5",
+            "libselinux1@3.8.1-1",
+            "libsemanage-common@3.8.1-1",
+            "libsepol2@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "libsepol2@3.8.1-1",
+          "Name": "libsepol2",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsepol2@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libsepol",
+            "UID": "63946d7eee987568",
+            "BOMRef": "pkg:deb/debian/libsepol2@3.8.1-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=3392d9f030dfa725\u0026upstream=libsepol"
+          },
+          "Version": "3.8.1-1",
+          "Arch": "amd64",
+          "SrcName": "libsepol2",
+          "SrcVersion": "3.8.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Zlib"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libsmartcols1@2.41.5-0+deb13u1",
+          "Name": "libsmartcols1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsmartcols1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "ab6e62300feadf96",
+            "BOMRef": "pkg:deb/debian/libsmartcols1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=a6e51e84db754048\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libsmartcols1",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libsqlite3-0@3.46.1-7+deb13u2",
+          "Name": "libsqlite3-0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsqlite3-0@3.46.1-7%2Bdeb13u2?arch=amd64\u0026distro=debian-13.8\u0026upstream=sqlite3",
+            "UID": "a122bd83c1e7e057",
+            "BOMRef": "pkg:deb/debian/libsqlite3-0@3.46.1-7%2Bdeb13u2?arch=amd64\u0026distro=debian-13.8\u0026package-id=4bf5c63b07c21ab3\u0026upstream=sqlite3"
+          },
+          "Version": "3.46.1-7+deb13u2",
+          "Arch": "amd64",
+          "SrcName": "libsqlite3-0",
+          "SrcVersion": "3.46.1-7+deb13u2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libssl3t64@3.5.9-1~deb13u1",
+          "Name": "libssl3t64",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libssl3t64@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=openssl",
+            "UID": "b2cd7a20dfbcf74d",
+            "BOMRef": "pkg:deb/debian/libssl3t64@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=cd2d6f5e3a032b65\u0026upstream=openssl"
+          },
+          "Version": "3.5.9-1~deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libssl3t64",
+          "SrcVersion": "3.5.9-1~deb13u1",
+          "Licenses": [
+            "Apache-2.0",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "Artistic"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libzstd1@1.5.7+dfsg-1",
+            "openssl-provider-legacy@3.5.9-1~deb13u1",
+            "zlib1g@1:1.3.dfsg+really1.3.1-1+deb13u1"
+          ]
+        },
+        {
+          "ID": "libstdc++6@14.2.0-19",
+          "Name": "libstdc++6",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libstdc%2B%2B6@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026upstream=gcc-14",
+            "UID": "baf5355788c1af1c",
+            "BOMRef": "pkg:deb/debian/libstdc%2B%2B6@14.2.0-19?arch=amd64\u0026distro=debian-13.8\u0026package-id=7dc961cf921ecd08\u0026upstream=gcc-14"
+          },
+          "Version": "14.2.0-19",
+          "Arch": "amd64",
+          "SrcName": "libstdc++6",
+          "SrcVersion": "14.2.0-19",
+          "Licenses": [
+            "sha256:20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79"
+          ],
+          "DependsOn": [
+            "gcc-14-base@14.2.0-19",
+            "libc6@2.41-12+deb13u5",
+            "libgcc-s1@14.2.0-19"
+          ]
+        },
+        {
+          "ID": "libsystemd0@257.13-1~deb13u1",
+          "Name": "libsystemd0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libsystemd0@257.13-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=systemd",
+            "UID": "77db8dbf1ea08694",
+            "BOMRef": "pkg:deb/debian/libsystemd0@257.13-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=8bfae933fd40ea5d\u0026upstream=systemd"
+          },
+          "Version": "257.13-1~deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libsystemd0",
+          "SrcVersion": "257.13-1~deb13u1",
+          "Licenses": [
+            "CC0-1.0",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Expat",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libcap2@1:2.75-10+deb13u1+b3"
+          ]
+        },
+        {
+          "ID": "libtinfo6@6.5+20250216-2",
+          "Name": "libtinfo6",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libtinfo6@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=ncurses",
+            "UID": "31efcd0f2f1c217c",
+            "BOMRef": "pkg:deb/debian/libtinfo6@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=7402a3d31bb024db\u0026upstream=ncurses"
+          },
+          "Version": "6.5+20250216-2",
+          "Arch": "amd64",
+          "SrcName": "libtinfo6",
+          "SrcVersion": "6.5+20250216-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libudev1@257.13-1~deb13u1",
+          "Name": "libudev1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libudev1@257.13-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=systemd",
+            "UID": "94df8c02a1c847fc",
+            "BOMRef": "pkg:deb/debian/libudev1@257.13-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=4468281f476fc994\u0026upstream=systemd"
+          },
+          "Version": "257.13-1~deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libudev1",
+          "SrcVersion": "257.13-1~deb13u1",
+          "Licenses": [
+            "CC0-1.0",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Expat",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libcap2@1:2.75-10+deb13u1+b3"
+          ]
+        },
+        {
+          "ID": "libuuid1@2.41.5-0+deb13u1",
+          "Name": "libuuid1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libuuid1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "1d43665decb63bd2",
+            "BOMRef": "pkg:deb/debian/libuuid1@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=faedc3139e685610\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "libuuid1",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libxxhash0@0.8.3-2",
+          "Name": "libxxhash0",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libxxhash0@0.8.3-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=xxhash",
+            "UID": "e63c5150dc0e9af2",
+            "BOMRef": "pkg:deb/debian/libxxhash0@0.8.3-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=8047a2247d2d0e45\u0026upstream=xxhash"
+          },
+          "Version": "0.8.3-2",
+          "Arch": "amd64",
+          "SrcName": "libxxhash0",
+          "SrcVersion": "0.8.3-2",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "libzstd1@1.5.7+dfsg-1",
+          "Name": "libzstd1",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1?arch=amd64\u0026distro=debian-13.8\u0026upstream=libzstd",
+            "UID": "30bd95d7978dfae2",
+            "BOMRef": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=a054cdb90cdf7119\u0026upstream=libzstd"
+          },
+          "Version": "1.5.7+dfsg-1",
+          "Arch": "amd64",
+          "SrcName": "libzstd1",
+          "SrcVersion": "1.5.7+dfsg-1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "Zlib",
+            "Expat"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "login@1:4.16.0-2+really2.41.5-0+deb13u1",
+          "Name": "login",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/login@1:4.16.0-2%2Breally2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux%402.41.5-0%2Bdeb13u1",
+            "UID": "8c1e9b88c0549fe4",
+            "BOMRef": "pkg:deb/debian/login@1%3A4.16.0-2%2Breally2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=9db9d188fa9e89fc\u0026upstream=util-linux%402.41.5-0%2Bdeb13u1"
+          },
+          "Version": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "login",
+          "SrcVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libcrypt1@1:4.4.38-1",
+            "libpam-modules@1.7.0-5",
+            "libpam-runtime@1.7.0-5",
+            "libpam0g@1.7.0-5",
+            "login.defs@1:4.17.4-2"
+          ]
+        },
+        {
+          "ID": "login.defs@1:4.17.4-2",
+          "Name": "login.defs",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/login.defs@1:4.17.4-2?arch=all\u0026distro=debian-13.8\u0026upstream=shadow",
+            "UID": "abf9341edac1c917",
+            "BOMRef": "pkg:deb/debian/login.defs@1%3A4.17.4-2?arch=all\u0026distro=debian-13.8\u0026package-id=893ab677af71bedc\u0026upstream=shadow"
+          },
+          "Version": "1:4.17.4-2",
+          "Arch": "all",
+          "SrcName": "login.defs",
+          "SrcVersion": "1:4.17.4-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ]
+        },
+        {
+          "ID": "mawk@1.3.4.20250131-1",
+          "Name": "mawk",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/mawk@1.3.4.20250131-1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "7d86b62a49175cf5",
+            "BOMRef": "pkg:deb/debian/mawk@1.3.4.20250131-1?arch=amd64\u0026distro=debian-13.8\u0026package-id=d66f7150f339b011"
+          },
+          "Version": "1.3.4.20250131-1",
+          "Arch": "amd64",
+          "SrcName": "mawk",
+          "SrcVersion": "1.3.4.20250131-1",
+          "Licenses": [
+            "CC-BY-3.0",
+            "GPL-2.0-only",
+            "X11"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "mount@2.41.5-0+deb13u1",
+          "Name": "mount",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/mount@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=util-linux",
+            "UID": "1f3115f012d46d43",
+            "BOMRef": "pkg:deb/debian/mount@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=bd55752b0f187487\u0026upstream=util-linux"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "mount",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libblkid1@2.41.5-0+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libmount1@2.41.5-0+deb13u1",
+            "libselinux1@3.8.1-1",
+            "libsmartcols1@2.41.5-0+deb13u1"
+          ]
+        },
+        {
+          "ID": "ncurses-base@6.5+20250216-2",
+          "Name": "ncurses-base",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/ncurses-base@6.5%2B20250216-2?arch=all\u0026distro=debian-13.8\u0026upstream=ncurses",
+            "UID": "d910cb8135bde337",
+            "BOMRef": "pkg:deb/debian/ncurses-base@6.5%2B20250216-2?arch=all\u0026distro=debian-13.8\u0026package-id=3f9378db54aaac9e\u0026upstream=ncurses"
+          },
+          "Version": "6.5+20250216-2",
+          "Arch": "all",
+          "SrcName": "ncurses-base",
+          "SrcVersion": "6.5+20250216-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ]
+        },
+        {
+          "ID": "ncurses-bin@6.5+20250216-2",
+          "Name": "ncurses-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/ncurses-bin@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=ncurses",
+            "UID": "77e3f5cdacdb595f",
+            "BOMRef": "pkg:deb/debian/ncurses-bin@6.5%2B20250216-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=e96cb50e09a471e0\u0026upstream=ncurses"
+          },
+          "Version": "6.5+20250216-2",
+          "Arch": "amd64",
+          "SrcName": "ncurses-bin",
+          "SrcVersion": "6.5+20250216-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libtinfo6@6.5+20250216-2"
+          ]
+        },
+        {
+          "ID": "netbase@6.5",
+          "Name": "netbase",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/netbase@6.5?arch=all\u0026distro=debian-13.8",
+            "UID": "fb20bb75570546b4",
+            "BOMRef": "pkg:deb/debian/netbase@6.5?arch=all\u0026distro=debian-13.8\u0026package-id=2059dae617a0ca9a"
+          },
+          "Version": "6.5",
+          "Arch": "all",
+          "SrcName": "netbase",
+          "SrcVersion": "6.5",
+          "Licenses": [
+            "GPL-2.0-only"
+          ]
+        },
+        {
+          "ID": "openssl@3.5.9-1~deb13u1",
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "7bf10b6ef20309de",
+            "BOMRef": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=4f36824d9f3b2d65"
+          },
+          "Version": "3.5.9-1~deb13u1",
+          "Arch": "amd64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.5.9-1~deb13u1",
+          "Licenses": [
+            "Apache-2.0",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "Artistic"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libssl3t64@3.5.9-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "openssl-provider-legacy@3.5.9-1~deb13u1",
+          "Name": "openssl-provider-legacy",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/openssl-provider-legacy@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=openssl",
+            "UID": "fd9eefbf7f256384",
+            "BOMRef": "pkg:deb/debian/openssl-provider-legacy@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=c687a0c04a84a305\u0026upstream=openssl"
+          },
+          "Version": "3.5.9-1~deb13u1",
+          "Arch": "amd64",
+          "SrcName": "openssl-provider-legacy",
+          "SrcVersion": "3.5.9-1~deb13u1",
+          "Licenses": [
+            "Apache-2.0",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "Artistic"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libssl3t64@3.5.9-1~deb13u1"
+          ]
+        },
+        {
+          "ID": "passwd@1:4.17.4-2",
+          "Name": "passwd",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/passwd@1:4.17.4-2?arch=amd64\u0026distro=debian-13.8\u0026upstream=shadow",
+            "UID": "3c71ecb4db3745a6",
+            "BOMRef": "pkg:deb/debian/passwd@1%3A4.17.4-2?arch=amd64\u0026distro=debian-13.8\u0026package-id=a0c2eaa9ca5431ff\u0026upstream=shadow"
+          },
+          "Version": "1:4.17.4-2",
+          "Arch": "amd64",
+          "SrcName": "passwd",
+          "SrcVersion": "1:4.17.4-2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "base-passwd@3.6.7",
+            "libacl1@2.3.2-2+b1",
+            "libattr1@1:2.5.2-3",
+            "libaudit1@1:4.0.2-2+deb13u1",
+            "libbsd0@0.12.2-2",
+            "libc6@2.41-12+deb13u5",
+            "libcrypt1@1:4.4.38-1",
+            "libpam-modules@1.7.0-5",
+            "libpam0g@1.7.0-5",
+            "libselinux1@3.8.1-1",
+            "libsemanage2@3.8.1-1",
+            "login.defs@1:4.17.4-2"
+          ]
+        },
+        {
+          "ID": "perl-base@5.40.1-6+deb13u1",
+          "Name": "perl-base",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=perl",
+            "UID": "567e10b15118aa9d",
+            "BOMRef": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=1ed310f43f3fc66d\u0026upstream=perl"
+          },
+          "Version": "5.40.1-6+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "perl-base",
+          "SrcVersion": "5.40.1-6+deb13u1",
+          "Licenses": [
+            "Artistic-2.0",
+            "Artistic-dist",
+            "BSD-3-Clause",
+            "FSFAP",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "Zlib",
+            "Artistic",
+            "BSD-3-clause-GENERIC",
+            "BSD-3-clause-with-weird-numbering",
+            "BSD-4-clause-POWERDOG",
+            "BZIP",
+            "DONT-CHANGE-THE-GPL",
+            "Expat",
+            "GPL-3+-WITH-BISON-EXCEPTION",
+            "REGCOMP",
+            "REGCOMP,",
+            "SDBM-PUBLIC-DOMAIN",
+            "TEXT-TABS",
+            "Unicode"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libcrypt1@1:4.4.38-1"
+          ]
+        },
+        {
+          "ID": "readline-common@8.2-6",
+          "Name": "readline-common",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/readline-common@8.2-6?arch=all\u0026distro=debian-13.8\u0026upstream=readline",
+            "UID": "3dedcba4cbc6bc12",
+            "BOMRef": "pkg:deb/debian/readline-common@8.2-6?arch=all\u0026distro=debian-13.8\u0026package-id=6e61c8bb5094dfc3\u0026upstream=readline"
+          },
+          "Version": "8.2-6",
+          "Arch": "all",
+          "SrcName": "readline-common",
+          "SrcVersion": "8.2-6",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "GFDL",
+            "GFDL-NIV-1.3+",
+            "ISC-no-attribution"
+          ]
+        },
+        {
+          "ID": "sed@4.9-2+deb13u1",
+          "Name": "sed",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/sed@4.9-2%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "881896e7ea6e8b76",
+            "BOMRef": "pkg:deb/debian/sed@4.9-2%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=095aaa03979d18fd"
+          },
+          "Version": "4.9-2+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "sed",
+          "SrcVersion": "4.9-2+deb13u1",
+          "Licenses": [
+            "BSD-4-Clause-UC",
+            "BSL-1.0",
+            "GFDL-1.3-only",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "X11",
+            "GFDL-NIV-1.3+",
+            "pcre"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.2-2+b1",
+            "libc6@2.41-12+deb13u5",
+            "libselinux1@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "sqv@1.3.0-3+b2",
+          "Name": "sqv",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/sqv@1.3.0-3%2Bb2?arch=amd64\u0026distro=debian-13.8\u0026upstream=rust-sequoia-sqv%401.3.0-3",
+            "UID": "c7cc856d001ea7be",
+            "BOMRef": "pkg:deb/debian/sqv@1.3.0-3%2Bb2?arch=amd64\u0026distro=debian-13.8\u0026package-id=2c6d91dc7bbd50cb\u0026upstream=rust-sequoia-sqv%401.3.0-3"
+          },
+          "Version": "1.3.0-3+b2",
+          "Arch": "amd64",
+          "SrcName": "sqv",
+          "SrcVersion": "1.3.0-3+b2",
+          "Licenses": [
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5",
+            "libgcc-s1@14.2.0-19",
+            "libgmp10@2:6.3.0+dfsg-3",
+            "libhogweed6t64@3.10.1-1",
+            "libnettle8t64@3.10.1-1"
+          ]
+        },
+        {
+          "ID": "sysvinit-utils@3.14-4",
+          "Name": "sysvinit-utils",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/sysvinit-utils@3.14-4?arch=amd64\u0026distro=debian-13.8\u0026upstream=sysvinit",
+            "UID": "58e066091382cc0d",
+            "BOMRef": "pkg:deb/debian/sysvinit-utils@3.14-4?arch=amd64\u0026distro=debian-13.8\u0026package-id=199f374ab128923e\u0026upstream=sysvinit"
+          },
+          "Version": "3.14-4",
+          "Arch": "amd64",
+          "SrcName": "sysvinit-utils",
+          "SrcVersion": "3.14-4",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        },
+        {
+          "ID": "tar@1.35+dfsg-3.1",
+          "Name": "tar",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "6dc4a12bafbeff9d",
+            "BOMRef": "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?arch=amd64\u0026distro=debian-13.8\u0026package-id=213d133cc46bf69b"
+          },
+          "Version": "1.35+dfsg-3.1",
+          "Arch": "amd64",
+          "SrcName": "tar",
+          "SrcVersion": "1.35+dfsg-3.1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.2-2+b1",
+            "libc6@2.41-12+deb13u5",
+            "libselinux1@3.8.1-1"
+          ]
+        },
+        {
+          "ID": "tzdata@2026f-0+deb13u1",
+          "Name": "tzdata",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all\u0026distro=debian-13.8",
+            "UID": "dfe6ae85f2dfdcca",
+            "BOMRef": "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all\u0026distro=debian-13.8\u0026package-id=32f0a272f68a1fdd"
+          },
+          "Version": "2026f-0+deb13u1",
+          "Arch": "all",
+          "SrcName": "tzdata",
+          "SrcVersion": "2026f-0+deb13u1",
+          "Licenses": [
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debconf@1.5.91"
+          ]
+        },
+        {
+          "ID": "util-linux@2.41.5-0+deb13u1",
+          "Name": "util-linux",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1312b2dae598abf5",
+            "BOMRef": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=166978fa81223e72"
+          },
+          "Version": "2.41.5-0+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "util-linux",
+          "SrcVersion": "2.41.5-0+deb13u1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "ISC",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "BSLA",
+            "Expat",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libblkid1@2.41.5-0+deb13u1",
+            "libc6@2.41-12+deb13u5",
+            "libcap-ng0@0.8.5-4+b1",
+            "libcrypt1@1:4.4.38-1",
+            "liblastlog2-2@2.41.5-0+deb13u1",
+            "libmount1@2.41.5-0+deb13u1",
+            "libpam-modules@1.7.0-5",
+            "libpam-runtime@1.7.0-5",
+            "libpam0g@1.7.0-5",
+            "libselinux1@3.8.1-1",
+            "libsmartcols1@2.41.5-0+deb13u1",
+            "libsystemd0@257.13-1~deb13u1",
+            "libtinfo6@6.5+20250216-2",
+            "libudev1@257.13-1~deb13u1",
+            "libuuid1@2.41.5-0+deb13u1"
+          ]
+        },
+        {
+          "ID": "zlib1g@1:1.3.dfsg+really1.3.1-1+deb13u1",
+          "Name": "zlib1g",
+          "Identifier": {
+            "PURL": "pkg:deb/debian/zlib1g@1:1.3.dfsg%2Breally1.3.1-1%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026upstream=zlib",
+            "UID": "cc338c7485981d70",
+            "BOMRef": "pkg:deb/debian/zlib1g@1%3A1.3.dfsg%2Breally1.3.1-1%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=18c7d906b225b87d\u0026upstream=zlib"
+          },
+          "Version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+          "Arch": "amd64",
+          "SrcName": "zlib1g",
+          "SrcVersion": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+          "Licenses": [
+            "Zlib"
+          ],
+          "DependsOn": [
+            "libc6@2.41-12+deb13u5"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-107494",
+          "PkgID": "openssl@3.5.9-1~deb13u1",
+          "PkgName": "openssl",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "7bf10b6ef20309de",
+            "BOMRef": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=4f36824d9f3b2d65"
+          },
+          "InstalledVersion": "3.5.9-1~deb13u1",
+          "Status": "fix_deferred",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-107494",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:e96e42d89fee10245a2086b22947a0c42feabf8e5267819b6fb5c7d6abd634fe",
+          "Title": "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing",
+          "Description": "Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for\nretransmitted NEW_CONNECTION_ID frames. This allows a remote malicious\nQUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.\n\nImpact summary: A malicious remote QUIC peer can trigger an out-of-memory\ncondition causing a Denial of Service.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: The earlier fix for CVE-2026-84784 was not complete. It\nfailed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC\nimplementation created and inserted a RETIRE_CONNECTION_ID frame for every\nretransmitted NEW_CONNECTION_ID frame it received and there was no limit\non how many RETIRE_CONNECTION_ID frames were queued.\n\nThis issue allows a malicious remote QUIC stack to trigger an unbounded\nallocation of memory and eventually an out-of-memory (OOM) condition.\n\nFIPS impact: no\nThe FIPS module is not affected as the QUIC implementation is outside the\nOpenSSL FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-107494",
+            "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
+            "https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d",
+            "https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849",
+            "https://github.com/openssl/openssl/pull/33544",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
+            "https://openssl-library.org/news/secadv/20261124.txt",
+            "https://www.cve.org/CVERecord?id=CVE-2026-107494"
+          ],
+          "PublishedDate": "2026-11-18T12:17:01.347Z",
+          "LastModifiedDate": "2026-11-24T12:17:15.133Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-124709",
+          "PkgID": "openssl@3.5.9-1~deb13u1",
+          "PkgName": "openssl",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "7bf10b6ef20309de",
+            "BOMRef": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=4f36824d9f3b2d65"
+          },
+          "InstalledVersion": "3.5.9-1~deb13u1",
+          "Status": "fix_deferred",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-124709",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:3fc0112c5ebe83a934ff3c059ba8ffb00a7ba3980de1853ec3dfdc3657c2b0a0",
+          "Title": "openssl: openssl: Denial of Service via memory leak in QUIC stream handling",
+          "Description": "Issue summary: A QUIC server that rejects a stream opened by the peer may\nretain that stream's state for the lifetime of the connection if the peer\nresets the stream before the rejection is signalled, even though the peer's\nstream credit is returned.\n\nImpact summary: A remote client that completes a QUIC handshake can repeatedly\nopen and reset streams, causing server memory to grow without bound until the\nprocess runs out of memory and every connection on it is lost. This is a\nDenial of Service.\n\nCWE: CWE-401: Missing Release of Memory after Effective Lifetime\n\nDescription: QUIC servers track each stream the peer opens. When the incoming\nstream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks\nthe stream deleted and returns the peer's stream credit. A deleted stream is\ncollected only once its receive part is fully drained, which for a rejected\nstream means the STOP_SENDING has been acknowledged. If the peer sends\nRESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never\nsent or acknowledged and the stream is never collected.\n\nThe default configuration reaches this path. Once a connection has a default\nstream, meaning the application has read from or written to the connection as\nthe tutorial server does, the effective incoming stream policy rejects streams\nthe application does not accept. Applications that set the REJECT policy\nexplicitly are affected too.\n\nEach retained stream costs about 300 bytes, and the peer's stream credit\nwindow paces how quickly they accumulate. A client that keeps the connection\nopen and keeps opening and resetting streams grows server memory without\nbound. The severity is Low because growth is slow, needs a long-lived\nconnection, and causes no memory corruption or disclosure.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-401"
+          ],
+          "VendorSeverity": {
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-124709",
+            "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
+            "https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7",
+            "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
+            "https://openssl-library.org/news/secadv/20261117.txt",
+            "https://www.cve.org/CVERecord?id=CVE-2026-124709"
+          ],
+          "PublishedDate": "2026-11-17T09:17:27.227Z",
+          "LastModifiedDate": "2026-11-17T22:17:22.377Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-76642",
+          "PkgID": "util-linux@2.41.5-0+deb13u1",
+          "PkgName": "util-linux",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1312b2dae598abf5",
+            "BOMRef": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=166978fa81223e72"
+          },
+          "InstalledVersion": "2.41.5-0+deb13u1",
+          "Status": "affected",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-76642",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:7b7ed976512c678fe8218fa28dd6b35f9f580038db7a4429b339d108efbd6bad",
+          "Title": "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks",
+          "Description": "util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-390"
+          ],
+          "VendorSeverity": {
+            "azure": 2,
+            "bottlerocket": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
+          "References": [
+            "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76642",
+            "https://access.redhat.com/errata/RHSA-2026:93461",
+            "https://access.redhat.com/security/cve/CVE-2026-76642",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2454956",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494101",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519646",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519647",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519648",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2521999",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522497",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522684",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2552551",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13595",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27456",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53612",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53613",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53614",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53615",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76642",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78408",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78410",
+            "https://errata.rockylinux.org/RLSA-2026:93461",
+            "https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/advisories/18.0.0/BRSA-fdl5c89i6p2y.toml",
+            "https://github.com/util-linux/util-linux",
+            "https://github.com/util-linux/util-linux/blob/v2.42.2/libmount/src/context_mount.c#L476",
+            "https://github.com/util-linux/util-linux/blob/v2.42.2/libmount/src/context_mount.c#L892",
+            "https://github.com/util-linux/util-linux/commit/1d14676ea70003e9f5b2a6a76af0cadb1190411a",
+            "https://github.com/util-linux/util-linux/commit/a15c00a9e545aa8b9cf6ec0f888ff6c7b3eaeedc",
+            "https://github.com/util-linux/util-linux/commit/f57cea130839c0af8dc0525274267ae4cfd66bbf",
+            "https://github.com/util-linux/util-linux/security/advisories/GHSA-m25x-3hj9-m26f",
+            "https://linux.oracle.com/cve/CVE-2026-76642.html",
+            "https://linux.oracle.com/errata/ELSA-2026-93461.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-76642",
+            "https://www.cve.org/CVERecord?id=CVE-2026-76642",
+            "https://www.vulncheck.com/advisories/util-linux-libmount-privilege-escalation-via-failed-mount-helper"
+          ],
+          "PublishedDate": "2026-09-03T13:06:08.44Z",
+          "LastModifiedDate": "2026-09-24T20:28:01.78Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-78408",
+          "PkgID": "util-linux@2.41.5-0+deb13u1",
+          "PkgName": "util-linux",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1312b2dae598abf5",
+            "BOMRef": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=166978fa81223e72"
+          },
+          "InstalledVersion": "2.41.5-0+deb13u1",
+          "Status": "affected",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-78408",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:b8e26960cf5afb14afdd1ad785d5fdbd80dff4377e412302e5c56b5b48d5c732",
+          "Title": "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority",
+          "Description": "The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-775"
+          ],
+          "VendorSeverity": {
+            "azure": 3,
+            "bottlerocket": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:N/I:H/A:H",
+              "V3Score": 7.9
+            }
+          },
+          "References": [
+            "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78408",
+            "http://www.openwall.com/lists/oss-security/2026/09/05/2",
+            "https://access.redhat.com/errata/RHSA-2026:63162",
+            "https://access.redhat.com/errata/RHSA-2026:93461",
+            "https://access.redhat.com/errata/RHSA-2026:95365",
+            "https://access.redhat.com/security/cve/CVE-2026-78408",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2454956",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494101",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519646",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519647",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519648",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2521999",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522497",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522684",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2552551",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13595",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27456",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53612",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53613",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53614",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53615",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76642",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78408",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78410",
+            "https://errata.rockylinux.org/RLSA-2026:93461",
+            "https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/advisories/18.0.0/BRSA-mrtb6gutu299.toml",
+            "https://github.com/util-linux/util-linux/security/advisories/GHSA-55fx-f4gg-cfhj",
+            "https://linux.oracle.com/cve/CVE-2026-78408.html",
+            "https://linux.oracle.com/errata/ELSA-2026-93461.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-78408",
+            "https://www.cve.org/CVERecord?id=CVE-2026-78408"
+          ],
+          "PublishedDate": "2026-09-02T16:17:23.687Z",
+          "LastModifiedDate": "2026-11-23T16:17:59.867Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-78409",
+          "PkgID": "util-linux@2.41.5-0+deb13u1",
+          "PkgName": "util-linux",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1312b2dae598abf5",
+            "BOMRef": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=166978fa81223e72"
+          },
+          "InstalledVersion": "2.41.5-0+deb13u1",
+          "Status": "affected",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-78409",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:e2f78509d97c1033ed8ab94a703f570a9f6d289f7e09a961c2f95b1317a33c30",
+          "Title": "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks",
+          "Description": "The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-59"
+          ],
+          "VendorSeverity": {
+            "bottlerocket": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7
+            }
+          },
+          "References": [
+            "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78409",
+            "https://access.redhat.com/errata/RHSA-2026:63162",
+            "https://access.redhat.com/security/cve/CVE-2026-78409",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522607",
+            "https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/advisories/18.0.0/BRSA-ohdd8mq75jp1.toml",
+            "https://github.com/util-linux/util-linux/security/advisories/GHSA-8f2p-47x3-43mv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-78409",
+            "https://www.cve.org/CVERecord?id=CVE-2026-78409"
+          ],
+          "PublishedDate": "2026-09-02T16:17:23.833Z",
+          "LastModifiedDate": "2026-11-23T16:18:00.067Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-78410",
+          "PkgID": "util-linux@2.41.5-0+deb13u1",
+          "PkgName": "util-linux",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8",
+            "UID": "1312b2dae598abf5",
+            "BOMRef": "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64\u0026distro=debian-13.8\u0026package-id=166978fa81223e72"
+          },
+          "InstalledVersion": "2.41.5-0+deb13u1",
+          "Status": "affected",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-78410",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Fingerprint": "sha256:a350182e8dd4681393584126fd6643d64b89321b343edb747826e1c1c7b39695",
+          "Title": "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection",
+          "Description": "A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "azure": 3,
+            "bottlerocket": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
+          "References": [
+            "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78410",
+            "https://access.redhat.com/errata/RHSA-2026:63162",
+            "https://access.redhat.com/errata/RHSA-2026:93461",
+            "https://access.redhat.com/errata/RHSA-2026:95365",
+            "https://access.redhat.com/security/cve/CVE-2026-78410",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2454956",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494101",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519646",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519647",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2519648",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2521999",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522497",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2522684",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2552551",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13595",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27456",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53612",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53613",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53614",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53615",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76642",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78408",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78410",
+            "https://errata.rockylinux.org/RLSA-2026:93461",
+            "https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/advisories/18.0.0/BRSA-ldtjz3bcx3qo.toml",
+            "https://github.com/util-linux/util-linux/security/advisories/GHSA-rh77-686x-2f2m",
+            "https://linux.oracle.com/cve/CVE-2026-78410.html",
+            "https://linux.oracle.com/errata/ELSA-2026-93461.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-78410",
+            "https://www.cve.org/CVERecord?id=CVE-2026-78410"
+          ],
+          "PublishedDate": "2026-09-02T16:17:23.983Z",
+          "LastModifiedDate": "2026-11-23T16:18:00.23Z"
+        }
+      ]
+    },
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "autocommand@2.2.2",
+          "Name": "autocommand",
+          "Identifier": {
+            "PURL": "pkg:pypi/autocommand@2.2.2",
+            "UID": "b82f2cd153c2cada",
+            "BOMRef": "pkg:pypi/autocommand@2.2.2?package-id=bfbbe8259d566b7f"
+          },
+          "Version": "2.2.2",
+          "Licenses": [
+            "LGPLv3"
+          ]
+        },
+        {
+          "ID": "backports-tarfile@1.2.0",
+          "Name": "backports-tarfile",
+          "Identifier": {
+            "PURL": "pkg:pypi/backports-tarfile@1.2.0",
+            "UID": "371859f6fb2c1fb5",
+            "BOMRef": "pkg:pypi/backports-tarfile@1.2.0?package-id=47c1fffdec2f3d6e"
+          },
+          "Version": "1.2.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "blinker@1.9.0",
+          "Name": "blinker",
+          "Identifier": {
+            "PURL": "pkg:pypi/blinker@1.9.0",
+            "UID": "1bc1ece6fa2260b5",
+            "BOMRef": "pkg:pypi/blinker@1.9.0?package-id=a48437fceab4f90b"
+          },
+          "Version": "1.9.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "click@8.5.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.1",
+            "UID": "e17830b61f76e54a",
+            "BOMRef": "pkg:pypi/click@8.5.1?package-id=f69d0347ed0f60b7"
+          },
+          "Version": "8.5.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "flask@3.0.0",
+          "Name": "flask",
+          "Identifier": {
+            "PURL": "pkg:pypi/flask@3.0.0",
+            "UID": "d5992346edd5a9c8",
+            "BOMRef": "pkg:pypi/flask@3.0.0?package-id=6f05f8c4f6335102"
+          },
+          "Version": "3.0.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "blinker@1.9.0",
+            "click@8.5.1",
+            "importlib-metadata@8.0.0",
+            "itsdangerous@2.2.0",
+            "jinja2@3.1.6",
+            "werkzeug@3.0.1"
+          ]
+        },
+        {
+          "ID": "importlib-metadata@8.0.0",
+          "Name": "importlib-metadata",
+          "Identifier": {
+            "PURL": "pkg:pypi/importlib-metadata@8.0.0",
+            "UID": "37cb1700bf84cf9b",
+            "BOMRef": "pkg:pypi/importlib-metadata@8.0.0?package-id=c18be44bb665820d"
+          },
+          "Version": "8.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "DependsOn": [
+            "packaging@26.4",
+            "typing-extensions@4.12.2",
+            "zipp@3.19.2"
+          ]
+        },
+        {
+          "ID": "inflect@7.3.1",
+          "Name": "inflect",
+          "Identifier": {
+            "PURL": "pkg:pypi/inflect@7.3.1",
+            "UID": "a32df4754cc47f52",
+            "BOMRef": "pkg:pypi/inflect@7.3.1?package-id=762a418c84e2c907"
+          },
+          "Version": "7.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "more-itertools@10.3.0",
+            "typeguard@4.3.0",
+            "typing-extensions@4.12.2"
+          ]
+        },
+        {
+          "ID": "itsdangerous@2.2.0",
+          "Name": "itsdangerous",
+          "Identifier": {
+            "PURL": "pkg:pypi/itsdangerous@2.2.0",
+            "UID": "156a55de98a5b9d5",
+            "BOMRef": "pkg:pypi/itsdangerous@2.2.0?package-id=dc221ddf005b99f4"
+          },
+          "Version": "2.2.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "jaraco-collections@5.1.0",
+          "Name": "jaraco-collections",
+          "Identifier": {
+            "PURL": "pkg:pypi/jaraco-collections@5.1.0",
+            "UID": "2baebaa22c9a3591",
+            "BOMRef": "pkg:pypi/jaraco-collections@5.1.0?package-id=df0168f5951e5054"
+          },
+          "Version": "5.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "jaraco-text@3.12.1"
+          ]
+        },
+        {
+          "ID": "jaraco-context@5.3.0",
+          "Name": "jaraco-context",
+          "Identifier": {
+            "PURL": "pkg:pypi/jaraco-context@5.3.0",
+            "UID": "2054c46b5ae5925",
+            "BOMRef": "pkg:pypi/jaraco-context@5.3.0?package-id=3387810e421946b2"
+          },
+          "Version": "5.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "backports-tarfile@1.2.0"
+          ]
+        },
+        {
+          "ID": "jaraco-functools@4.0.1",
+          "Name": "jaraco-functools",
+          "Identifier": {
+            "PURL": "pkg:pypi/jaraco-functools@4.0.1",
+            "UID": "cc4fd08b1ea7d1f0",
+            "BOMRef": "pkg:pypi/jaraco-functools@4.0.1?package-id=244edf93e711675e"
+          },
+          "Version": "4.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "more-itertools@10.3.0"
+          ]
+        },
+        {
+          "ID": "jaraco-text@3.12.1",
+          "Name": "jaraco-text",
+          "Identifier": {
+            "PURL": "pkg:pypi/jaraco-text@3.12.1",
+            "UID": "205541ae0b7e26de",
+            "BOMRef": "pkg:pypi/jaraco-text@3.12.1?package-id=c8d275746f2e48d2"
+          },
+          "Version": "3.12.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "autocommand@2.2.2",
+            "inflect@7.3.1",
+            "jaraco-context@5.3.0",
+            "jaraco-functools@4.0.1",
+            "more-itertools@10.3.0"
+          ]
+        },
+        {
+          "ID": "jinja2@3.1.6",
+          "Name": "jinja2",
+          "Identifier": {
+            "PURL": "pkg:pypi/jinja2@3.1.6",
+            "UID": "29cf2330f3462c83",
+            "BOMRef": "pkg:pypi/jinja2@3.1.6?package-id=c949c3f8404df9b6"
+          },
+          "Version": "3.1.6",
+          "DependsOn": [
+            "markupsafe@3.0.4"
+          ]
+        },
+        {
+          "ID": "markupsafe@3.0.4",
+          "Name": "markupsafe",
+          "Identifier": {
+            "PURL": "pkg:pypi/markupsafe@3.0.4",
+            "UID": "cba9a514436f566a",
+            "BOMRef": "pkg:pypi/markupsafe@3.0.4?package-id=c3de94f76bffe70a"
+          },
+          "Version": "3.0.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "more-itertools@10.3.0",
+          "Name": "more-itertools",
+          "Identifier": {
+            "PURL": "pkg:pypi/more-itertools@10.3.0",
+            "UID": "762adace5b51d763",
+            "BOMRef": "pkg:pypi/more-itertools@10.3.0?package-id=fb5585d2ea79f4a3"
+          },
+          "Version": "10.3.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "packaging@24.2",
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@24.2",
+            "UID": "aa13219c65b5be8f",
+            "BOMRef": "pkg:pypi/packaging@24.2?package-id=665be1634268fd3d"
+          },
+          "Version": "24.2",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-2-Clause",
+            "sha256:cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+          ]
+        },
+        {
+          "ID": "packaging@26.4",
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@26.4",
+            "UID": "404f6a14798f9725",
+            "BOMRef": "pkg:pypi/packaging@26.4?package-id=a1cf114a3b450f28"
+          },
+          "Version": "26.4",
+          "Licenses": [
+            "Apache-2.0 OR BSD-2-Clause"
+          ]
+        },
+        {
+          "ID": "pip@24.0",
+          "Name": "pip",
+          "Identifier": {
+            "PURL": "pkg:pypi/pip@24.0",
+            "UID": "50ae41f9678b711d",
+            "BOMRef": "pkg:pypi/pip@24.0?package-id=97afaffe2a3726b2"
+          },
+          "Version": "24.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "platformdirs@4.2.2",
+          "Name": "platformdirs",
+          "Identifier": {
+            "PURL": "pkg:pypi/platformdirs@4.2.2",
+            "UID": "e7b69394f8ae0499",
+            "BOMRef": "pkg:pypi/platformdirs@4.2.2?package-id=7d0d8c1bfbdd64bd"
+          },
+          "Version": "4.2.2",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "setuptools@79.0.1",
+          "Name": "setuptools",
+          "Identifier": {
+            "PURL": "pkg:pypi/setuptools@79.0.1",
+            "UID": "4d24c4d267aa6f45",
+            "BOMRef": "pkg:pypi/setuptools@79.0.1?package-id=8dcadec1e89ac876"
+          },
+          "Version": "79.0.1",
+          "DependsOn": [
+            "importlib-metadata@8.0.0",
+            "jaraco-functools@4.0.1",
+            "jaraco-text@3.12.1",
+            "more-itertools@10.3.0",
+            "packaging@26.4",
+            "pip@24.0",
+            "platformdirs@4.2.2",
+            "tomli@2.0.1",
+            "wheel@0.46.3"
+          ]
+        },
+        {
+          "ID": "tomli@2.0.1",
+          "Name": "tomli",
+          "Identifier": {
+            "PURL": "pkg:pypi/tomli@2.0.1",
+            "UID": "5678ffde4123f76a",
+            "BOMRef": "pkg:pypi/tomli@2.0.1?package-id=a23d162ff9432271"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "typeguard@4.3.0",
+          "Name": "typeguard",
+          "Identifier": {
+            "PURL": "pkg:pypi/typeguard@4.3.0",
+            "UID": "1de715b22eadd7b1",
+            "BOMRef": "pkg:pypi/typeguard@4.3.0?package-id=2232adc934b128f0"
+          },
+          "Version": "4.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "importlib-metadata@8.0.0",
+            "packaging@26.4",
+            "typing-extensions@4.12.2"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.12.2",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.12.2",
+            "UID": "73b1977315824dfa",
+            "BOMRef": "pkg:pypi/typing-extensions@4.12.2?package-id=4018f5690072588d"
+          },
+          "Version": "4.12.2",
+          "Licenses": [
+            "sha256:3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+          ]
+        },
+        {
+          "ID": "werkzeug@3.0.1",
+          "Name": "werkzeug",
+          "Identifier": {
+            "PURL": "pkg:pypi/werkzeug@3.0.1",
+            "UID": "400910308522e9c2",
+            "BOMRef": "pkg:pypi/werkzeug@3.0.1?package-id=282c5892e0086ee7"
+          },
+          "Version": "3.0.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "markupsafe@3.0.4"
+          ]
+        },
+        {
+          "ID": "wheel@0.45.1",
+          "Name": "wheel",
+          "Identifier": {
+            "PURL": "pkg:pypi/wheel@0.45.1",
+            "UID": "df818b0168bb2ffd",
+            "BOMRef": "pkg:pypi/wheel@0.45.1?package-id=323800775619a202"
+          },
+          "Version": "0.45.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "wheel@0.46.3",
+          "Name": "wheel",
+          "Identifier": {
+            "PURL": "pkg:pypi/wheel@0.46.3",
+            "UID": "ebece2621a314015",
+            "BOMRef": "pkg:pypi/wheel@0.46.3?package-id=bba14c17264768c5"
+          },
+          "Version": "0.46.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "packaging@26.4",
+            "setuptools@79.0.1"
+          ]
+        },
+        {
+          "ID": "zipp@3.19.2",
+          "Name": "zipp",
+          "Identifier": {
+            "PURL": "pkg:pypi/zipp@3.19.2",
+            "UID": "fb6b90b13c201e65",
+            "BOMRef": "pkg:pypi/zipp@3.19.2?package-id=2b9dc23e4230e55a"
+          },
+          "Version": "3.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "jaraco-functools@4.0.1",
+            "more-itertools@10.3.0"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-34069",
+          "VendorIDs": [
+            "GHSA-2g68-c3qc-8985"
+          ],
+          "PkgID": "werkzeug@3.0.1",
+          "PkgName": "werkzeug",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/werkzeug@3.0.1",
+            "UID": "400910308522e9c2",
+            "BOMRef": "pkg:pypi/werkzeug@3.0.1?package-id=282c5892e0086ee7"
+          },
+          "InstalledVersion": "3.0.1",
+          "FixedVersion": "3.0.3",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-34069",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:c46a9c82e8c5f0de05bf55560e754160973b756319fcfe723450f81e693b2cf9",
+          "Title": "python-werkzeug: user may execute code on a developer's machine",
+          "Description": "Werkzeug is a comprehensive WSGI web application library. The debugger in affected versions of Werkzeug can allow an attacker to execute code on a developer's machine under some circumstances. This requires the attacker to get the developer to interact with a domain and subdomain they control, and enter the debugger PIN, but if they are successful it allows access to the debugger even if it is only running on localhost. This also requires the attacker to guess a URL in the developer's application that will trigger the debugger. This vulnerability is fixed in 3.0.3.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-352"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "azure": 3,
+            "cbl-mariner": 3,
+            "ghsa": 3,
+            "photon": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-34069",
+            "https://advisory.echohq.com/cve/CVE-2024-34069",
+            "https://github.com/pallets/werkzeug",
+            "https://github.com/pallets/werkzeug/commit/3386395b24c7371db11a5b8eaac0c91da5362692",
+            "https://github.com/pallets/werkzeug/releases/tag/3.0.3",
+            "https://github.com/pallets/werkzeug/security/advisories/GHSA-2g68-c3qc-8985",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/werkzeug/PYSEC-2026-2043.yaml",
+            "https://lists.debian.org/debian-lts-announce/2025/02/msg00026.html",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/H4SH32AM3CTPMAAEOIDAN7VU565LO4IR",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/H4SH32AM3CTPMAAEOIDAN7VU565LO4IR/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/HFERFN7PINV4MOGMGA3DPIXJPDCYOEJZ",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/HFERFN7PINV4MOGMGA3DPIXJPDCYOEJZ/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-34069",
+            "https://pypi.org/project/werkzeug",
+            "https://security.netapp.com/advisory/ntap-20240614-0004",
+            "https://security.netapp.com/advisory/ntap-20240614-0004/",
+            "https://ubuntu.com/security/notices/USN-6799-1",
+            "https://www.cve.org/CVERecord?id=CVE-2024-34069"
+          ],
+          "PublishedDate": "2024-05-06T15:15:23.99Z",
+          "LastModifiedDate": "2026-06-17T07:32:50.85Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-24049",
+          "VendorIDs": [
+            "GHSA-8rrh-rw8j-w5fx"
+          ],
+          "PkgID": "wheel@0.45.1",
+          "PkgName": "wheel",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/wheel@0.45.1",
+            "UID": "df818b0168bb2ffd",
+            "BOMRef": "pkg:pypi/wheel@0.45.1?package-id=323800775619a202"
+          },
+          "InstalledVersion": "0.45.1",
+          "FixedVersion": "0.46.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-24049",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:9bd2274f373815e4857576e13e360646d326808e6f29ef755b6e6870253dfd58",
+          "Title": "wheel: wheel: Privilege Escalation or Arbitrary Code Execution via malicious wheel file unpacking",
+          "Description": "wheel is a command line tool for manipulating Python wheel files, as defined in PEP 427. In versions 0.40.0 through 0.46.1, the unpack function is vulnerable to file permission modification through mishandling of file permissions after extraction. The logic blindly trusts the filename from the archive header for the chmod operation, even though the extraction process itself might have sanitized the path. Attackers can craft a malicious wheel file that, when unpacked, changes the permissions of critical system files (e.g., /etc/passwd, SSH keys, config files), allowing for Privilege Escalation or arbitrary code execution by modifying now-writable scripts. This issue has been fixed in version 0.46.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-732"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 2,
+            "cbl-mariner": 2,
+            "ghsa": 3,
+            "nvd": 2,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+              "V3Score": 7.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+              "V3Score": 5.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+              "V3Score": 7.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:10184",
+            "https://access.redhat.com/errata/RHSA-2026:13545",
+            "https://access.redhat.com/errata/RHSA-2026:14020",
+            "https://access.redhat.com/errata/RHSA-2026:1504",
+            "https://access.redhat.com/errata/RHSA-2026:17599",
+            "https://access.redhat.com/errata/RHSA-2026:1902",
+            "https://access.redhat.com/errata/RHSA-2026:1939",
+            "https://access.redhat.com/errata/RHSA-2026:1942",
+            "https://access.redhat.com/errata/RHSA-2026:19712",
+            "https://access.redhat.com/errata/RHSA-2026:20089",
+            "https://access.redhat.com/errata/RHSA-2026:2090",
+            "https://access.redhat.com/errata/RHSA-2026:2106",
+            "https://access.redhat.com/errata/RHSA-2026:2139",
+            "https://access.redhat.com/errata/RHSA-2026:2675",
+            "https://access.redhat.com/errata/RHSA-2026:2681",
+            "https://access.redhat.com/errata/RHSA-2026:2694",
+            "https://access.redhat.com/errata/RHSA-2026:2695",
+            "https://access.redhat.com/errata/RHSA-2026:2710",
+            "https://access.redhat.com/errata/RHSA-2026:2754",
+            "https://access.redhat.com/errata/RHSA-2026:2762",
+            "https://access.redhat.com/errata/RHSA-2026:2823",
+            "https://access.redhat.com/errata/RHSA-2026:2865",
+            "https://access.redhat.com/errata/RHSA-2026:2866",
+            "https://access.redhat.com/errata/RHSA-2026:2900",
+            "https://access.redhat.com/errata/RHSA-2026:2925",
+            "https://access.redhat.com/errata/RHSA-2026:3461",
+            "https://access.redhat.com/errata/RHSA-2026:3462",
+            "https://access.redhat.com/errata/RHSA-2026:3713",
+            "https://access.redhat.com/errata/RHSA-2026:3782",
+            "https://access.redhat.com/errata/RHSA-2026:3958",
+            "https://access.redhat.com/errata/RHSA-2026:3959",
+            "https://access.redhat.com/errata/RHSA-2026:3960",
+            "https://access.redhat.com/errata/RHSA-2026:4185",
+            "https://access.redhat.com/errata/RHSA-2026:4215",
+            "https://access.redhat.com/errata/RHSA-2026:4271",
+            "https://access.redhat.com/errata/RHSA-2026:4942",
+            "https://access.redhat.com/errata/RHSA-2026:5119",
+            "https://access.redhat.com/errata/RHSA-2026:61628",
+            "https://access.redhat.com/errata/RHSA-2026:6192",
+            "https://access.redhat.com/errata/RHSA-2026:62115",
+            "https://access.redhat.com/errata/RHSA-2026:6555",
+            "https://access.redhat.com/errata/RHSA-2026:6562",
+            "https://access.redhat.com/errata/RHSA-2026:6565",
+            "https://access.redhat.com/errata/RHSA-2026:7250",
+            "https://access.redhat.com/security/cve/CVE-2026-24049",
+            "https://advisory.echohq.com/cve/CVE-2026-24049",
+            "https://bugzilla.redhat.com/2431959",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2431959",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-24049",
+            "https://errata.almalinux.org/9/ALSA-2026-1939.html",
+            "https://errata.rockylinux.org/RLSA-2026:1939",
+            "https://github.com/pypa/wheel",
+            "https://github.com/pypa/wheel/commit/7a7d2de96b22a9adf9208afcc9547e1001569fef",
+            "https://github.com/pypa/wheel/commit/934fe177ff912c8e03d5ae951d3805e1fd90ba5e",
+            "https://github.com/pypa/wheel/releases/tag/0.46.2",
+            "https://github.com/pypa/wheel/security/advisories/GHSA-8rrh-rw8j-w5fx",
+            "https://linux.oracle.com/cve/CVE-2026-24049.html",
+            "https://linux.oracle.com/errata/ELSA-2026-2090.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-24049",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-24049.json",
+            "https://ubuntu.com/security/notices/USN-8221-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-24049"
+          ],
+          "PublishedDate": "2026-01-22T05:16:23.157Z",
+          "LastModifiedDate": "2026-09-10T13:17:45.017Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Application,Owner,Repository,Commit,Reference ecosystem,Language reference size,Source archive path
+App1,Endri Kercuku,Local custom demo,N/A - Custom-built application,Python,8,App1/
+App2,Endri Kercuku,Local custom demo,N/A - Custom-built application,Python,22,App2/
+App3,Endri Kercuku,https://github.com/nickjj/docker-flask-example (README; confirm remote),d651354e46b536e8fc33a755333e220526bfa2fe,Python,42,App3/
+App4,Endri Kercuku,RealWorld Express/Prisma (exact remote must be confirmed),30b68e1e881462b2f4164ea09ab4c4f5699c7b0b,npm,103,App4/
+App5,Endri Kercuku,https://github.com/spring-projects/spring-petclinic,6b2ad3e46f086bcafdb102314a605e837f582e1e,Maven,107,App5/
+App6,Altonel Alushi,https://github.com/AE707/simple-rest-api,273f676331c0583852e214c2bf0c846ff72eb523,Python,36,app6/
+App7,Altonel Alushi,https://github.com/Jeb4dev/django-rest-api,2bf0540648f523bdab124c0c1ccf42277fca2810,Python,12,app7/
+App8,Altonel Alushi,https://github.com/caarmen/fastapi-postgres-docker-example,d3227f556313dca9272aaede903b60379a7c5d15,Python,13,app8/
+App9,Altonel Alushi,https://github.com/miguelgrinberg/microblog,a975ef64864354867c88e0ed3a17ba7d17dca752,Python,57,app9/
+App10,Altonel Alushi,https://github.com/dheeraj3choudhary/docker-project-flask-blog-sqlite-volumes,84e7c4ae3d6c91aeb88d1fb9cfa3d780ac052fc7,Python,8,app10/

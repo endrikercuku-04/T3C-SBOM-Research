@@ -1,0 +1,127 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a247da-465c-784a-8838-9cccdabf2c5b",
+  "CreatedAt": "2026-12-05T21:16:56.9245434+01:00",
+  "ArtifactName": "sbom-results\\cdxgen-image-cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Metadata": {
+    "OS": {
+      "Family": "none",
+      "Name": ""
+    }
+  },
+  "Results": [
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "Flask@3.1.0",
+          "Name": "Flask",
+          "Identifier": {
+            "PURL": "pkg:pypi/flask@3.1.0",
+            "UID": "d071467243ec9b2e",
+            "BOMRef": "pkg:pypi/flask@3.1.0"
+          },
+          "Version": "3.1.0"
+        },
+        {
+          "ID": "Jinja2@3.1.6",
+          "Name": "Jinja2",
+          "Identifier": {
+            "PURL": "pkg:pypi/jinja2@3.1.6",
+            "UID": "8ee922d7003003a2",
+            "BOMRef": "pkg:pypi/jinja2@3.1.6"
+          },
+          "Version": "3.1.6"
+        },
+        {
+          "ID": "MarkupSafe@3.0.4",
+          "Name": "MarkupSafe",
+          "Identifier": {
+            "PURL": "pkg:pypi/markupsafe@3.0.4",
+            "UID": "cf41072bc6d7e233",
+            "BOMRef": "pkg:pypi/markupsafe@3.0.4"
+          },
+          "Version": "3.0.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "Werkzeug@3.1.9",
+          "Name": "Werkzeug",
+          "Identifier": {
+            "PURL": "pkg:pypi/werkzeug@3.1.9",
+            "UID": "c7de2658249d8f4b",
+            "BOMRef": "pkg:pypi/werkzeug@3.1.9"
+          },
+          "Version": "3.1.9",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "blinker@1.9.0",
+          "Name": "blinker",
+          "Identifier": {
+            "PURL": "pkg:pypi/blinker@1.9.0",
+            "UID": "f880e33b8d869a04",
+            "BOMRef": "pkg:pypi/blinker@1.9.0"
+          },
+          "Version": "1.9.0"
+        },
+        {
+          "ID": "click@8.5.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.1",
+            "UID": "28c429580a801ad6",
+            "BOMRef": "pkg:pypi/click@8.5.1"
+          },
+          "Version": "8.5.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "itsdangerous@2.2.0",
+          "Name": "itsdangerous",
+          "Identifier": {
+            "PURL": "pkg:pypi/itsdangerous@2.2.0",
+            "UID": "a5632eb86eafedfc",
+            "BOMRef": "pkg:pypi/itsdangerous@2.2.0"
+          },
+          "Version": "2.2.0"
+        },
+        {
+          "ID": "pip@25.0.1",
+          "Name": "pip",
+          "Identifier": {
+            "PURL": "pkg:pypi/pip@25.0.1",
+            "UID": "1b9f035b3ceab768",
+            "BOMRef": "pkg:pypi/pip@25.0.1"
+          },
+          "Version": "25.0.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "psycopg2-binary@2.9.10",
+          "Name": "psycopg2-binary",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2-binary@2.9.10",
+            "UID": "2cd63bdb933ff955",
+            "BOMRef": "pkg:pypi/psycopg2-binary@2.9.10"
+          },
+          "Version": "2.9.10"
+        }
+      ]
+    }
+  ]
+}

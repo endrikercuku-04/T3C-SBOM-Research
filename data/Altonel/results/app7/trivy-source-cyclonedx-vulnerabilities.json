@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22d65-940b-7611-aff2-13fa84864cc5",
+  "CreatedAt": "2026-11-30T16:59:21.483400972Z",
+  "ArtifactName": "/output/trivy-source-cyclonedx.json",
+  "ArtifactType": "cyclonedx"
+}

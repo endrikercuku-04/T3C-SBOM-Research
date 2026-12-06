@@ -1,0 +1,245 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:a2919a0e-e0bb-460c-b200-4a88c9735718",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-05T21:35:55+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "d53d7fa8-7ddb-4a72-a08c-2f891b220c2e",
+      "type": "application",
+      "name": "/src",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "d47e75a4-2ef4-48ad-9984-afe2ebc1c792",
+      "type": "application",
+      "name": "requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/alembic@1.13.1",
+      "type": "library",
+      "name": "alembic",
+      "version": "1.13.1",
+      "purl": "pkg:pypi/alembic@1.13.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/email-validator@2.2.0",
+      "type": "library",
+      "name": "email-validator",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/email-validator@2.2.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi@0.110.0",
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.110.0",
+      "purl": "pkg:pypi/fastapi@0.110.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/passlib@1.7.4",
+      "type": "library",
+      "name": "passlib",
+      "version": "1.7.4",
+      "purl": "pkg:pypi/passlib@1.7.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic-settings@2.2.1",
+      "type": "library",
+      "name": "pydantic-settings",
+      "version": "2.2.1",
+      "purl": "pkg:pypi/pydantic-settings@2.2.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.6.4",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.6.4",
+      "purl": "pkg:pypi/pydantic@2.6.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/python-jose@3.3.0",
+      "type": "library",
+      "name": "python-jose",
+      "version": "3.3.0",
+      "purl": "pkg:pypi/python-jose@3.3.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/python-multipart@0.0.9",
+      "type": "library",
+      "name": "python-multipart",
+      "version": "0.0.9",
+      "purl": "pkg:pypi/python-multipart@0.0.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy@2.0.29",
+      "type": "library",
+      "name": "sqlalchemy",
+      "version": "2.0.29",
+      "purl": "pkg:pypi/sqlalchemy@2.0.29",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn@0.29.0",
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/uvicorn@0.29.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "d47e75a4-2ef4-48ad-9984-afe2ebc1c792",
+      "dependsOn": [
+        "pkg:pypi/alembic@1.13.1",
+        "pkg:pypi/email-validator@2.2.0",
+        "pkg:pypi/fastapi@0.110.0",
+        "pkg:pypi/passlib@1.7.4",
+        "pkg:pypi/pydantic-settings@2.2.1",
+        "pkg:pypi/pydantic@2.6.4",
+        "pkg:pypi/python-jose@3.3.0",
+        "pkg:pypi/python-multipart@0.0.9",
+        "pkg:pypi/sqlalchemy@2.0.29",
+        "pkg:pypi/uvicorn@0.29.0"
+      ]
+    },
+    {
+      "ref": "d53d7fa8-7ddb-4a72-a08c-2f891b220c2e",
+      "dependsOn": [
+        "d47e75a4-2ef4-48ad-9984-afe2ebc1c792"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/alembic@1.13.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/email-validator@2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/fastapi@0.110.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/passlib@1.7.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic-settings@2.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.6.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-jose@3.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-multipart@0.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sqlalchemy@2.0.29",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.29.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

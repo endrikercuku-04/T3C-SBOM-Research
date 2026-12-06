@@ -1,0 +1,311 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261201005939
+Username: DESKTOP-8F4LGNT\nelia
+RunAs User: DESKTOP-8F4LGNT\nelia
+Configuration Name: 
+Machine: DESKTOP-8F4LGNT (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-app9.ps1
+Process ID: 908
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+PS> docker version
+Client:
+ Version:           29.9.3
+ API version:       1.56
+ Go version:        go1.26.10
+ Git commit:        5457199
+ Built:             Tue Nov  3 21:46:10 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.100.1 (247138)
+ Engine:
+  Version:          29.9.3
+  API version:      1.56 (minimum version 1.40)
+  Go version:       go1.26.10
+  Git commit:       70efc0e
+  Built:            Tue Nov  3 21:41:42 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+PS> git -c core.autocrlf=false clone https://github.com/miguelgrinberg/microblog.git C:\Users\nelia\T3C-Research\app9
+Cloning into 'C:\Users\nelia\T3C-Research\app9'...
+remote: Enumerating objects: 443, done.
+remote: Total 443 (delta 0), reused 0 (delta 0), pack-reused 443 (from 1)
+Receiving objects: 100% (443/443), 117.04 KiB | 1.03 MiB/s, done.
+Resolving deltas: 100% (249/249), done.
+
+PS> git remote get-url origin > 'C:\Users\nelia\T3C-Research\results\app9\repository.txt'
+
+PS> git status --porcelain > 'C:\Users\nelia\T3C-Research\results\app9\source-status.txt'
+
+PS> git rev-parse HEAD > 'C:\Users\nelia\T3C-Research\results\app9\commit.txt'
+a975ef64864354867c88e0ed3a17ba7d17dca752
+PS> Get-Content requirements.txt
+aiosmtpd==1.4.4.post2
+alembic==1.12.1
+atpublic==4.0
+attrs==23.1.0
+Babel==2.13.1
+blinker==1.7.0
+certifi==2023.11.17
+charset-normalizer==3.3.2
+click==8.1.7
+defusedxml==0.7.1
+dnspython==2.4.2
+elastic-transport==8.10.0
+elasticsearch==8.11.0
+email-validator==2.1.0.post1
+Flask==3.0.0
+flask-babel==4.0.0
+Flask-HTTPAuth==4.8.0
+Flask-Login==0.6.3
+Flask-Mail==0.9.1
+Flask-Migrate==4.0.5
+Flask-Moment==1.0.5
+Flask-SQLAlchemy==3.1.1
+Flask-WTF==1.2.1
+greenlet==3.0.1
+gunicorn==21.2.0
+httpie==3.2.2
+idna==3.4
+itsdangerous==2.1.2
+Jinja2==3.1.2
+langdetect==1.0.9
+Mako==1.3.0
+markdown-it-py==3.0.0
+MarkupSafe==2.1.3
+mdurl==0.1.2
+multidict==6.0.4
+packaging==23.2
+psycopg2-binary==2.9.9
+Pygments==2.17.1
+PyJWT==2.8.0
+PySocks==1.7.1
+python-dotenv==1.0.0
+pytz==2023.3.post1
+redis==5.0.1
+requests==2.31.0
+requests-toolbelt==1.0.0
+rich==13.7.0
+rq==1.15.1
+setuptools==68.2.2
+six==1.16.0
+SQLAlchemy==2.0.23
+typing_extensions==4.8.0
+urllib3==2.1.0
+Werkzeug==3.0.1
+WTForms==3.1.1
+
+PS> docker pull python:3.11-slim
+
+
+PS> docker image inspect python:3.11-slim > 'C:\Users\nelia\T3C-Research\results\app9\base-image-inspect.json'
+
+PS> docker build -f C:\Users\nelia\T3C-Research\results\app9\Dockerfile.study -t t3c-app9:study .
+
+
+PS> docker run -d --name t3c-app9-web -p 127.0.0.1:8009:5000 t3c-app9:study
+
+PS> Invoke-WebRequest -UseBasicParsing http://127.0.0.1:8009/auth/login
+PS>TerminatingError(Invoke-WebRequest): "The underlying connection was closed: The connection was closed unexpectedly."
+HTTP 200
+
+PS> docker exec t3c-app9-web python -c 'import sqlite3; from config import Config; p=Config.SQLALCHEMY_DATABASE_URI.removeprefix(''sqlite:///''); c=sqlite3.connect(''file:''+p+''?mode=ro'', uri=True); print(c.execute(''SELECT COUNT(*) FROM user'').fetchone()); print(c.execute(''SELECT COUNT(*) FROM post'').fetchone())' > 'C:\Users\nelia\T3C-Research\results\app9\database-smoke-test.txt'
+(0,)
+(0,)
+
+PS> docker ps --filter name=t3c-app9-web
+
+
+PS> docker exec t3c-app9-web python -m pip freeze > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-python.txt'
+
+PS> docker exec t3c-app9-web python -m pip freeze --all > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-python-all.txt'
+
+PS> docker exec t3c-app9-web dpkg-query -W '-f=${Package}\t${Version}\t${db:Status-Status}\n' > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-os.tsv'
+
+PS> docker exec t3c-app9-web cat /etc/os-release > 'C:\Users\nelia\T3C-Research\results\app9\os-release.txt'
+
+PS> docker image inspect t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\image-inspect.json'
+PS> Get-Content 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-python.txt'
+aiosmtpd==1.4.4.post2
+alembic==1.12.1
+atpublic==4.0
+attrs==23.1.0
+Babel==2.13.1
+blinker==1.7.0
+certifi==2023.11.17
+cffi==2.1.1
+charset-normalizer==3.3.2
+click==8.1.7
+cryptography==50.0.2
+defusedxml==0.7.1
+dnspython==2.4.2
+elastic-transport==8.10.0
+elasticsearch==8.11.0
+email-validator==2.1.0.post1
+Flask==3.0.0
+flask-babel==4.0.0
+Flask-HTTPAuth==4.8.0
+Flask-Login==0.6.3
+Flask-Mail==0.9.1
+Flask-Migrate==4.0.5
+Flask-Moment==1.0.5
+Flask-SQLAlchemy==3.1.1
+Flask-WTF==1.2.1
+greenlet==3.0.1
+gunicorn==21.2.0
+httpie==3.2.2
+idna==3.4
+itsdangerous==2.1.2
+Jinja2==3.1.2
+langdetect==1.0.9
+Mako==1.3.0
+markdown-it-py==3.0.0
+MarkupSafe==2.1.3
+mdurl==0.1.2
+multidict==6.0.4
+packaging==23.2
+psycopg2-binary==2.9.9
+pycparser==3.12
+Pygments==2.17.1
+PyJWT==2.8.0
+PyMySQL==1.2.4
+PySocks==1.7.1
+python-dotenv==1.0.0
+pytz==2023.3.post1
+redis==5.0.1
+requests==2.31.0
+requests-toolbelt==1.0.0
+rich==13.7.0
+rq==1.15.1
+six==1.16.0
+SQLAlchemy==2.0.23
+typing_extensions==4.8.0
+urllib3==2.1.0
+Werkzeug==3.0.1
+WTForms==3.1.1
+
+Python PythonAll Debian
+------ --------- ------
+    57        60     87
+
+
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro anchore/syft:v1.55.0 dir:/src -o cyclonedx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-cyclonedx.json'
+
+PS> docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app9:study -o cyclonedx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-cyclonedx.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format cyclonedx /src > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-cyclonedx.json'
+
+PS> docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format cyclonedx t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-cyclonedx.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro anchore/syft:v1.55.0 dir:/src -o spdx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-spdx.json'
+
+PS> docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app9:study -o spdx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-spdx.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format spdx-json /src > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-spdx.json'
+
+PS> docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format spdx-json t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-spdx.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v C:\Users\nelia\T3C-Research\results\app9:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t python -o /output/cdxgen-source-cyclonedx.json /src
+
+
+PS> docker save -o C:\Users\nelia\T3C-Research\results\app9\app9-image.tar t3c-app9:study
+
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t docker -o /output/cdxgen-image-cyclonedx.json /output/app9-image.tar
+
+cdxgen-image-cyclonedx.json: 2185 components
+cdxgen-source-cyclonedx.json: 53 components
+syft-image-cyclonedx.json: 2987 components
+syft-source-cyclonedx.json: 55 components
+trivy-image-cyclonedx.json: 148 components
+trivy-source-cyclonedx.json: 55 components
+
+Name                          Length
+----                          ------
+cdxgen-image-cyclonedx.json  2257332
+cdxgen-source-cyclonedx.json   23725
+syft-image-cyclonedx.json    1233957
+syft-source-cyclonedx.json    106743
+trivy-image-cyclonedx.json    275756
+trivy-source-cyclonedx.json    24994
+
+
+
+Name                    Length
+----                    ------
+syft-image-spdx.json   2726481
+syft-source-spdx.json   177464
+trivy-image-spdx.json   353573
+trivy-source-spdx.json   57661
+
+
+PS> Import-Csv 'C:\Users\nelia\T3C-Research\results\app9\accuracy-metrics.csv' | Format-Table -AutoSize
+
+SBOM                         Scope  TP FP_scope FN Precision Recall F1
+----                         -----  -- -------- -- --------- ------ --
+cdxgen-image-cyclonedx.json  Python 57 23       0  71.25     100    83.21
+cdxgen-image-cyclonedx.json  Debian 87 35       0  71.31     100    83.25
+cdxgen-source-cyclonedx.json Python 53 0        4  100       92.98  96.36
+syft-image-cyclonedx.json    Python 57 3        0  95        100    97.44
+syft-image-cyclonedx.json    Debian 87 0        0  100       100    100
+syft-source-cyclonedx.json   Python 53 1        4  98.15     92.98  95.5
+trivy-image-cyclonedx.json   Python 57 3        0  95        100    97.44
+trivy-image-cyclonedx.json   Debian 87 0        0  100       100    100
+trivy-source-cyclonedx.json  Python 53 1        4  98.15     92.98  95.5
+
+
+
+PS> docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --scanners vuln --severity HIGH,CRITICAL --format json t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-direct-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\cdxgen-image-cyclonedx-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\cdxgen-source-cyclonedx-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-cyclonedx-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-cyclonedx-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-cyclonedx-vulnerabilities.json'
+
+PS> docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-cyclonedx-vulnerabilities.json'
+PS> Import-Csv 'C:\Users\nelia\T3C-Research\results\app9\vulnerability-metrics.csv' | Format-Table -AutoSize
+
+Scan                                         Findings High Critical UniqueIDs Matched Recall
+----                                         -------- ---- -------- --------- ------- ------
+cdxgen-image-cyclonedx-vulnerabilities.json  25       23   2        25        23      62.16
+cdxgen-source-cyclonedx-vulnerabilities.json 21       19   2        21        21      56.76
+syft-image-cyclonedx-vulnerabilities.json    29       27   2        29        29      78.38
+syft-source-cyclonedx-vulnerabilities.json   23       21   2        23        23      62.16
+trivy-direct-vulnerabilities.json            77       75   2        37        37      100
+trivy-image-cyclonedx-vulnerabilities.json   77       75   2        37        37      100
+trivy-source-cyclonedx-vulnerabilities.json  23       21   2        23        23      62.16
+
+
+
+PS> docker stop t3c-app9-web
+
+**********************
+Windows PowerShell transcript end
+End time: 20261201010954
+**********************

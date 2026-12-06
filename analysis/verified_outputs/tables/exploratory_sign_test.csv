@@ -1,0 +1,4 @@
+Tool,Improved,Declined,Tied,ExactTwoSidedP
+cdxgen,5,1,4,0.21875
+syft,8,0,2,0.0078125
+trivy,7,1,2,0.0703125

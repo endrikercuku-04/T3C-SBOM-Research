@@ -1,0 +1,4 @@
+"Application","SBOM","Ecosystem","GroundTruth","Detected","TP","FN","UnverifiedExtra","ReferencePrecision","Recall","ReferenceF1"
+"sbom-demo-4","cdxgen-image-cdx.json","apk","20","24","20","0","4","83.33","100","90.91"
+"sbom-demo-4","syft-image-cdx.json","apk","20","20","20","0","0","100","100","100"
+"sbom-demo-4","trivy-image-cdx.json","apk","20","20","20","0","0","100","100","100"

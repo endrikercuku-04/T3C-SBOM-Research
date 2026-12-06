@@ -1,0 +1,7 @@
+services:
+  web:
+    image: t3c-app7:study
+    ports: !override
+      - "127.0.0.1:8007:8000"
+    volumes: !reset []
+    command: python manage.py runserver 0.0.0.0:8000

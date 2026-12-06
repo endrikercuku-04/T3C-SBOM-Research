@@ -1,0 +1,701 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261201011357
+Username: DESKTOP-8F4LGNT\nelia
+RunAs User: DESKTOP-8F4LGNT\nelia
+Configuration Name: 
+Machine: DESKTOP-8F4LGNT (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-app10.ps1
+Process ID: 2572
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+PS>
+docker
+ version
+
+Client:
+ Version:           29.9.3
+ API version:       1.56
+ Go version:        go1.26.10
+ Git commit:        5457199
+ Built:             Tue Nov  3 21:46:10 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.100.1 (247138)
+ Engine:
+  Version:          29.9.3
+  API version:      1.56 (minimum version 1.40)
+  Go version:       go1.26.10
+  Git commit:       70efc0e
+  Built:            Tue Nov  3 21:41:42 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+PS>
+git
+ -c
+ core.autocrlf=false
+ clone
+ https://github.com/dheeraj3choudhary/docker-project-flask-blog-sqlite-volumes.git
+ C:\Users\nelia\T3C-Research\app10
+
+git.exe : Cloning into 'C:\Users\nelia\T3C-Research\app10'...
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'C...earch\app10'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+PS>
+git
+ remote
+ get-url
+ origin
+ > 'C:\Users\nelia\T3C-Research\results\app10\repository.txt'
+
+
+PS>
+git
+ status
+ --porcelain
+ > 'C:\Users\nelia\T3C-Research\results\app10\source-status.txt'
+
+
+PS>
+git
+ rev-parse
+ HEAD
+ > 'C:\Users\nelia\T3C-Research\results\app10\commit.txt'
+
+84e7c4ae3d6c91aeb88d1fb9cfa3d780ac052fc7
+PS> Get-Content requirements.txt
+Flask==3.0.0
+Werkzeug==3.0.1
+PS> Get-Content Dockerfile.study
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN python -m pip install --no-cache-dir -r requirements.txt
+COPY app.py .
+COPY templates ./templates
+RUN mkdir -p /data
+EXPOSE 5000
+CMD ["python", "-c", "from app import app, init_db; init_db(); app.run(host='0.0.0.0', port=5000, debug=False)"]
+
+PS>
+docker
+ pull
+ python:3.11-slim
+
+
+PS>
+docker
+ image
+ inspect
+ python:3.11-slim
+ > 'C:\Users\nelia\T3C-Research\results\app10\base-image-inspect.json'
+
+
+PS>
+docker
+ build
+ --progress=plain
+ -f
+ C:\Users\nelia\T3C-Research\results\app10\Dockerfile.study
+ -t
+ t3c-app10:study
+ .
+
+docker.exe : #0 building with "desktop-linux" instance using docker driver
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+PS>
+docker
+ run
+ -d
+ --name
+ t3c-app10-web
+ -p
+ 127.0.0.1:8010:5000
+ -v
+ t3c-app10-data:/data
+ t3c-app10:study
+
+d30f33dd0f095d4b0edf61468fb8d4203881f5349b7b1cd5a78c36557fdeb1e4
+PS> Invoke-WebRequest -UseBasicParsing http://127.0.0.1:8010/
+PS>TerminatingError(Invoke-WebRequest): "The underlying connection was closed: The connection was closed unexpectedly."
+HTTP 200
+
+PS>
+docker
+ exec
+ t3c-app10-web
+ python
+ -c
+ 'import sqlite3; c=sqlite3.connect(''file:/data/blog.db?mode=ro'',uri=True); print(c.execute(''SELECT COUNT(*) FROM posts'').fetchone())'
+ > 'C:\Users\nelia\T3C-Research\results\app10\database-smoke-test.txt'
+
+(1,)
+
+PS>
+docker
+ ps
+ --filter
+ name=t3c-app10-web
+
+CONTAINER ID   IMAGE             COMMAND                  CREATED         STATUS         PORTS                      NAMES
+d30f33dd0f09   t3c-app10:study   "python -c 'from appΓÇª"   3 seconds ago   Up 2 seconds   127.0.0.1:8010->5000/tcp   t3c-app10-web
+
+PS>
+docker
+ exec
+ t3c-app10-web
+ python
+ -m
+ pip
+ freeze
+ > 'C:\Users\nelia\T3C-Research\results\app10\ground-truth-python.txt'
+
+
+PS>
+docker
+ exec
+ t3c-app10-web
+ python
+ -m
+ pip
+ freeze
+ --all
+ > 'C:\Users\nelia\T3C-Research\results\app10\ground-truth-python-all.txt'
+
+
+PS>
+docker
+ exec
+ t3c-app10-web
+ dpkg-query
+ -W
+ '-f=${Package}\t${Version}\t${db:Status-Status}\n'
+ > 'C:\Users\nelia\T3C-Research\results\app10\ground-truth-os.tsv'
+
+
+PS>
+docker
+ exec
+ t3c-app10-web
+ cat
+ /etc/os-release
+ > 'C:\Users\nelia\T3C-Research\results\app10\os-release.txt'
+
+
+PS>
+docker
+ image
+ inspect
+ t3c-app10:study
+ > 'C:\Users\nelia\T3C-Research\results\app10\image-inspect.json'
+
+PS> Get-Content 'C:\Users\nelia\T3C-Research\results\app10\ground-truth-python.txt'
+blinker==1.9.0
+click==8.5.1
+Flask==3.0.0
+itsdangerous==2.2.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+packaging==26.4
+Werkzeug==3.0.1
+
+Python PythonAll Debian
+------ --------- ------
+     8        11     87
+
+
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\app10:/src:ro
+ anchore/syft:v1.55.0
+ dir:/src
+ -o
+ cyclonedx-json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-source-cyclonedx.json'
+
+docker.exe : [0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the 
+given path (which is not ideal)
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([0000]  WARN no...h is not ideal):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+PS>
+docker
+ run
+ --rm
+ -v
+ /var/run/docker.sock:/var/run/docker.sock
+ anchore/syft:v1.55.0
+ docker:t3c-app10:study
+ -o
+ cyclonedx-json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-image-cyclonedx.json'
+
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\app10:/src:ro
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ fs
+ --format
+ cyclonedx
+ /src
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-source-cyclonedx.json'
+
+docker.exe : 2026-12-01T00:16:06Z	INFO	"--format cyclonedx" disables security scanning. Specify "--scanners vuln" 
+explicitly if you want to include vulnerabilities in the "cyclonedx" report.
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...lonedx" report.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:16:07Z	WARN	[pip] Unable to find python `site-packages` directory. License detection is skipped.	
+err="unable to find path to Python executable"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ /var/run/docker.sock:/var/run/docker.sock
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ image
+ --format
+ cyclonedx
+ t3c-app10:study
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-image-cyclonedx.json'
+
+docker.exe : 2026-12-01T00:16:07Z	INFO	"--format cyclonedx" disables security scanning. Specify "--scanners vuln" 
+explicitly if you want to include vulnerabilities in the "cyclonedx" report.
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...lonedx" report.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:16:10Z	INFO	Detected OS	family="debian" version="13.8"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\app10:/src:ro
+ anchore/syft:v1.55.0
+ dir:/src
+ -o
+ spdx-json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-source-spdx.json'
+
+docker.exe : [0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the 
+given path (which is not ideal)
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([0000]  WARN no...h is not ideal):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+PS>
+docker
+ run
+ --rm
+ -v
+ /var/run/docker.sock:/var/run/docker.sock
+ anchore/syft:v1.55.0
+ docker:t3c-app10:study
+ -o
+ spdx-json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-image-spdx.json'
+
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\app10:/src:ro
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ fs
+ --format
+ spdx-json
+ /src
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-source-spdx.json'
+
+docker.exe : 2026-12-01T00:16:20Z	INFO	"--format spdx-json" disables security scanning. Specify "--scanners vuln" 
+explicitly if you want to include vulnerabilities in the "spdx-json" report.
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...x-json" report.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:16:20Z	WARN	[pip] Unable to find python `site-packages` directory. License detection is skipped.	
+err="unable to find path to Python executable"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ /var/run/docker.sock:/var/run/docker.sock
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ image
+ --format
+ spdx-json
+ t3c-app10:study
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-image-spdx.json'
+
+docker.exe : 2026-12-01T00:16:21Z	INFO	"--format spdx-json" disables security scanning. Specify "--scanners vuln" 
+explicitly if you want to include vulnerabilities in the "spdx-json" report.
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...x-json" report.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:16:21Z	INFO	Detected OS	family="debian" version="13.8"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\app10:/src:ro
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ ghcr.io/cyclonedx/cdxgen:13.2.0
+ -t
+ python
+ -o
+ /output/cdxgen-source-cyclonedx.json
+ /src
+
+docker.exe : 
++------------------------+------------+--------------------------+----------------------------------------------------+
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (+--------------...--------------+:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+|                                           SECURE MODE: Environment audit                                            |
+
+PS>
+docker
+ save
+ -o
+ C:\Users\nelia\T3C-Research\results\app10\app10-image.tar
+ t3c-app10:study
+
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ ghcr.io/cyclonedx/cdxgen:13.2.0
+ -t
+ docker
+ -o
+ /output/cdxgen-image-cyclonedx.json
+ /output/app10-image.tar
+
+docker.exe : 
++------------------------+------------+--------------------------+----------------------------------------------------+
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (+--------------...--------------+:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+|                                           SECURE MODE: Environment audit                                            |
+cdxgen-image-cyclonedx.json: 2069 components
+cdxgen-source-cyclonedx.json: 7 components
+syft-image-cyclonedx.json: 2861 components
+syft-source-cyclonedx.json: 3 components
+trivy-image-cyclonedx.json: 115 components
+trivy-source-cyclonedx.json: 3 components
+
+Name                          Length
+----                          ------
+cdxgen-image-cyclonedx.json  2123461
+cdxgen-source-cyclonedx.json    5471
+syft-image-cyclonedx.json    1074255
+syft-source-cyclonedx.json      3585
+trivy-image-cyclonedx.json    235687
+trivy-source-cyclonedx.json     2377
+
+
+
+Name                    Length
+----                    ------
+syft-image-spdx.json   2453941
+syft-source-spdx.json     6226
+trivy-image-spdx.json   282222
+trivy-source-spdx.json    4075
+
+
+PS> Import-Csv 'C:\Users\nelia\T3C-Research\results\app10\accuracy-metrics.csv' | Format-Table -AutoSize
+
+SBOM                         Scope  TP FP_scope FN Precision Recall F1
+----                         -----  -- -------- -- --------- ------ --
+cdxgen-image-cyclonedx.json  Python 8  19       0  29.63     100    45.71
+cdxgen-image-cyclonedx.json  Debian 87 35       0  71.31     100    83.25
+cdxgen-source-cyclonedx.json Python 7  0        1  100       87.5   93.33
+syft-image-cyclonedx.json    Python 8  19       0  29.63     100    45.71
+syft-image-cyclonedx.json    Debian 87 0        0  100       100    100
+syft-source-cyclonedx.json   Python 2  0        6  100       25     40
+trivy-image-cyclonedx.json   Python 8  19       0  29.63     100    45.71
+trivy-image-cyclonedx.json   Debian 87 0        0  100       100    100
+trivy-source-cyclonedx.json  Python 2  0        6  100       25     40
+
+
+
+PS>
+docker
+ run
+ --rm
+ -v
+ /var/run/docker.sock:/var/run/docker.sock
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ image
+ --scanners
+ vuln
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ t3c-app10:study
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-direct-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:27Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:27Z	INFO	Detected OS	family="debian" version="13.8"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/cdxgen-image-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\cdxgen-image-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:28Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:28Z	INFO	Detected SBOM format	format="cyclonedx-json"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/cdxgen-source-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\cdxgen-source-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:29Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:29Z	INFO	Detected SBOM format	format="cyclonedx-json"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/syft-image-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-image-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:30Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:30Z	INFO	Detected SBOM format	format="cyclonedx-json"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/syft-source-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\syft-source-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:31Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:31Z	INFO	Detected SBOM format	format="cyclonedx-json"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/trivy-image-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-image-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:32Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:32Z	INFO	Detected SBOM format	format="cyclonedx-json"
+
+PS>
+docker
+ run
+ --rm
+ -v
+ C:\Users\nelia\T3C-Research\results\app10:/output
+ -v
+ trivy-cache:/root/.cache/trivy
+ aquasec/trivy:0.76.2
+ sbom
+ --skip-db-update
+ --severity
+ HIGH,CRITICAL
+ --format
+ json
+ /output/trivy-source-cyclonedx.json
+ > 'C:\Users\nelia\T3C-Research\results\app10\trivy-source-cyclonedx-vulnerabilities.json'
+
+docker.exe : 2026-12-01T00:17:33Z	INFO	[vuln] Vulnerability scanning is enabled
+At C:\Users\nelia\T3C-Research\scripts\run-app10.ps1:35 char:16
++     $lines = @(& $exe @arguments 2> "$stem.stderr.log")
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-01T00:1...ning is enabled:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+2026-12-01T00:17:33Z	INFO	Detected SBOM format	format="cyclonedx-json"
+PS> Import-Csv 'C:\Users\nelia\T3C-Research\results\app10\vulnerability-metrics.csv' | Format-Table -AutoSize
+
+Scan                                         Findings High Critical UniqueIDs Matched Recall
+----                                         -------- ---- -------- --------- ------- ------
+cdxgen-image-cyclonedx-vulnerabilities.json  3        3    0        3         3       17.65
+cdxgen-source-cyclonedx-vulnerabilities.json 1        1    0        1         1       5.88
+syft-image-cyclonedx-vulnerabilities.json    8        8    0        8         8       47.06
+syft-source-cyclonedx-vulnerabilities.json   1        1    0        1         1       5.88
+trivy-direct-vulnerabilities.json            57       57   0        17        17      100
+trivy-image-cyclonedx-vulnerabilities.json   57       57   0        17        17      100
+trivy-source-cyclonedx-vulnerabilities.json  1        1    0        1         1       5.88
+
+
+
+PS>
+docker
+ stop
+ t3c-app10-web
+
+t3c-app10-web
+**********************
+Windows PowerShell transcript end
+End time: 20261201011751
+**********************

@@ -1,0 +1,7 @@
+sha256:c12655c0e61bc848558a268c7571c32e1af61ec88a2c1685c1a1bedeebb431e4 ["sbom-demo-app:latest"] ["sbom-demo-app@sha256:c12655c0e61bc848558a268c7571c32e1af61ec88a2c1685c1a1bedeebb431e4"]
+sha256:65f5b8292783d037aa99569dd9df911b4aafdc4364da461b1d8782845c87d479 ["sbom-demo-2-app:latest"] ["sbom-demo-2-app@sha256:65f5b8292783d037aa99569dd9df911b4aafdc4364da461b1d8782845c87d479"]
+sha256:26cd77731b9b97b02eece35edeb6f6ec842e15f6192db841da3f7af56af4cc85 ["helloflask-web:latest"] ["helloflask-web@sha256:26cd77731b9b97b02eece35edeb6f6ec842e15f6192db841da3f7af56af4cc85"]
+sha256:d398f2157f73bc5c6d9399ef31aab80d3ea71ca8eeec3736a46d5786a07670d1 ["sbom-demo-4-app:latest"] ["sbom-demo-4-app@sha256:d398f2157f73bc5c6d9399ef31aab80d3ea71ca8eeec3736a46d5786a07670d1"]
+sha256:eecf2c43ff2d65950bcada4d583295a6a41aa4171f36d6d99b85e111b9cc45f9 ["sbom-demo-5-app:latest"] ["sbom-demo-5-app@sha256:eecf2c43ff2d65950bcada4d583295a6a41aa4171f36d6d99b85e111b9cc45f9"]
+sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb ["aquasec/trivy:0.76.2"] ["aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"]
+sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e ["ghcr.io/cyclonedx/cdxgen:latest"] ["ghcr.io/cyclonedx/cdxgen@sha256:fe06e0320a76aa15fab6542caa0db5a44fcb1ff12af5146d4bef03e8920d444e"]

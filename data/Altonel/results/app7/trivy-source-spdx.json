@@ -1,0 +1,40 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "/src",
+  "documentNamespace": "http://trivy.dev/repository//src-cf6b6e48-d513-4581-a5cc-159ee14eef99",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.76.2"
+    ],
+    "created": "2026-11-30T16:55:45Z"
+  },
+  "packages": [
+    {
+      "name": "/src",
+      "SPDXID": "SPDXRef-Repository-3823c77ab348dd7b",
+      "downloadLocation": "git+/src",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-30T16:55:45Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-3823c77ab348dd7b",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

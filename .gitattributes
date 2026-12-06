@@ -1,0 +1,6 @@
+# Raw source and experimental evidence should remain byte-identical.
+data/** -text -eol
+*.png binary
+*.docx binary
+*.pptx binary
+*.pdf binary

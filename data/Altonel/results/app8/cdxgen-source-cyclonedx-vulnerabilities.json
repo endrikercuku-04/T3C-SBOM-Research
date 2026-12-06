@@ -1,0 +1,89 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22ed2-23c3-7432-ab8e-6e0325adb837",
+  "CreatedAt": "2026-11-30T23:37:33.379278701Z",
+  "ArtifactName": "/output/cdxgen-source-cyclonedx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "SQLAlchemy@2.0.11",
+          "Name": "SQLAlchemy",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlalchemy@2.0.11",
+            "UID": "9137bf7cae337065",
+            "BOMRef": "pkg:pypi/sqlalchemy@2.0.11"
+          },
+          "Version": "2.0.11"
+        },
+        {
+          "ID": "fastapi@0.95.1",
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.95.1",
+            "UID": "a1064cdaeaafaf04",
+            "BOMRef": "pkg:pypi/fastapi@0.95.1"
+          },
+          "Version": "0.95.1"
+        },
+        {
+          "ID": "psycopg2@2.9.6",
+          "Name": "psycopg2",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2@2.9.6",
+            "UID": "ff0555cb9bcd33ab",
+            "BOMRef": "pkg:pypi/psycopg2@2.9.6"
+          },
+          "Version": "2.9.6"
+        },
+        {
+          "ID": "pydantic@1.10.7",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@1.10.7",
+            "UID": "b3cdac55e59c40d0",
+            "BOMRef": "pkg:pypi/pydantic@1.10.7"
+          },
+          "Version": "1.10.7"
+        },
+        {
+          "ID": "python-dotenv@1.0.0",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.0.0",
+            "UID": "4ebdf235c925ce58",
+            "BOMRef": "pkg:pypi/python-dotenv@1.0.0"
+          },
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "src@latest",
+          "Name": "src",
+          "Identifier": {
+            "PURL": "pkg:pypi/src@latest",
+            "UID": "8e6bc1a7a9c15eb2",
+            "BOMRef": "pkg:pypi/src@latest"
+          },
+          "Version": "latest"
+        },
+        {
+          "ID": "uvicorn@0.22.0",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.22.0",
+            "UID": "40d08cca33788cfd",
+            "BOMRef": "pkg:pypi/uvicorn@0.22.0"
+          },
+          "Version": "0.22.0"
+        }
+      ]
+    }
+  ]
+}

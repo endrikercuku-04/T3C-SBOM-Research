@@ -1,0 +1,23 @@
+# Local credentials, state and generated caches
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+*.tar
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+analysis/reproduced/
+.DS_Store
+Thumbs.db

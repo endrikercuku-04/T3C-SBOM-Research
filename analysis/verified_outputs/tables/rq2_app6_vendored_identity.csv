@@ -1,0 +1,7 @@
+Application,Origin,Tool,ReferencePairs,IdentityMatches,NotMatched,Interpretation
+App6,system,syft,18,0,18,Identity overlap only; location/vendoring not verified
+App6,system,trivy,18,2,16,Identity overlap only; location/vendoring not verified
+App6,system,cdxgen,18,0,18,Identity overlap only; location/vendoring not verified
+App6,venv,syft,18,1,17,Identity overlap only; location/vendoring not verified
+App6,venv,trivy,18,18,0,Identity overlap only; location/vendoring not verified
+App6,venv,cdxgen,18,1,17,Identity overlap only; location/vendoring not verified

@@ -1,0 +1,43 @@
+T3-C Research - App1 to App5
+Experimental Limitations
+
+1. App1 and App2 are custom-built applications
+   and do not have original Git commit hashes.
+
+2. OS-level ground truth was not collected
+   for App1 and App2.
+
+3. App3 OS package matching requires further
+   verification of package names and versions.
+
+4. App5 cdxgen source scanning encountered
+   a Gradle Java 17 toolchain error, although
+   an SBOM was generated.
+
+5. Reference precision and F1 are calculated
+   against the available ground truth.
+   Extra components are not automatically
+   classified as false positives.
+
+6. Vulnerability scanning focused on HIGH
+   and CRITICAL severity findings.
+
+7. The Trivy vulnerability database was
+   updated between some scans.
+
+8. Trivy could not identify the OS family
+   from the cdxgen image SBOMs of App1 and App2.
+
+9. cdxgen exports SPDX 3.0.1 JSON-LD.
+   SPDX structures differ between generators.
+
+10. Vulnerability counts represent findings,
+    not necessarily unique CVEs. Zero findings
+    do not prove the absence of vulnerabilities.
+
+11. Some SBOM formats were generated in
+    separate runs. Dependency resolution and
+    scan scope may differ between runs.
+
+12. Accuracy metrics currently evaluate
+    CycloneDX SBOMs.

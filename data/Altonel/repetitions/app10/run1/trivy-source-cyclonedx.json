@@ -1,0 +1,101 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:987dcc6a-e5bb-4f92-917a-a96803a29bb7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-05T22:01:02+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "a62a75b7-dca1-4aaa-bec9-e4ff6fb85e7d",
+      "type": "application",
+      "name": "/src",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "e01d2774-67b7-4c1d-bb3e-13a52bcc830d",
+      "type": "application",
+      "name": "requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/flask@3.0.0",
+      "type": "library",
+      "name": "Flask",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/flask@3.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/werkzeug@3.0.1",
+      "type": "library",
+      "name": "Werkzeug",
+      "version": "3.0.1",
+      "purl": "pkg:pypi/werkzeug@3.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "a62a75b7-dca1-4aaa-bec9-e4ff6fb85e7d",
+      "dependsOn": [
+        "e01d2774-67b7-4c1d-bb3e-13a52bcc830d"
+      ]
+    },
+    {
+      "ref": "e01d2774-67b7-4c1d-bb3e-13a52bcc830d",
+      "dependsOn": [
+        "pkg:pypi/flask@3.0.0",
+        "pkg:pypi/werkzeug@3.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/flask@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/werkzeug@3.0.1",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

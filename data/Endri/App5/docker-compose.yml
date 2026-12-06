@@ -1,0 +1,37 @@
+name: sbom-demo-5
+
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: sbom-mysql-5
+    environment:
+      MYSQL_ROOT_PASSWORD: admin123
+      MYSQL_USER: petclinic
+      MYSQL_PASSWORD: petclinic
+      MYSQL_DATABASE: petclinic
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  app:
+    image: sbom-demo-5-app:latest
+    container_name: sbom-java-app-5
+    environment:
+      SPRING_PROFILES_ACTIVE: mysql
+      SPRING_DATASOURCE_URL: jdbc:mysql://sbom-mysql-5:3306/petclinic
+      SPRING_DATASOURCE_USERNAME: petclinic
+      SPRING_DATASOURCE_PASSWORD: petclinic
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  mysql-data:
+    external: true
+    name: 2f10e228e085440e96291cc9e55e64bee4e87470771ca28337952d152ed04a90

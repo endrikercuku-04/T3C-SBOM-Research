@@ -1,0 +1,12 @@
+﻿App1-App4: Completed (72 repeated SBOMs).
+App5: Completed (18 repeated SBOMs).
+
+Total: 90/90 repeated SBOMs completed.
+
+The Maven Central HTTP 429 issue was resolved using a local Maven cache and Trivy offline scanning.
+
+All three final App5 Trivy Source runs contain 108 components, including 107 unique Maven dependency identities matching the baseline.
+
+Offline execution times should be interpreted separately from online scanning times.
+
+Status: COMPLETED.

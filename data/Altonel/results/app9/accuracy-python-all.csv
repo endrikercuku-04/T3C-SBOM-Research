@@ -1,0 +1,4 @@
+"SBOM","Scope","TP","FP_scope","FN","Precision","Recall","F1"
+"cdxgen-image-cyclonedx.json","Python-all","60","20","0","75","100","85.71"
+"syft-image-cyclonedx.json","Python-all","60","0","0","100","100","100"
+"trivy-image-cyclonedx.json","Python-all","60","0","0","100","100","100"

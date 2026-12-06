@@ -1,0 +1,31 @@
+Tool,Scan,Declaration,FunctionalCategory,Occurrences
+cdxgen,image,Declared in manifest,Database-related,1
+cdxgen,image,Declared in manifest,Other/unclassified,6
+cdxgen,image,Not directly declared (transitive candidate),Database-related,1
+cdxgen,image,Not directly declared (transitive candidate),Other/unclassified,6
+cdxgen,source,Declared in manifest,Database-related,1
+cdxgen,source,Declared in manifest,Other/unclassified,1
+cdxgen,source,Not directly declared (transitive candidate),Database-related,2
+cdxgen,source,Not directly declared (transitive candidate),Other/unclassified,12
+cdxgen,source,Not listed; directness unresolved,Database-related,1
+cdxgen,source,Not listed; directness unresolved,Other/unclassified,3
+syft,image,Declared in manifest,Database-related,1
+syft,image,Declared in manifest,Other/unclassified,7
+syft,image,Not directly declared (transitive candidate),Database-related,10
+syft,image,Not directly declared (transitive candidate),Other/unclassified,23
+syft,source,Declared in manifest,Database-related,5
+syft,source,Declared in manifest,Other/unclassified,13
+syft,source,Not directly declared (transitive candidate),Database-related,23
+syft,source,Not directly declared (transitive candidate),Other/unclassified,138
+syft,source,Not listed; directness unresolved,Database-related,1
+syft,source,Not listed; directness unresolved,Other/unclassified,3
+trivy,image,Declared in manifest,Database-related,1
+trivy,image,Declared in manifest,Other/unclassified,6
+trivy,image,Not directly declared (transitive candidate),Database-related,2
+trivy,image,Not directly declared (transitive candidate),Other/unclassified,6
+trivy,source,Declared in manifest,Database-related,1
+trivy,source,Declared in manifest,Other/unclassified,4
+trivy,source,Not directly declared (transitive candidate),Database-related,4
+trivy,source,Not directly declared (transitive candidate),Other/unclassified,66
+trivy,source,Not listed; directness unresolved,Database-related,1
+trivy,source,Not listed; directness unresolved,Other/unclassified,3

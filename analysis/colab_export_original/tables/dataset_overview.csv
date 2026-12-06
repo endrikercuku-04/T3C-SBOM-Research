@@ -1,0 +1,13 @@
+,Measurement,Total
+0,Applications,10
+1,SBOM generators,3
+2,Package ecosystems,3
+3,Original CycloneDX SBOMs,60
+4,Original SPDX SBOMs,60
+5,Repeated SBOMs,180
+6,Application accuracy measurements,60
+7,OS accuracy measurements,24
+8,Available vulnerability measurements,48
+9,Valid vulnerability recall measurements,45
+10,Completed repeatability combinations,60
+11,Stable repeatability combinations,60

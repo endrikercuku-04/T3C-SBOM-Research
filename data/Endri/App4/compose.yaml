@@ -1,0 +1,35 @@
+name: sbom-demo-4
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: sbom-postgres-4
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: realworld
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d realworld"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: sbom-demo-4-app:latest
+    container_name: sbom-node-app-4
+    environment:
+      DATABASE_URL: postgresql://admin:admin123@sbom-postgres-4:5432/realworld
+      JWT_SECRET: sbom-demo-local-secret
+      NODE_ENV: production
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres-data:
+    external: true
+    name: 5caeae212919ba0e9b36c1801b60d6a49886571f1479de54512220742c81f647

@@ -1,0 +1,4 @@
+"SBOM","TP","FP","FN","Recall","Precision","F1"
+"cdxgen-image-cyclonedx.json","87","35","0","100","71.31","83.25"
+"syft-image-cyclonedx.json","87","0","0","100","100","100"
+"trivy-image-cyclonedx.json","87","0","0","100","100","100"

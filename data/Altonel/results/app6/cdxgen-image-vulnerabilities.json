@@ -1,0 +1,2183 @@
+﻿{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22d4e-ab75-70ac-a981-afa93915e1f9",
+  "CreatedAt": "2026-11-30T16:34:20.149048018Z",
+  "ArtifactName": "/results/cdxgen-image-cyclonedx.json",
+  "ArtifactType": "cyclonedx",
+  "Metadata": {
+    "OS": {
+      "Family": "none",
+      "Name": ""
+    }
+  },
+  "Results": [
+    {
+      "Target": "",
+      "Class": "lang-pkgs",
+      "Type": "cargo",
+      "Packages": [
+        {
+          "ID": "asn1@0.24.1",
+          "Name": "asn1",
+          "Identifier": {
+            "PURL": "pkg:cargo/asn1@0.24.1",
+            "UID": "cbc22607b12cfa0b",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#asn1@0.24.1"
+          },
+          "Version": "0.24.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "asn1_derive@0.24.1",
+            "itoa@1.0.18"
+          ],
+          "Digest": "sha256:c9795210620c0cb3f9a7ce4f882808c38e1ef7b347c90591dceae0886e031fb1"
+        },
+        {
+          "ID": "asn1_derive@0.24.1",
+          "Name": "asn1_derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/asn1_derive@0.24.1",
+            "UID": "7b37f0afe8f65038",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#asn1_derive@0.24.1"
+          },
+          "Version": "0.24.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.107",
+            "quote@1.0.47",
+            "syn@2.0.119"
+          ],
+          "Digest": "sha256:909e307f1cc32bb8bccbd98f446e6d1bf03fa30f7b53a4337da7181ad30fa11a"
+        },
+        {
+          "ID": "base64@0.23.0",
+          "Name": "base64",
+          "Identifier": {
+            "PURL": "pkg:cargo/base64@0.23.0",
+            "UID": "b532e5d767c0bc9",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#base64@0.23.0"
+          },
+          "Version": "0.23.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:b25655df2c3cdd83c5e5b293b88acd880332b2ddadd7c30ac43144fdc0033da9"
+        },
+        {
+          "ID": "bitflags@2.13.1",
+          "Name": "bitflags",
+          "Identifier": {
+            "PURL": "pkg:cargo/bitflags@2.13.1",
+            "UID": "733bbdf2377e31c7",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.1"
+          },
+          "Version": "2.13.1",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da"
+        },
+        {
+          "ID": "bitflags@2.7.0",
+          "Name": "bitflags",
+          "Identifier": {
+            "PURL": "pkg:cargo/bitflags@2.7.0",
+            "UID": "4e137a1fede74eb8",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.7.0"
+          },
+          "Version": "2.7.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:1be3f42a67d6d345ecd59f675f3f012d6974981560836e938c22b424b85ce1be"
+        },
+        {
+          "ID": "cc@1.4.0",
+          "Name": "cc",
+          "Identifier": {
+            "PURL": "pkg:cargo/cc@1.4.0",
+            "UID": "f2891605c9970e9c",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#cc@1.4.0"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "find-msvc-tools@0.1.9",
+            "shlex@2.0.1"
+          ],
+          "Digest": "sha256:5add81bb678e6cb321aff7fa0dc7689ad82b112dbc032cea19f91d6b8e3582b9"
+        },
+        {
+          "ID": "cfg-if@1.0.0",
+          "Name": "cfg-if",
+          "Identifier": {
+            "PURL": "pkg:cargo/cfg-if@1.0.0",
+            "UID": "f2f4e6de67f09c7f",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
+        },
+        {
+          "ID": "cfg-if@1.0.4",
+          "Name": "cfg-if",
+          "Identifier": {
+            "PURL": "pkg:cargo/cfg-if@1.0.4",
+            "UID": "5fb828826642402d",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4"
+          },
+          "Version": "1.0.4",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+        },
+        {
+          "ID": "crossbeam-channel@0.5.15",
+          "Name": "crossbeam-channel",
+          "Identifier": {
+            "PURL": "pkg:cargo/crossbeam-channel@0.5.15",
+            "UID": "d890ac703b7fc40f",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#crossbeam-channel@0.5.15"
+          },
+          "Version": "0.5.15",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "crossbeam-utils@0.8.19"
+          ],
+          "Digest": "sha256:82b8f8f868b36967f9606790d1903570de9ceaf870a7bf9fbbd3016d636a2cb2"
+        },
+        {
+          "ID": "crossbeam-utils@0.8.19",
+          "Name": "crossbeam-utils",
+          "Identifier": {
+            "PURL": "pkg:cargo/crossbeam-utils@0.8.19",
+            "UID": "fc92da8fc4956577",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#crossbeam-utils@0.8.19"
+          },
+          "Version": "0.8.19",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:248e3bacc7dc6baa3b21e405ee045c3047101a49145e7e9eca583ab4c2ca5345"
+        },
+        {
+          "ID": "cryptography-cffi@0.50.2",
+          "Name": "cryptography-cffi",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-cffi@0.50.2",
+            "UID": "4deb90485d517fa1",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-cffi#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "cc@1.4.0",
+            "openssl-sys@0.9.117",
+            "pyo3-build-config@0.29.2",
+            "pyo3@0.29.2"
+          ]
+        },
+        {
+          "ID": "cryptography-crypto@0.50.2",
+          "Name": "cryptography-crypto",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-crypto@0.50.2",
+            "UID": "76a0509f26244f57",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-crypto#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "openssl@0.10.81"
+          ]
+        },
+        {
+          "ID": "cryptography-keepalive@0.50.2",
+          "Name": "cryptography-keepalive",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-keepalive@0.50.2",
+            "UID": "65ad4e95bc1aad3f",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-keepalive#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "pyo3@0.29.2"
+          ]
+        },
+        {
+          "ID": "cryptography-key-parsing@0.50.2",
+          "Name": "cryptography-key-parsing",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-key-parsing@0.50.2",
+            "UID": "a209b5a863e34d6f",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-key-parsing#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "cryptography-crypto@0.50.2",
+            "cryptography-openssl@0.50.2",
+            "cryptography-x509@0.50.2",
+            "asn1@0.24.1",
+            "cfg-if@1.0.4",
+            "openssl-sys@0.9.117",
+            "openssl@0.10.81",
+            "pem@4.0.0"
+          ]
+        },
+        {
+          "ID": "cryptography-openssl@0.50.2",
+          "Name": "cryptography-openssl",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-openssl@0.50.2",
+            "UID": "fc68bfcb8d5ec660",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-openssl#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "foreign-types-shared@0.1.1",
+            "foreign-types@0.3.2",
+            "openssl-sys@0.9.117",
+            "openssl@0.10.81"
+          ]
+        },
+        {
+          "ID": "cryptography-x509@0.50.2",
+          "Name": "cryptography-x509",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-x509@0.50.2",
+            "UID": "b9ed1bcc939ffc63",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-x509#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "asn1@0.24.1"
+          ]
+        },
+        {
+          "ID": "cryptography-x509-verification@0.50.2",
+          "Name": "cryptography-x509-verification",
+          "Identifier": {
+            "PURL": "pkg:cargo/cryptography-x509-verification@0.50.2",
+            "UID": "45046e453ea566f0",
+            "BOMRef": "path+file:///__w/cryptography/cryptography/tmpwheelhouse/.tmpKUZmhW/cryptography-50.0.2/src/rust/cryptography-x509-verification#0.50.2"
+          },
+          "Version": "0.50.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "cryptography-x509@0.50.2",
+            "asn1@0.24.1"
+          ]
+        },
+        {
+          "ID": "filetime@0.2.24",
+          "Name": "filetime",
+          "Identifier": {
+            "PURL": "pkg:cargo/filetime@0.2.24",
+            "UID": "daa5acb0c777b487",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#filetime@0.2.24"
+          },
+          "Version": "0.2.24",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "cfg-if@1.0.0",
+            "libc@0.2.169"
+          ],
+          "Digest": "sha256:bf401df4a4e3872c4fe8151134cf483738e74b67fc934d6532c882b3d24a4550"
+        },
+        {
+          "ID": "find-msvc-tools@0.1.9",
+          "Name": "find-msvc-tools",
+          "Identifier": {
+            "PURL": "pkg:cargo/find-msvc-tools@0.1.9",
+            "UID": "ca41c23792974049",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#find-msvc-tools@0.1.9"
+          },
+          "Version": "0.1.9",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
+        },
+        {
+          "ID": "foreign-types@0.3.2",
+          "Name": "foreign-types",
+          "Identifier": {
+            "PURL": "pkg:cargo/foreign-types@0.3.2",
+            "UID": "9edce60f0f1e07a0",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#foreign-types@0.3.2"
+          },
+          "Version": "0.3.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "foreign-types-shared@0.1.1"
+          ],
+          "Digest": "sha256:f6f339eb8adc052cd2ca78910fda869aefa38d22d5cb648e6485e4d3fc06f3b1"
+        },
+        {
+          "ID": "foreign-types-shared@0.1.1",
+          "Name": "foreign-types-shared",
+          "Identifier": {
+            "PURL": "pkg:cargo/foreign-types-shared@0.1.1",
+            "UID": "e8eaf5ecd5338efd",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#foreign-types-shared@0.1.1"
+          },
+          "Version": "0.1.1",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:00b0228411908ca8685dba7fc2cdd70ec9990a6e753e89b6ac91a84c40fbaf4b"
+        },
+        {
+          "ID": "heck@0.5.0",
+          "Name": "heck",
+          "Identifier": {
+            "PURL": "pkg:cargo/heck@0.5.0",
+            "UID": "709ddc199901fdd2",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0"
+          },
+          "Version": "0.5.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+        },
+        {
+          "ID": "inotify@0.11.0",
+          "Name": "inotify",
+          "Identifier": {
+            "PURL": "pkg:cargo/inotify@0.11.0",
+            "UID": "504c449c95b71c7e",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#inotify@0.11.0"
+          },
+          "Version": "0.11.0",
+          "Licenses": [
+            "ISC"
+          ],
+          "DependsOn": [
+            "bitflags@2.7.0",
+            "inotify-sys@0.1.5",
+            "libc@0.2.169"
+          ],
+          "Digest": "sha256:f37dccff2791ab604f9babef0ba14fbe0be30bd368dc541e2b08d07c8aa908f3"
+        },
+        {
+          "ID": "inotify-sys@0.1.5",
+          "Name": "inotify-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/inotify-sys@0.1.5",
+            "UID": "a5fe75717881565c",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#inotify-sys@0.1.5"
+          },
+          "Version": "0.1.5",
+          "Licenses": [
+            "ISC"
+          ],
+          "DependsOn": [
+            "libc@0.2.169"
+          ],
+          "Digest": "sha256:e05c02b5e89bff3b946cedeca278abc628fe811e604f027c45a8aa3cf793d0eb"
+        },
+        {
+          "ID": "itoa@1.0.18",
+          "Name": "itoa",
+          "Identifier": {
+            "PURL": "pkg:cargo/itoa@1.0.18",
+            "UID": "bf8d36ad2c19580f",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.18"
+          },
+          "Version": "1.0.18",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
+        },
+        {
+          "ID": "libc@0.2.169",
+          "Name": "libc",
+          "Identifier": {
+            "PURL": "pkg:cargo/libc@0.2.169",
+            "UID": "f59721fbf9734c1e",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.169"
+          },
+          "Version": "0.2.169",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:b5aba8db14291edd000dfcc4d620c7ebfb122c613afb886ca8803fa4e128a20a"
+        },
+        {
+          "ID": "libc@0.2.189",
+          "Name": "libc",
+          "Identifier": {
+            "PURL": "pkg:cargo/libc@0.2.189",
+            "UID": "74e9d4ad2225ac94",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.189"
+          },
+          "Version": "0.2.189",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
+        },
+        {
+          "ID": "log@0.4.22",
+          "Name": "log",
+          "Identifier": {
+            "PURL": "pkg:cargo/log@0.4.22",
+            "UID": "6d020957a51ea5d5",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#log@0.4.22"
+          },
+          "Version": "0.4.22",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:a7a70ba024b9dc04c27ea2f0c0548feb474ec5c54bba33a7f72f873a39d07b24"
+        },
+        {
+          "ID": "mio@1.0.3",
+          "Name": "mio",
+          "Identifier": {
+            "PURL": "pkg:cargo/mio@1.0.3",
+            "UID": "bb87f76fe9b3fe76",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#mio@1.0.3"
+          },
+          "Version": "1.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "libc@0.2.169",
+            "log@0.4.22"
+          ],
+          "Digest": "sha256:2886843bf800fba2e3377cff24abf6379b4c4d5c6681eaf9ea5b0d15090450bd"
+        },
+        {
+          "ID": "notify@8.0.0",
+          "Name": "notify",
+          "Identifier": {
+            "PURL": "pkg:cargo/notify@8.0.0",
+            "UID": "5a692b9ad7ac64bd",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#notify@8.0.0"
+          },
+          "Version": "8.0.0",
+          "Licenses": [
+            "CC0-1.0"
+          ],
+          "DependsOn": [
+            "filetime@0.2.24",
+            "inotify@0.11.0",
+            "libc@0.2.169",
+            "log@0.4.22",
+            "mio@1.0.3",
+            "notify-types@2.0.0",
+            "walkdir@2.5.0"
+          ],
+          "Digest": "sha256:2fee8403b3d66ac7b26aee6e40a897d85dc5ce26f44da36b8b73e987cc52e943"
+        },
+        {
+          "ID": "notify-types@2.0.0",
+          "Name": "notify-types",
+          "Identifier": {
+            "PURL": "pkg:cargo/notify-types@2.0.0",
+            "UID": "3a099f62f58203f3",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#notify-types@2.0.0"
+          },
+          "Version": "2.0.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:5e0826a989adedc2a244799e823aece04662b66609d96af8dff7ac6df9a8925d"
+        },
+        {
+          "ID": "once_cell@1.21.3",
+          "Name": "once_cell",
+          "Identifier": {
+            "PURL": "pkg:cargo/once_cell@1.21.3",
+            "UID": "ad0b7a9c68ee3ccb",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3"
+          },
+          "Version": "1.21.3",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:42f5e15c9953c5e4ccceeb2e7382a716482c34515315f7b03532b8b4e8393d2d"
+        },
+        {
+          "ID": "once_cell@1.21.4",
+          "Name": "once_cell",
+          "Identifier": {
+            "PURL": "pkg:cargo/once_cell@1.21.4",
+            "UID": "2146c8ba913e29e5",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.4"
+          },
+          "Version": "1.21.4",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+        },
+        {
+          "ID": "openssl@0.10.81",
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl@0.10.81",
+            "UID": "f12a55c4d7c86f54",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#openssl@0.10.81"
+          },
+          "Version": "0.10.81",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "DependsOn": [
+            "bitflags@2.13.1",
+            "cfg-if@1.0.4",
+            "foreign-types@0.3.2",
+            "libc@0.2.189",
+            "openssl-macros@0.1.1",
+            "openssl-sys@0.9.117"
+          ],
+          "Digest": "sha256:77823a27f0babb03091cb9ed9ef80af3b39dbc82f97e8fa530374b7dafd87a45"
+        },
+        {
+          "ID": "openssl-macros@0.1.1",
+          "Name": "openssl-macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl-macros@0.1.1",
+            "UID": "8de179bde934a0ee",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#openssl-macros@0.1.1"
+          },
+          "Version": "0.1.1",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.107",
+            "quote@1.0.47",
+            "syn@2.0.119"
+          ],
+          "Digest": "sha256:a948666b637a0f465e8564c73e89d4dde00d72d4d473cc972f390fc3dcee7d9c"
+        },
+        {
+          "ID": "openssl-sys@0.9.117",
+          "Name": "openssl-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl-sys@0.9.117",
+            "UID": "b6d46fc7d244441f",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#openssl-sys@0.9.117"
+          },
+          "Version": "0.9.117",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "cc@1.4.0",
+            "libc@0.2.189",
+            "pkg-config@0.3.33",
+            "vcpkg@0.2.15"
+          ],
+          "Digest": "sha256:b47e7e6bb2c38cd930d25a23b40fa52e068c10e85f3e03a7f5ba5aaca5713695"
+        },
+        {
+          "ID": "pem@4.0.0",
+          "Name": "pem",
+          "Identifier": {
+            "PURL": "pkg:cargo/pem@4.0.0",
+            "UID": "98f0f32a56e511b8",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pem@4.0.0"
+          },
+          "Version": "4.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "base64@0.23.0"
+          ],
+          "Digest": "sha256:d354a98a3d1251555de99e8fdd8afda05573c31b82f59063a7b0a29b5527f120"
+        },
+        {
+          "ID": "pkg-config@0.3.33",
+          "Name": "pkg-config",
+          "Identifier": {
+            "PURL": "pkg:cargo/pkg-config@0.3.33",
+            "UID": "ca75cc214f661784",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pkg-config@0.3.33"
+          },
+          "Version": "0.3.33",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:19f132c84eca552bf34cab8ec81f1c1dcc229b811638f9d283dceabe58c5569e"
+        },
+        {
+          "ID": "portable-atomic@1.14.0",
+          "Name": "portable-atomic",
+          "Identifier": {
+            "PURL": "pkg:cargo/portable-atomic@1.14.0",
+            "UID": "ae7042a3d1ba5039",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.14.0"
+          },
+          "Version": "1.14.0",
+          "Licenses": [
+            "Apache-2.0 OR MIT"
+          ],
+          "Digest": "sha256:3d20d5497ef88037a52ff98267d066e7f11fcc5e99bbfbd58a42336193aacec3"
+        },
+        {
+          "ID": "proc-macro2@1.0.107",
+          "Name": "proc-macro2",
+          "Identifier": {
+            "PURL": "pkg:cargo/proc-macro2@1.0.107",
+            "UID": "5470a8aba59e7b22",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107"
+          },
+          "Version": "1.0.107",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "unicode-ident@1.0.24"
+          ],
+          "Digest": "sha256:985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+        },
+        {
+          "ID": "proc-macro2@1.0.81",
+          "Name": "proc-macro2",
+          "Identifier": {
+            "PURL": "pkg:cargo/proc-macro2@1.0.81",
+            "UID": "de3801cb31eac888",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.81"
+          },
+          "Version": "1.0.81",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "unicode-ident@1.0.12"
+          ],
+          "Digest": "sha256:3d1597b0c024618f09a9c3b8655b7e430397a36d23fdafec26d6965e9eec3eba"
+        },
+        {
+          "ID": "pyo3@0.29.0",
+          "Name": "pyo3",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3@0.29.0",
+            "UID": "4b5fc0d492b764a4",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3@0.29.0"
+          },
+          "Version": "0.29.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "libc@0.2.169",
+            "once_cell@1.21.3",
+            "pyo3-build-config@0.29.0",
+            "pyo3-ffi@0.29.0",
+            "pyo3-macros@0.29.0"
+          ],
+          "Digest": "sha256:cd274650b21d4bfc26a0a47587962c1edb425f69287324355cd040c3ea66071c"
+        },
+        {
+          "ID": "pyo3@0.29.2",
+          "Name": "pyo3",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3@0.29.2",
+            "UID": "ec243ee0b08356fa",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3@0.29.2"
+          },
+          "Version": "0.29.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "libc@0.2.189",
+            "once_cell@1.21.4",
+            "portable-atomic@1.14.0",
+            "pyo3-build-config@0.29.2",
+            "pyo3-ffi@0.29.2",
+            "pyo3-macros@0.29.2"
+          ],
+          "Digest": "sha256:4688ddedf473e32662b9b067670129a8afb8c18e351482c70d62ba4a88171e8b"
+        },
+        {
+          "ID": "pyo3-build-config@0.29.0",
+          "Name": "pyo3-build-config",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-build-config@0.29.0",
+            "UID": "e403cfa5ffe5f3a1",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-build-config@0.29.0"
+          },
+          "Version": "0.29.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "target-lexicon@0.13.5"
+          ],
+          "Digest": "sha256:c5e2a7d2f0d013342f295c048ad19237add5154a55b1c5a254c0ec93d4109078"
+        },
+        {
+          "ID": "pyo3-build-config@0.29.2",
+          "Name": "pyo3-build-config",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-build-config@0.29.2",
+            "UID": "26bc5ff2350ea217",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-build-config@0.29.2"
+          },
+          "Version": "0.29.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "target-lexicon@0.13.5"
+          ],
+          "Digest": "sha256:f41027e41b4bd03f6e60f9f417fe24a6341a6bb744edd62b6f709f2a52ea30e9"
+        },
+        {
+          "ID": "pyo3-ffi@0.29.0",
+          "Name": "pyo3-ffi",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-ffi@0.29.0",
+            "UID": "ea92e33b13701082",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-ffi@0.29.0"
+          },
+          "Version": "0.29.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "libc@0.2.169",
+            "pyo3-build-config@0.29.0"
+          ],
+          "Digest": "sha256:ca85c467da1bbc8d866eea5deff9cf29ea5f7785054a17da36e65bda9c05845b"
+        },
+        {
+          "ID": "pyo3-ffi@0.29.2",
+          "Name": "pyo3-ffi",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-ffi@0.29.2",
+            "UID": "fcf45549fcfe4d97",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-ffi@0.29.2"
+          },
+          "Version": "0.29.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "libc@0.2.189",
+            "pyo3-build-config@0.29.2"
+          ],
+          "Digest": "sha256:e591a95526fead067432c3b3a33fc74770b87b1e04e73671090d9c2055a2b327"
+        },
+        {
+          "ID": "pyo3-macros@0.29.0",
+          "Name": "pyo3-macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-macros@0.29.0",
+            "UID": "492e3ef2ab282f58",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-macros@0.29.0"
+          },
+          "Version": "0.29.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.81",
+            "pyo3-macros-backend@0.29.0",
+            "quote@1.0.45",
+            "syn@2.0.60"
+          ],
+          "Digest": "sha256:9ac53762fd065daa3194dd09337a38bd793a188100fd1a9304c4ab312d901771"
+        },
+        {
+          "ID": "pyo3-macros@0.29.2",
+          "Name": "pyo3-macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-macros@0.29.2",
+            "UID": "ba72035fac2ac742",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-macros@0.29.2"
+          },
+          "Version": "0.29.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.107",
+            "pyo3-macros-backend@0.29.2",
+            "quote@1.0.47",
+            "syn@2.0.119"
+          ],
+          "Digest": "sha256:73225868fc1cd84eef2c3c230ddb91273bf1de46aeb8a4248da76d32a0924a1c"
+        },
+        {
+          "ID": "pyo3-macros-backend@0.29.0",
+          "Name": "pyo3-macros-backend",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-macros-backend@0.29.0",
+            "UID": "134875a3c35fe3d0",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-macros-backend@0.29.0"
+          },
+          "Version": "0.29.0",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "heck@0.5.0",
+            "proc-macro2@1.0.81",
+            "quote@1.0.45",
+            "syn@2.0.60"
+          ],
+          "Digest": "sha256:4ca3a1557399783172dc5bf39cfca835157732532cba56b71d2292161e53b362"
+        },
+        {
+          "ID": "pyo3-macros-backend@0.29.2",
+          "Name": "pyo3-macros-backend",
+          "Identifier": {
+            "PURL": "pkg:cargo/pyo3-macros-backend@0.29.2",
+            "UID": "62410e773d3894f",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#pyo3-macros-backend@0.29.2"
+          },
+          "Version": "0.29.2",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "heck@0.5.0",
+            "proc-macro2@1.0.107",
+            "quote@1.0.47",
+            "syn@2.0.119"
+          ],
+          "Digest": "sha256:571575aa3749fa6216757dd47d2a3e7ef360f329a40f0666a9fbd14889024952"
+        },
+        {
+          "ID": "quote@1.0.45",
+          "Name": "quote",
+          "Identifier": {
+            "PURL": "pkg:cargo/quote@1.0.45",
+            "UID": "9cbeb6681895a529",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45"
+          },
+          "Version": "1.0.45",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.81"
+          ],
+          "Digest": "sha256:41f2619966050689382d2b44f664f4bc593e129785a36d6ee376ddf37259b924"
+        },
+        {
+          "ID": "quote@1.0.47",
+          "Name": "quote",
+          "Identifier": {
+            "PURL": "pkg:cargo/quote@1.0.47",
+            "UID": "95a3d606ee339e16",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47"
+          },
+          "Version": "1.0.47",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.107"
+          ],
+          "Digest": "sha256:1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+        },
+        {
+          "ID": "same-file@1.0.6",
+          "Name": "same-file",
+          "Identifier": {
+            "PURL": "pkg:cargo/same-file@1.0.6",
+            "UID": "2551079999f1b726",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#same-file@1.0.6"
+          },
+          "Version": "1.0.6",
+          "Licenses": [
+            "Unlicense OR MIT"
+          ],
+          "Digest": "sha256:93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502"
+        },
+        {
+          "ID": "self_cell@1.3.0",
+          "Name": "self_cell",
+          "Identifier": {
+            "PURL": "pkg:cargo/self_cell@1.3.0",
+            "UID": "699e28ae479f6b49",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#self_cell@1.3.0"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "Apache-2.0 OR GPL-2.0-only"
+          ],
+          "Digest": "sha256:2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
+        },
+        {
+          "ID": "shlex@2.0.1",
+          "Name": "shlex",
+          "Identifier": {
+            "PURL": "pkg:cargo/shlex@2.0.1",
+            "UID": "60476fbe45126f36",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#shlex@2.0.1"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+        },
+        {
+          "ID": "syn@2.0.119",
+          "Name": "syn",
+          "Identifier": {
+            "PURL": "pkg:cargo/syn@2.0.119",
+            "UID": "1fe5bfa14f4758b",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.119"
+          },
+          "Version": "2.0.119",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.107",
+            "quote@1.0.47",
+            "unicode-ident@1.0.24"
+          ],
+          "Digest": "sha256:872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
+        },
+        {
+          "ID": "syn@2.0.60",
+          "Name": "syn",
+          "Identifier": {
+            "PURL": "pkg:cargo/syn@2.0.60",
+            "UID": "5ae75beccdb60153",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.60"
+          },
+          "Version": "2.0.60",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "DependsOn": [
+            "proc-macro2@1.0.81",
+            "quote@1.0.45",
+            "unicode-ident@1.0.12"
+          ],
+          "Digest": "sha256:909518bc7b1c9b779f1bbf07f2929d35af9f0f37e47c6e9ef7f9dddc1e1821f3"
+        },
+        {
+          "ID": "target-lexicon@0.13.5",
+          "Name": "target-lexicon",
+          "Identifier": {
+            "PURL": "pkg:cargo/target-lexicon@0.13.5",
+            "UID": "b153632d9903196",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#target-lexicon@0.13.5"
+          },
+          "Version": "0.13.5",
+          "Licenses": [
+            "Apache-2.0 WITH LLVM-exception"
+          ],
+          "Digest": "sha256:adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
+        },
+        {
+          "ID": "unicode-ident@1.0.12",
+          "Name": "unicode-ident",
+          "Identifier": {
+            "PURL": "pkg:cargo/unicode-ident@1.0.12",
+            "UID": "2829f99e78dcec9a",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.12"
+          },
+          "Version": "1.0.12",
+          "Licenses": [
+            "(MIT OR Apache-2.0) AND Unicode-DFS-2016"
+          ],
+          "Digest": "sha256:3354b9ac3fae1ff6755cb6db53683adb661634f67557942dea4facebec0fee4b"
+        },
+        {
+          "ID": "unicode-ident@1.0.24",
+          "Name": "unicode-ident",
+          "Identifier": {
+            "PURL": "pkg:cargo/unicode-ident@1.0.24",
+            "UID": "1dff42d60691d409",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.24"
+          },
+          "Version": "1.0.24",
+          "Licenses": [
+            "(MIT OR Apache-2.0) AND Unicode-3.0"
+          ],
+          "Digest": "sha256:e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+        },
+        {
+          "ID": "vcpkg@0.2.15",
+          "Name": "vcpkg",
+          "Identifier": {
+            "PURL": "pkg:cargo/vcpkg@0.2.15",
+            "UID": "8ac01942a1f6b2cc",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#vcpkg@0.2.15"
+          },
+          "Version": "0.2.15",
+          "Licenses": [
+            "MIT OR Apache-2.0"
+          ],
+          "Digest": "sha256:accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426"
+        },
+        {
+          "ID": "walkdir@2.5.0",
+          "Name": "walkdir",
+          "Identifier": {
+            "PURL": "pkg:cargo/walkdir@2.5.0",
+            "UID": "272774a20730c78e",
+            "BOMRef": "registry+https://github.com/rust-lang/crates.io-index#walkdir@2.5.0"
+          },
+          "Version": "2.5.0",
+          "Licenses": [
+            "Unlicense OR MIT"
+          ],
+          "DependsOn": [
+            "same-file@1.0.6"
+          ],
+          "Digest": "sha256:29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b"
+        }
+      ]
+    },
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "Mako@1.4.3",
+          "Name": "Mako",
+          "Identifier": {
+            "PURL": "pkg:pypi/mako@1.4.3",
+            "UID": "2ad91e6e45cb8bf9",
+            "BOMRef": "pkg:pypi/mako@1.4.3"
+          },
+          "Version": "1.4.3",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "MarkupSafe@3.0.4",
+          "Name": "MarkupSafe",
+          "Identifier": {
+            "PURL": "pkg:pypi/markupsafe@3.0.4",
+            "UID": "cf41072bc6d7e233",
+            "BOMRef": "pkg:pypi/markupsafe@3.0.4"
+          },
+          "Version": "3.0.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "PyYAML@6.0.4",
+          "Name": "PyYAML",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.4",
+            "UID": "5286e707c4351bfc",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.4"
+          },
+          "Version": "6.0.4",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "alembic@1.13.1",
+          "Name": "alembic",
+          "Identifier": {
+            "PURL": "pkg:pypi/alembic@1.13.1",
+            "UID": "895eec3b5eb56c82",
+            "BOMRef": "pkg:pypi/alembic@1.13.1"
+          },
+          "Version": "1.13.1"
+        },
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "72a7d25cb8dbe29a",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "anyio@4.16.0",
+          "Name": "anyio",
+          "Identifier": {
+            "PURL": "pkg:pypi/anyio@4.16.0",
+            "UID": "c5e23180adab7ebb",
+            "BOMRef": "pkg:pypi/anyio@4.16.0"
+          },
+          "Version": "4.16.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "bcrypt@5.0.0",
+          "Name": "bcrypt",
+          "Identifier": {
+            "PURL": "pkg:pypi/bcrypt@5.0.0",
+            "UID": "3a825f5eca59c0d9",
+            "BOMRef": "pkg:pypi/bcrypt@5.0.0"
+          },
+          "Version": "5.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "cffi@2.1.1",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.1.1",
+            "UID": "11be15e8baaafa46",
+            "BOMRef": "pkg:pypi/cffi@2.1.1"
+          },
+          "Version": "2.1.1",
+          "Licenses": [
+            "MIT-0"
+          ]
+        },
+        {
+          "ID": "click@8.5.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.1",
+            "UID": "28c429580a801ad6",
+            "BOMRef": "pkg:pypi/click@8.5.1"
+          },
+          "Version": "8.5.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "cryptography@50.0.2",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@50.0.2",
+            "UID": "83343450fe960073",
+            "BOMRef": "pkg:pypi/cryptography@50.0.2"
+          },
+          "Version": "50.0.2",
+          "Licenses": [
+            "Apache-2.0 OR BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "cryptography-cffi@0.50.2",
+            "cryptography-crypto@0.50.2",
+            "cryptography-keepalive@0.50.2",
+            "cryptography-key-parsing@0.50.2",
+            "cryptography-openssl@0.50.2",
+            "cryptography-x509@0.50.2",
+            "cryptography-x509-verification@0.50.2",
+            "asn1@0.24.1",
+            "base64@0.23.0",
+            "cfg-if@1.0.4",
+            "foreign-types-shared@0.1.1",
+            "openssl-sys@0.9.117",
+            "openssl@0.10.81",
+            "pem@4.0.0",
+            "pyo3-build-config@0.29.2",
+            "pyo3@0.29.2",
+            "self_cell@1.3.0"
+          ]
+        },
+        {
+          "ID": "dnspython@2.9.2",
+          "Name": "dnspython",
+          "Identifier": {
+            "PURL": "pkg:pypi/dnspython@2.9.2",
+            "UID": "a7755e053c36b788",
+            "BOMRef": "pkg:pypi/dnspython@2.9.2"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "ISC"
+          ]
+        },
+        {
+          "ID": "ecdsa@0.19.2",
+          "Name": "ecdsa",
+          "Identifier": {
+            "PURL": "pkg:pypi/ecdsa@0.19.2",
+            "UID": "9442f014b73879fb",
+            "BOMRef": "pkg:pypi/ecdsa@0.19.2"
+          },
+          "Version": "0.19.2",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "email-validator@2.2.0",
+          "Name": "email-validator",
+          "Identifier": {
+            "PURL": "pkg:pypi/email-validator@2.2.0",
+            "UID": "2be5df9ab07157c7",
+            "BOMRef": "pkg:pypi/email-validator@2.2.0"
+          },
+          "Version": "2.2.0"
+        },
+        {
+          "ID": "fastapi@0.110.0",
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.110.0",
+            "UID": "fff4e9ef3a97c02b",
+            "BOMRef": "pkg:pypi/fastapi@0.110.0"
+          },
+          "Version": "0.110.0"
+        },
+        {
+          "ID": "greenlet@3.5.6",
+          "Name": "greenlet",
+          "Identifier": {
+            "PURL": "pkg:pypi/greenlet@3.5.6",
+            "UID": "911f7d9fa0998e71",
+            "BOMRef": "pkg:pypi/greenlet@3.5.6"
+          },
+          "Version": "3.5.6",
+          "Licenses": [
+            "MIT AND PSF-2.0"
+          ]
+        },
+        {
+          "ID": "h11@0.16.0",
+          "Name": "h11",
+          "Identifier": {
+            "PURL": "pkg:pypi/h11@0.16.0",
+            "UID": "24a2b32fa169819",
+            "BOMRef": "pkg:pypi/h11@0.16.0"
+          },
+          "Version": "0.16.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "httptools@0.9.0",
+          "Name": "httptools",
+          "Identifier": {
+            "PURL": "pkg:pypi/httptools@0.9.0",
+            "UID": "a2c1ad5f35abd6f1",
+            "BOMRef": "pkg:pypi/httptools@0.9.0"
+          },
+          "Version": "0.9.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "idna@3.20",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.20",
+            "UID": "d6bd0e7d602109e6",
+            "BOMRef": "pkg:pypi/idna@3.20"
+          },
+          "Version": "3.20",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "passlib@1.7.4",
+          "Name": "passlib",
+          "Identifier": {
+            "PURL": "pkg:pypi/passlib@1.7.4",
+            "UID": "b4e9a75f38510930",
+            "BOMRef": "pkg:pypi/passlib@1.7.4"
+          },
+          "Version": "1.7.4"
+        },
+        {
+          "ID": "pip@25.0.1",
+          "Name": "pip",
+          "Identifier": {
+            "PURL": "pkg:pypi/pip@25.0.1",
+            "UID": "1b9f035b3ceab768",
+            "BOMRef": "pkg:pypi/pip@25.0.1"
+          },
+          "Version": "25.0.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "pip@26.3",
+          "Name": "pip",
+          "Identifier": {
+            "PURL": "pkg:pypi/pip@26.3",
+            "UID": "1a623efa3b66cb5d",
+            "BOMRef": "pkg:pypi/pip@26.3"
+          },
+          "Version": "26.3",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "pyasn1@0.6.5",
+          "Name": "pyasn1",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyasn1@0.6.5",
+            "UID": "176bde73fcdf8e8f",
+            "BOMRef": "pkg:pypi/pyasn1@0.6.5"
+          },
+          "Version": "0.6.5",
+          "Licenses": [
+            "BSD-2-Clause"
+          ]
+        },
+        {
+          "ID": "pycparser@3.12",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@3.12",
+            "UID": "58fbf5c36e149871",
+            "BOMRef": "pkg:pypi/pycparser@3.12"
+          },
+          "Version": "3.12",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "pydantic@2.6.4",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.6.4",
+            "UID": "feaf9169f6f2f39b",
+            "BOMRef": "pkg:pypi/pydantic@2.6.4"
+          },
+          "Version": "2.6.4"
+        },
+        {
+          "ID": "pydantic-settings@2.2.1",
+          "Name": "pydantic-settings",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-settings@2.2.1",
+            "UID": "7c6af08a148c4ce9",
+            "BOMRef": "pkg:pypi/pydantic-settings@2.2.1"
+          },
+          "Version": "2.2.1"
+        },
+        {
+          "ID": "pydantic_core@2.16.3",
+          "Name": "pydantic_core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.16.3",
+            "UID": "d3d1c2a1f3f53745",
+            "BOMRef": "pkg:pypi/pydantic-core@2.16.3"
+          },
+          "Version": "2.16.3",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "python-dotenv@1.2.4",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.2.4",
+            "UID": "a1270d697efcbf12",
+            "BOMRef": "pkg:pypi/python-dotenv@1.2.4"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "python-jose@3.3.0",
+          "Name": "python-jose",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-jose@3.3.0",
+            "UID": "c0f90c691edc9a35",
+            "BOMRef": "pkg:pypi/python-jose@3.3.0"
+          },
+          "Version": "3.3.0"
+        },
+        {
+          "ID": "python-multipart@0.0.9",
+          "Name": "python-multipart",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.9",
+            "UID": "3bfede51fdff3c10",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.9"
+          },
+          "Version": "0.0.9"
+        },
+        {
+          "ID": "rsa@4.9.1",
+          "Name": "rsa",
+          "Identifier": {
+            "PURL": "pkg:pypi/rsa@4.9.1",
+            "UID": "ee67e856d5eec87e",
+            "BOMRef": "pkg:pypi/rsa@4.9.1"
+          },
+          "Version": "4.9.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "six@1.17.0",
+          "Name": "six",
+          "Identifier": {
+            "PURL": "pkg:pypi/six@1.17.0",
+            "UID": "6a294475406d8887",
+            "BOMRef": "pkg:pypi/six@1.17.0"
+          },
+          "Version": "1.17.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "sqlalchemy@2.0.29",
+          "Name": "sqlalchemy",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlalchemy@2.0.29",
+            "UID": "2ac452abadd2a0c3",
+            "BOMRef": "pkg:pypi/sqlalchemy@2.0.29"
+          },
+          "Version": "2.0.29"
+        },
+        {
+          "ID": "starlette@0.36.3",
+          "Name": "starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/starlette@0.36.3",
+            "UID": "2f6ac018cbb49bdb",
+            "BOMRef": "pkg:pypi/starlette@0.36.3"
+          },
+          "Version": "0.36.3",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "typing_extensions@4.16.0",
+          "Name": "typing_extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "ace35af61f94fa84",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0",
+          "Licenses": [
+            "PSF-2.0"
+          ]
+        },
+        {
+          "ID": "uvicorn@0.29.0",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.29.0",
+            "UID": "ee23c37791e3423f",
+            "BOMRef": "pkg:pypi/uvicorn@0.29.0"
+          },
+          "Version": "0.29.0"
+        },
+        {
+          "ID": "uvloop@0.23.0",
+          "Name": "uvloop",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvloop@0.23.0",
+            "UID": "9133b4752eb9d5f8",
+            "BOMRef": "pkg:pypi/uvloop@0.23.0"
+          },
+          "Version": "0.23.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "watchfiles@1.3.0",
+          "Name": "watchfiles",
+          "Identifier": {
+            "PURL": "pkg:pypi/watchfiles@1.3.0",
+            "UID": "776a0a1ff7f131b0",
+            "BOMRef": "pkg:pypi/watchfiles@1.3.0"
+          },
+          "Version": "1.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "crossbeam-channel@0.5.15",
+            "notify@8.0.0",
+            "pyo3@0.29.0"
+          ]
+        },
+        {
+          "ID": "websockets@17.4",
+          "Name": "websockets",
+          "Identifier": {
+            "PURL": "pkg:pypi/websockets@17.4",
+            "UID": "1fab609bbc0cd46b",
+            "BOMRef": "pkg:pypi/websockets@17.4"
+          },
+          "Version": "17.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-23342",
+          "VendorIDs": [
+            "GHSA-wj6h-64fc-37mp"
+          ],
+          "PkgID": "ecdsa@0.19.2",
+          "PkgName": "ecdsa",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/ecdsa@0.19.2",
+            "UID": "9442f014b73879fb",
+            "BOMRef": "pkg:pypi/ecdsa@0.19.2"
+          },
+          "InstalledVersion": "0.19.2",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-23342",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:fe22ecefd6db08730ac56a8be976ca342fedb17ed33f9d9131363aa3c5caba4b",
+          "Title": "python-ecdsa: vulnerable to the Minerva attack",
+          "Description": "The `ecdsa` PyPI package is a pure Python implementation of ECC (Elliptic Curve Cryptography) with support for ECDSA (Elliptic Curve Digital Signature Algorithm), EdDSA (Edwards-curve Digital Signature Algorithm) and ECDH (Elliptic Curve Diffie-Hellman). Versions 0.18.0 and prior are vulnerable to the Minerva attack. As of time of publication, no known patched version exists.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-203",
+            "CWE-208",
+            "CWE-385"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-23342",
+            "https://github.com/tlsfuzzer/python-ecdsa",
+            "https://github.com/tlsfuzzer/python-ecdsa/blob/master/SECURITY.md",
+            "https://github.com/tlsfuzzer/python-ecdsa/security/advisories/GHSA-wj6h-64fc-37mp",
+            "https://minerva.crocs.fi.muni.cz",
+            "https://minerva.crocs.fi.muni.cz/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-23342",
+            "https://securitypitfalls.wordpress.com/2018/08/03/constant-time-compare-in-python",
+            "https://securitypitfalls.wordpress.com/2018/08/03/constant-time-compare-in-python/",
+            "https://www.cve.org/CVERecord?id=CVE-2024-23342"
+          ],
+          "PublishedDate": "2024-01-23T00:15:26.397Z",
+          "LastModifiedDate": "2026-06-17T07:12:38.053Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-33663",
+          "VendorIDs": [
+            "GHSA-6c5p-j8vq-pqhj"
+          ],
+          "PkgID": "python-jose@3.3.0",
+          "PkgName": "python-jose",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-jose@3.3.0",
+            "UID": "c0f90c691edc9a35",
+            "BOMRef": "pkg:pypi/python-jose@3.3.0"
+          },
+          "InstalledVersion": "3.3.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-33663",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:e622c55a337786d0430d54e6749203920d68d02f2576ad5f44d3414fcb8bd941",
+          "Title": "python-jose: algorithm confusion with OpenSSH ECDSA keys and other key formats",
+          "Description": "python-jose through 3.3.0 has algorithm confusion with OpenSSH ECDSA keys and other key formats. This is similar to CVE-2022-29217.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-327"
+          ],
+          "VendorSeverity": {
+            "ghsa": 4,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+              "V3Score": 7.4,
+              "V40Score": 9.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-33663",
+            "https://github.com/mpdavis/python-jose",
+            "https://github.com/mpdavis/python-jose/issues/346",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/python-jose/PYSEC-2024-232.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-33663",
+            "https://www.cve.org/CVERecord?id=CVE-2024-33663",
+            "https://www.vicarius.io/vsociety/posts/algorithm-confusion-in-python-jose-cve-2024-33663"
+          ],
+          "PublishedDate": "2024-04-26T00:15:09.01Z",
+          "LastModifiedDate": "2026-06-17T07:32:11.28Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-85394",
+          "VendorIDs": [
+            "GHSA-3qf3-8w2g-rqmx"
+          ],
+          "PkgID": "python-jose@3.3.0",
+          "PkgName": "python-jose",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-jose@3.3.0",
+            "UID": "c0f90c691edc9a35",
+            "BOMRef": "pkg:pypi/python-jose@3.3.0"
+          },
+          "InstalledVersion": "3.3.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-85394",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d96c197f7bded3c636c0dd365768fe4d546656854a9a2865c5b518f213fdc12c",
+          "Title": "jose: python-jose: python-jose through 3.5.0 Algorithm Confusion via DER-encoded Public Key as HMAC Secret",
+          "Description": "python-jose through 3.5.0 fails to properly validate asymmetric keys in HMAC initialization, accepting DER-encoded public keys that lack PEM armor or SSH prefixes. Attackers holding the service's public key can forge HS256 tokens that pass verification when algorithms are not explicitly restricted. This is an incomplete fix for CVE-2024-33663.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-347"
+          ],
+          "VendorSeverity": {
+            "ghsa": 4,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+              "V3Score": 9.1,
+              "V40Score": 9.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-85394",
+            "https://github.com/advisories/GHSA-6c5p-j8vq-pqhj",
+            "https://github.com/mpdavis/python-jose",
+            "https://github.com/mpdavis/python-jose/blob/018b310ddb8b50dcfd09a0c152117835a21dd656/jose/backends/native.py",
+            "https://github.com/mpdavis/python-jose/blob/018b310ddb8b50dcfd09a0c152117835a21dd656/jose/utils.py",
+            "https://github.com/mpdavis/python-jose/issues/414",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-85394",
+            "https://www.cve.org/CVERecord?id=CVE-2026-85394",
+            "https://www.vulncheck.com/advisories/python-jose-through-3.5.0-algorithm-confusion-via-der-encoded-public-key-as-hmac-secret"
+          ],
+          "PublishedDate": "2026-09-03T19:17:31.257Z",
+          "LastModifiedDate": "2026-09-24T20:43:32.537Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-53981",
+          "VendorIDs": [
+            "GHSA-59g5-xgcq-4qw3"
+          ],
+          "PkgID": "python-multipart@0.0.9",
+          "PkgName": "python-multipart",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.9",
+            "UID": "3bfede51fdff3c10",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.9"
+          },
+          "InstalledVersion": "0.0.9",
+          "FixedVersion": "0.0.18",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-53981",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:43bfc3d1fe431d1d239fac82fdd927e7f27a4f8ef1a43af9f1117c6746b92387",
+          "Title": "python-multipart: python-multipart has a DoS via deformation `multipart/form-data` boundary",
+          "Description": "python-multipart is a streaming multipart parser for Python. When parsing form data, python-multipart skips line breaks (CR \\r or LF \\n) in front of the first boundary and any tailing bytes after the last boundary. This happens one byte at a time and emits a log event each time, which may cause excessive logging for certain inputs. An attacker could abuse this by sending a malicious request with lots of data before the first or after the last boundary, causing high CPU load and stalling the processing thread for a significant amount of time. In case of ASGI application, this could stall the event loop and prevent other requests from being processed, resulting in a denial of service (DoS). This vulnerability is fixed in 0.0.18.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-53981",
+            "https://github.com/Kludex/python-multipart",
+            "https://github.com/Kludex/python-multipart/commit/c4fe4d3cebc08c660e57dd709af1ffa7059b3177",
+            "https://github.com/Kludex/python-multipart/commit/c4fe4d3cebc08c660e57dd709af1ffa7059b3177%20%280.0.19%29",
+            "https://github.com/Kludex/python-multipart/security/advisories/GHSA-59g5-xgcq-4qw3",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-53981",
+            "https://ubuntu.com/security/notices/USN-8027-1",
+            "https://www.cve.org/CVERecord?id=CVE-2024-53981"
+          ],
+          "PublishedDate": "2024-12-02T16:15:14.457Z",
+          "LastModifiedDate": "2026-06-17T08:09:36.64Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-24486",
+          "VendorIDs": [
+            "GHSA-wp53-j4wj-2cfg"
+          ],
+          "PkgID": "python-multipart@0.0.9",
+          "PkgName": "python-multipart",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.9",
+            "UID": "3bfede51fdff3c10",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.9"
+          },
+          "InstalledVersion": "0.0.9",
+          "FixedVersion": "0.0.22",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-24486",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2badbca2c7871827675cce79f3348b2e126edf0aac8af6550009c70f579b0431",
+          "Title": "python-multipart: Python-Multipart: Arbitrary file write via path traversal vulnerability",
+          "Description": "Python-Multipart is a streaming multipart parser for Python. Prior to version 0.0.22, a Path Traversal vulnerability exists when using non-default configuration options `UPLOAD_DIR` and `UPLOAD_KEEP_FILENAME=True`. An attacker can write uploaded files to arbitrary locations on the filesystem by crafting a malicious filename. Users should upgrade to version 0.0.22 to receive a patch or, as a workaround, avoid using `UPLOAD_KEEP_FILENAME=True` in project configurations.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+              "V3Score": 8.6
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+              "V3Score": 8.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:10184",
+            "https://access.redhat.com/errata/RHSA-2026:1504",
+            "https://access.redhat.com/errata/RHSA-2026:19712",
+            "https://access.redhat.com/errata/RHSA-2026:3461",
+            "https://access.redhat.com/errata/RHSA-2026:3462",
+            "https://access.redhat.com/errata/RHSA-2026:3713",
+            "https://access.redhat.com/errata/RHSA-2026:3782",
+            "https://access.redhat.com/errata/RHSA-2026:3960",
+            "https://access.redhat.com/errata/RHSA-2026:42644",
+            "https://access.redhat.com/errata/RHSA-2026:44696",
+            "https://access.redhat.com/errata/RHSA-2026:51357",
+            "https://access.redhat.com/security/cve/CVE-2026-24486",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2433132",
+            "https://github.com/Kludex/python-multipart",
+            "https://github.com/Kludex/python-multipart/commit/9433f4bbc9652bdde82bbe380984e32f8cfc89c4",
+            "https://github.com/Kludex/python-multipart/commit/9433f4bbc9652bdde82bbe380984e32f8cfc89c4%20%280.0.22%29",
+            "https://github.com/Kludex/python-multipart/releases/tag/0.0.22",
+            "https://github.com/Kludex/python-multipart/security/advisories/GHSA-wp53-j4wj-2cfg",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-24486",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-24486.json",
+            "https://ubuntu.com/security/notices/USN-8027-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-24486"
+          ],
+          "PublishedDate": "2026-01-27T01:16:02.303Z",
+          "LastModifiedDate": "2026-08-07T12:17:21.06Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42561",
+          "VendorIDs": [
+            "GHSA-pp6c-gr5w-3c5g"
+          ],
+          "PkgID": "python-multipart@0.0.9",
+          "PkgName": "python-multipart",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.9",
+            "UID": "3bfede51fdff3c10",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.9"
+          },
+          "InstalledVersion": "0.0.9",
+          "FixedVersion": "0.0.27",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-42561",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:5c8ddf165c3449c4326560c25058d387130110c66d4b0d78747978573df83441",
+          "Title": "python-multipart: python-multipart: Denial of Service via excessive multipart part headers",
+          "Description": "Python-Multipart is a streaming multipart parser for Python. Prior to 0.0.27, python-multipart has a denial of service vulnerability in multipart part header parsing. When parsing multipart/form-data, MultipartParser previously had no limit on the number of part headers or the size of an individual part header. An attacker could send a request with either many repeated headers without terminating the header block or a single very large header value, causing excessive CPU work before request rejection or completion. This vulnerability is fixed in 0.0.27.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770",
+            "CWE-606"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:37275",
+            "https://access.redhat.com/errata/RHSA-2026:42132",
+            "https://access.redhat.com/errata/RHSA-2026:42142",
+            "https://access.redhat.com/errata/RHSA-2026:43038",
+            "https://access.redhat.com/errata/RHSA-2026:44696",
+            "https://access.redhat.com/errata/RHSA-2026:51194",
+            "https://access.redhat.com/errata/RHSA-2026:51219",
+            "https://access.redhat.com/errata/RHSA-2026:51357",
+            "https://access.redhat.com/security/cve/CVE-2026-42561",
+            "https://advisory.echohq.com/cve/CVE-2026-42561",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2477309",
+            "https://github.com/Kludex/python-multipart",
+            "https://github.com/Kludex/python-multipart/security/advisories/GHSA-pp6c-gr5w-3c5g",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-42561",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-42561.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-42561"
+          ],
+          "PublishedDate": "2026-05-13T21:16:47.07Z",
+          "LastModifiedDate": "2026-10-26T14:10:00.13Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-53539",
+          "VendorIDs": [
+            "GHSA-5rvq-cxj2-64vf"
+          ],
+          "PkgID": "python-multipart@0.0.9",
+          "PkgName": "python-multipart",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.9",
+            "UID": "3bfede51fdff3c10",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.9"
+          },
+          "InstalledVersion": "0.0.9",
+          "FixedVersion": "0.0.30",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-53539",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:5c628963a0c8305a4a90ac7d86c1650144318e2d99283c2bcc0a315dfb29c175",
+          "Title": "python-multipart: Python-Multipart: Denial of Service via crafted form-urlencoded bodies",
+          "Description": "Python-Multipart is a streaming multipart parser for Python. Prior to 0.0.30, when parsing application/x-www-form-urlencoded bodies, QuerystringParser located the field separator with a two step lookup: it first scanned the entire remaining buffer for \u0026, and only when no \u0026 existed anywhere ahead did it fall back to scanning for ;. For a body that uses ; as the separator and contains no \u0026, every field iteration performed a full failed \u0026 scan over the entire remaining buffer before locating the nearby ;. With N semicolon separated fields in a chunk of size B, this yields O(B^2) byte comparisons per chunk. An attacker can submit a small crafted body of the form a;a;a;... and cause the parser to spend seconds of CPU per request. A handful of concurrent requests can exhaust worker processes. This vulnerability is fixed in 0.0.30.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-53539",
+            "https://github.com/Kludex/python-multipart",
+            "https://github.com/Kludex/python-multipart/security/advisories/GHSA-5rvq-cxj2-64vf",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-53539",
+            "https://www.cve.org/CVERecord?id=CVE-2026-53539"
+          ],
+          "PublishedDate": "2026-06-22T18:16:44.36Z",
+          "LastModifiedDate": "2026-10-25T23:10:00.167Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-47874",
+          "VendorIDs": [
+            "GHSA-f96h-pmfr-66vw"
+          ],
+          "PkgID": "starlette@0.36.3",
+          "PkgName": "starlette",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/starlette@0.36.3",
+            "UID": "2f6ac018cbb49bdb",
+            "BOMRef": "pkg:pypi/starlette@0.36.3"
+          },
+          "InstalledVersion": "0.36.3",
+          "FixedVersion": "0.40.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-47874",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:a44664239a937d1c81376920ba9ad2429deb3680d0392882ad99b26a65267e83",
+          "Title": "starlette: Starlette Denial of service (DoS) via multipart/form-data",
+          "Description": "Starlette is an Asynchronous Server Gateway Interface (ASGI) framework/toolkit. Prior to version 0.40.0, Starlette treats `multipart/form-data` parts without a `filename` as text form fields and buffers those in byte strings with no size limit. This allows an attacker to upload arbitrary large form fields and cause Starlette to both slow down significantly due to excessive memory allocations and copy operations, and also consume more and more memory until the server starts swapping and grinds to a halt, or the OS terminates the server process with an OOM error. Uploading multiple such requests in parallel may be enough to render a service practically unusable, even if reasonable request size limits are enforced by a reverse proxy in front of Starlette. This Denial of service (DoS) vulnerability affects all applications built with Starlette (or FastAPI) accepting form requests. Verison 0.40.0 fixes this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-47874",
+            "https://advisory.echohq.com/cve/CVE-2024-47874",
+            "https://github.com/advisories/GHSA-f96h-pmfr-66vw",
+            "https://github.com/encode/starlette",
+            "https://github.com/encode/starlette/commit/fd038f3070c302bff17ef7d173dbb0b007617733",
+            "https://github.com/encode/starlette/security/advisories/GHSA-f96h-pmfr-66vw",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-47874",
+            "https://www.cve.org/CVERecord?id=CVE-2024-47874"
+          ],
+          "PublishedDate": "2024-10-15T16:15:05.26Z",
+          "LastModifiedDate": "2026-06-17T07:57:53.817Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-48818",
+          "VendorIDs": [
+            "GHSA-wqp7-x3pw-xc5r"
+          ],
+          "PkgID": "starlette@0.36.3",
+          "PkgName": "starlette",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/starlette@0.36.3",
+            "UID": "2f6ac018cbb49bdb",
+            "BOMRef": "pkg:pypi/starlette@0.36.3"
+          },
+          "InstalledVersion": "0.36.3",
+          "FixedVersion": "1.1.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-48818",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:97a19eb155bc97079cfc523da5f6be4e641618d26f94fab7cf434c003cb6c759",
+          "Title": "starlette: Starlette: SSRF and NTLM credential theft via UNC paths in StaticFiles on Windows",
+          "Description": "Starlette is a lightweight ASGI framework/toolkit. In versions 1.0.1 and earlier, StaticFiles on Windows is vulnerable to SSRF. An UNC path such as \\\\attacker.com\\share can cause os.path.realpath to initiate an outbound SMB connection before the path is rejected, exposing the service accountΓÇÖs NTLMv2 credentials for offline cracking or relay even though the HTTP response is only a 404. The issue affects default follow_symlink=False deployments, including frameworks built on Starlette such as FastAPI; POSIX systems and follow_symlink=True are unaffected. The issue is fixed in 1.1.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-918"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:30087",
+            "https://access.redhat.com/errata/RHSA-2026:30088",
+            "https://access.redhat.com/errata/RHSA-2026:30089",
+            "https://access.redhat.com/security/cve/CVE-2026-48818",
+            "https://advisory.echohq.com/cve/CVE-2026-48818",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2490020",
+            "https://github.com/Kludex/starlette",
+            "https://github.com/Kludex/starlette/commit/fd53168a7767b6b55ba5af787fd88f49e33cabc5",
+            "https://github.com/Kludex/starlette/pull/3287",
+            "https://github.com/Kludex/starlette/releases/tag/1.1.0",
+            "https://github.com/Kludex/starlette/security/advisories/GHSA-wqp7-x3pw-xc5r",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/starlette/PYSEC-2026-2281.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-48818",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-48818.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-48818"
+          ],
+          "PublishedDate": "2026-06-17T19:18:09.807Z",
+          "LastModifiedDate": "2026-10-26T11:10:00.157Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-54283",
+          "VendorIDs": [
+            "GHSA-82w8-qh3p-5jfq"
+          ],
+          "PkgID": "starlette@0.36.3",
+          "PkgName": "starlette",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/starlette@0.36.3",
+            "UID": "2f6ac018cbb49bdb",
+            "BOMRef": "pkg:pypi/starlette@0.36.3"
+          },
+          "InstalledVersion": "0.36.3",
+          "FixedVersion": "1.3.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-54283",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:dc403254b8a0047528bfb16085638214e5d5cfac65ee61bbed77ad980e159d60",
+          "Title": "starlette: Starlette: request.form() limits silently ignored for application/x-www-form-urlencoded enable DoS",
+          "Description": "Starlette is a lightweight ASGI framework/toolkit. From 0.4.1 until 1.3.1, request.form() accepts max_fields and max_part_size to bound resource consumption while parsing form data. These limits are enforced for multipart/form-data, but silently ignored for application/x-www-form-urlencoded. An unauthenticated attacker can therefore send a urlencoded body with an arbitrarily large number of fields or an arbitrarily large field, even when the application configured limits it believed would apply. This vulnerability is fixed in 1.3.1.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-54283",
+            "https://advisory.echohq.com/cve/CVE-2026-54283",
+            "https://github.com/Kludex/starlette",
+            "https://github.com/Kludex/starlette/pull/3329",
+            "https://github.com/Kludex/starlette/security/advisories/GHSA-82w8-qh3p-5jfq",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-54283",
+            "https://www.cve.org/CVERecord?id=CVE-2026-54283"
+          ],
+          "PublishedDate": "2026-06-22T18:16:46.943Z",
+          "LastModifiedDate": "2026-10-25T23:10:00.167Z"
+        }
+      ]
+    }
+  ]
+}

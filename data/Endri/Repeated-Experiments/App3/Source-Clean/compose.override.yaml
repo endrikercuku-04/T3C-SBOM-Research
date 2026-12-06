@@ -1,0 +1,17 @@
+name: sbom-demo-3
+
+services:
+  web:
+    image: helloflask-web:latest
+
+  worker:
+    image: helloflask-worker:latest
+
+volumes:
+  postgres:
+    external: true
+    name: helloflask_postgres
+
+  redis:
+    external: true
+    name: helloflask_redis

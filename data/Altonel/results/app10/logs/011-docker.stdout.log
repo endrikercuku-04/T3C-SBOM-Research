@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE             COMMAND                  CREATED         STATUS         PORTS                      NAMES
+d30f33dd0f09   t3c-app10:study   "python -c 'from appΓÇª"   3 seconds ago   Up 2 seconds   127.0.0.1:8010->5000/tcp   t3c-app10-web

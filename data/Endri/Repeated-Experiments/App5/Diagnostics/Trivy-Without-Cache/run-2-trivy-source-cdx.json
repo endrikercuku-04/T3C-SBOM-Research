@@ -1,0 +1,415 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:4ca1a814-1f3f-418d-8390-fb127c308948",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-06T00:11:14+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "2ba4693b-7e03-4b1a-9eb8-3bfc41f6e233",
+      "type": "application",
+      "name": "/src",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "751f1de8-073c-4c00-a63d-5916da8e985a",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+      "type": "library",
+      "group": "com.github.ben-manes.caffeine",
+      "name": "caffeine",
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.ben-manes.caffeine:caffeine::3094fc72"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.h2database/h2",
+      "type": "library",
+      "group": "com.h2database",
+      "name": "h2",
+      "purl": "pkg:maven/com.h2database/h2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.h2database:h2::4fe59386"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.mysql/mysql-connector-j",
+      "type": "library",
+      "group": "com.mysql",
+      "name": "mysql-connector-j",
+      "purl": "pkg:maven/com.mysql/mysql-connector-j",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.mysql:mysql-connector-j::b5aa86db"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api",
+      "type": "library",
+      "group": "jakarta.xml.bind",
+      "name": "jakarta.xml.bind-api",
+      "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.xml.bind:jakarta.xml.bind-api::ced49fe3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/javax.cache/cache-api",
+      "type": "library",
+      "group": "javax.cache",
+      "name": "cache-api",
+      "purl": "pkg:maven/javax.cache/cache-api",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "javax.cache:cache-api::780f2962"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.postgresql/postgresql",
+      "type": "library",
+      "group": "org.postgresql",
+      "name": "postgresql",
+      "purl": "pkg:maven/org.postgresql/postgresql",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.postgresql:postgresql::ba579cde"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-actuator",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-actuator::5701e994"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-cache",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-cache",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-cache::8e5fa40e"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-data-jpa",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-data-jpa::9740773d"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-thymeleaf",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-thymeleaf::4191e9cc"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-validation",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-validation",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-validation::f12d802f"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc",
+      "type": "library",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-webmvc",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.boot:spring-boot-starter-webmvc::52e27694"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+      "type": "library",
+      "group": "org.springframework.samples",
+      "name": "spring-petclinic",
+      "version": "4.0.0-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.samples:spring-petclinic:4.0.0-SNAPSHOT::59893bf0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "type": "library",
+      "group": "org.webjars.npm",
+      "name": "bootstrap",
+      "version": "5.3.9",
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.webjars.npm:bootstrap:5.3.9::458b23f6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "type": "library",
+      "group": "org.webjars.npm",
+      "name": "font-awesome",
+      "version": "4.7.0",
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.webjars.npm:font-awesome:4.7.0::dbd4ddb7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.webjars/webjars-locator-lite",
+      "type": "library",
+      "group": "org.webjars",
+      "name": "webjars-locator-lite",
+      "purl": "pkg:maven/org.webjars/webjars-locator-lite",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.webjars:webjars-locator-lite::4ab11655"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "2ba4693b-7e03-4b1a-9eb8-3bfc41f6e233",
+      "dependsOn": [
+        "751f1de8-073c-4c00-a63d-5916da8e985a"
+      ]
+    },
+    {
+      "ref": "751f1de8-073c-4c00-a63d-5916da8e985a",
+      "dependsOn": [
+        "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.h2database/h2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.mysql/mysql-connector-j",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.cache/cache-api",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-cache",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-validation",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+        "pkg:maven/org.webjars.npm/font-awesome@4.7.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars/webjars-locator-lite",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

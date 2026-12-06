@@ -1,0 +1,1 @@
+2026-12-06T01:03:42.5837621+01:00 - Trivy Source Run 1 failed: Maven Central HTTP 429, Retry-After 1800 seconds.

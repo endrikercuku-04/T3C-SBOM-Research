@@ -1,0 +1,2045 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22d65-889d-73ed-85e7-e5a09f386c9b",
+  "CreatedAt": "2026-11-30T16:59:18.557262465Z",
+  "ArtifactName": "/output/cdxgen-source-cyclonedx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "Django@4.2",
+          "Name": "Django",
+          "Identifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "Version": "4.2"
+        },
+        {
+          "ID": "app@latest",
+          "Name": "app",
+          "Identifier": {
+            "PURL": "pkg:pypi/app@latest",
+            "UID": "11835f7c5c5f4d2b",
+            "BOMRef": "pkg:pypi/app@latest"
+          },
+          "Version": "latest",
+          "DependsOn": [
+            "django@4.2.30",
+            "djangorestframework@3.14.0",
+            "drf-yasg@1.21.18",
+            "psycopg2-binary@2.9.13"
+          ]
+        },
+        {
+          "ID": "asgiref@3.13.0",
+          "Name": "asgiref",
+          "Identifier": {
+            "PURL": "pkg:pypi/asgiref@3.13.0",
+            "UID": "4f5e56594ed405da",
+            "BOMRef": "pkg:pypi/asgiref@3.13.0"
+          },
+          "Version": "3.13.0"
+        },
+        {
+          "ID": "attrs@26.1.0",
+          "Name": "attrs",
+          "Identifier": {
+            "PURL": "pkg:pypi/attrs@26.1.0",
+            "UID": "d38b9d5e738a34a0",
+            "BOMRef": "pkg:pypi/attrs@26.1.0"
+          },
+          "Version": "26.1.0"
+        },
+        {
+          "ID": "django@4.2.30",
+          "Name": "django",
+          "Identifier": {
+            "PURL": "pkg:pypi/django@4.2.30",
+            "UID": "7fb144f1e6c5d131",
+            "BOMRef": "pkg:pypi/django@4.2.30"
+          },
+          "Version": "4.2.30",
+          "DependsOn": [
+            "asgiref@3.13.0",
+            "sqlparse@0.6.1"
+          ]
+        },
+        {
+          "ID": "djangorestframework@3.14.0",
+          "Name": "djangorestframework",
+          "Identifier": {
+            "PURL": "pkg:pypi/djangorestframework@3.14.0",
+            "UID": "f850a7cf0124bd6",
+            "BOMRef": "pkg:pypi/djangorestframework@3.14.0"
+          },
+          "Version": "3.14.0",
+          "DependsOn": [
+            "django@4.2.30",
+            "pytz@2026.6"
+          ]
+        },
+        {
+          "ID": "drf-yasg@1.21.18",
+          "Name": "drf-yasg",
+          "Identifier": {
+            "PURL": "pkg:pypi/drf-yasg@1.21.18",
+            "UID": "77de8f38f45ad5bb",
+            "BOMRef": "pkg:pypi/drf-yasg@1.21.18"
+          },
+          "Version": "1.21.18",
+          "DependsOn": [
+            "django@4.2.30",
+            "djangorestframework@3.14.0",
+            "inflection@0.5.1",
+            "packaging@26.4",
+            "pytz@2026.6",
+            "pyyaml@6.0.4",
+            "swagger-spec-validator@3.0.4",
+            "uritemplate@4.2.0"
+          ]
+        },
+        {
+          "ID": "drf_yasg@1.21.4",
+          "Name": "drf_yasg",
+          "Identifier": {
+            "PURL": "pkg:pypi/drf-yasg@1.21.4",
+            "UID": "79c3bf6309a7fe7",
+            "BOMRef": "pkg:pypi/drf-yasg@1.21.4"
+          },
+          "Version": "1.21.4"
+        },
+        {
+          "ID": "importlib-resources@7.1.0",
+          "Name": "importlib-resources",
+          "Identifier": {
+            "PURL": "pkg:pypi/importlib-resources@7.1.0",
+            "UID": "ff0305d60932ddcf",
+            "BOMRef": "pkg:pypi/importlib-resources@7.1.0"
+          },
+          "Version": "7.1.0"
+        },
+        {
+          "ID": "inflection@0.5.1",
+          "Name": "inflection",
+          "Identifier": {
+            "PURL": "pkg:pypi/inflection@0.5.1",
+            "UID": "ffe50c38beabf1e6",
+            "BOMRef": "pkg:pypi/inflection@0.5.1"
+          },
+          "Version": "0.5.1"
+        },
+        {
+          "ID": "jsonschema@4.26.0",
+          "Name": "jsonschema",
+          "Identifier": {
+            "PURL": "pkg:pypi/jsonschema@4.26.0",
+            "UID": "b38cf2143bf4db0d",
+            "BOMRef": "pkg:pypi/jsonschema@4.26.0"
+          },
+          "Version": "4.26.0",
+          "DependsOn": [
+            "attrs@26.1.0",
+            "jsonschema-specifications@2025.9.1",
+            "referencing@0.37.0",
+            "rpds-py@2026.9.1"
+          ]
+        },
+        {
+          "ID": "jsonschema-specifications@2025.9.1",
+          "Name": "jsonschema-specifications",
+          "Identifier": {
+            "PURL": "pkg:pypi/jsonschema-specifications@2025.9.1",
+            "UID": "975dcf1f8ece443b",
+            "BOMRef": "pkg:pypi/jsonschema-specifications@2025.9.1"
+          },
+          "Version": "2025.9.1",
+          "DependsOn": [
+            "referencing@0.37.0"
+          ]
+        },
+        {
+          "ID": "packaging@26.4",
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@26.4",
+            "UID": "64c252c4f8584c4f",
+            "BOMRef": "pkg:pypi/packaging@26.4"
+          },
+          "Version": "26.4"
+        },
+        {
+          "ID": "psycopg2-binary@2.9.13",
+          "Name": "psycopg2-binary",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2-binary@2.9.13",
+            "UID": "da4dff62912f1fa",
+            "BOMRef": "pkg:pypi/psycopg2-binary@2.9.13"
+          },
+          "Version": "2.9.13"
+        },
+        {
+          "ID": "psycopg2-binary@2.9.6",
+          "Name": "psycopg2-binary",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2-binary@2.9.6",
+            "UID": "4f226b01191ee8ff",
+            "BOMRef": "pkg:pypi/psycopg2-binary@2.9.6"
+          },
+          "Version": "2.9.6"
+        },
+        {
+          "ID": "pytz@2026.6",
+          "Name": "pytz",
+          "Identifier": {
+            "PURL": "pkg:pypi/pytz@2026.6",
+            "UID": "15acff592dca2370",
+            "BOMRef": "pkg:pypi/pytz@2026.6"
+          },
+          "Version": "2026.6"
+        },
+        {
+          "ID": "pyyaml@6.0.4",
+          "Name": "pyyaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.4",
+            "UID": "9222a345a206dbb5",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.4"
+          },
+          "Version": "6.0.4"
+        },
+        {
+          "ID": "referencing@0.37.0",
+          "Name": "referencing",
+          "Identifier": {
+            "PURL": "pkg:pypi/referencing@0.37.0",
+            "UID": "46bbdbf287b56c9b",
+            "BOMRef": "pkg:pypi/referencing@0.37.0"
+          },
+          "Version": "0.37.0",
+          "DependsOn": [
+            "attrs@26.1.0",
+            "rpds-py@2026.9.1",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "rpds-py@2026.9.1",
+          "Name": "rpds-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/rpds-py@2026.9.1",
+            "UID": "1160efd041c27064",
+            "BOMRef": "pkg:pypi/rpds-py@2026.9.1"
+          },
+          "Version": "2026.9.1"
+        },
+        {
+          "ID": "sqlparse@0.6.1",
+          "Name": "sqlparse",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlparse@0.6.1",
+            "UID": "359940dc65701304",
+            "BOMRef": "pkg:pypi/sqlparse@0.6.1"
+          },
+          "Version": "0.6.1"
+        },
+        {
+          "ID": "swagger-spec-validator@3.0.4",
+          "Name": "swagger-spec-validator",
+          "Identifier": {
+            "PURL": "pkg:pypi/swagger-spec-validator@3.0.4",
+            "UID": "26c3f70d3cc1382f",
+            "BOMRef": "pkg:pypi/swagger-spec-validator@3.0.4"
+          },
+          "Version": "3.0.4",
+          "DependsOn": [
+            "importlib-resources@7.1.0",
+            "jsonschema@4.26.0",
+            "pyyaml@6.0.4",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "31c9ec0efb3e2bba",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "uritemplate@4.2.0",
+          "Name": "uritemplate",
+          "Identifier": {
+            "PURL": "pkg:pypi/uritemplate@4.2.0",
+            "UID": "6794e73ddfd37c58",
+            "BOMRef": "pkg:pypi/uritemplate@4.2.0"
+          },
+          "Version": "4.2.0"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-31047",
+          "VendorIDs": [
+            "GHSA-r3xc-prgr-mg9p"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "3.2.19, 4.1.9, 4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-31047",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2be27d6f3107b0d7bd84ccdeca1024ae2c4249242335c6c9c6ad27a94309f8cd",
+          "Title": "python-django: Potential bypass of validation when uploading multiple files using one form field",
+          "Description": "In Django 3.2 before 3.2.19, 4.x before 4.1.9, and 4.2 before 4.2.1, it was possible to bypass validation when using one form field to upload multiple files. This multiple upload has never been supported by forms.FileField or forms.ImageField (only the last uploaded file was validated). However, Django's \"Uploading multiple files\" documentation suggested otherwise.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-20",
+            "CWE-862"
+          ],
+          "VendorSeverity": {
+            "bitnami": 4,
+            "ghsa": 4,
+            "nvd": 4,
+            "redhat": 2,
+            "ubuntu": 1
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 9.8,
+              "V40Score": 9.3
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 6.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2023-31047",
+            "https://docs.djangoproject.com/en/4.2/releases/security",
+            "https://docs.djangoproject.com/en/4.2/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/21b1b1fc03e5f9e9f8c977ee6e35618dd3b353dd",
+            "https://github.com/django/django/commit/e7c3a2ccc3a562328600be05068ed9149e12ce64",
+            "https://github.com/django/django/commit/eed53d0011622e70b936e203005f0e6f4ac48965",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2023-61.yaml",
+            "https://groups.google.com/forum/#!forum/django-announce",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-31047",
+            "https://security.netapp.com/advisory/ntap-20230609-0008",
+            "https://security.netapp.com/advisory/ntap-20230609-0008/",
+            "https://ubuntu.com/security/notices/USN-6054-1",
+            "https://ubuntu.com/security/notices/USN-6054-2",
+            "https://www.cve.org/CVERecord?id=CVE-2023-31047",
+            "https://www.djangoproject.com/weblog/2023/may/03/security-releases",
+            "https://www.djangoproject.com/weblog/2023/may/03/security-releases/"
+          ],
+          "PublishedDate": "2023-05-07T02:15:08.917Z",
+          "LastModifiedDate": "2026-06-17T05:56:10.72Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-42005",
+          "VendorIDs": [
+            "GHSA-pv4p-cwwg-4rph"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.0.8, 4.2.15",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-42005",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6beef11ef7852a5025b0a1d1f94a5e3af3ed503e70cd8c1b2d53595c6a04b71c",
+          "Title": "python-django: Potential SQL injection in QuerySet.values() and values_list()",
+          "Description": "An issue was discovered in Django 5.0 before 5.0.8 and 4.2 before 4.2.15. QuerySet.values() and values_list() methods on models with a JSONField are subject to SQL injection in column aliases via a crafted JSON object key as a passed *arg.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 4,
+            "ghsa": 4,
+            "nvd": 3,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+              "V3Score": 9.1,
+              "V40Score": 9.3
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 7.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 7.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-42005",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/32ebcbf2e1fe3e5ba79a6554a167efce81f7422d",
+            "https://github.com/django/django/commit/f4af67b9b41e0f4c117a8741da3abbd1c869ab28",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-70.yaml",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://linux.oracle.com/cve/CVE-2024-42005.html",
+            "https://linux.oracle.com/errata/ELSA-2024-12803.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-42005",
+            "https://security.netapp.com/advisory/ntap-20240905-0007",
+            "https://security.netapp.com/advisory/ntap-20240905-0007/",
+            "https://ubuntu.com/security/notices/USN-6946-1",
+            "https://www.cve.org/CVERecord?id=CVE-2024-42005",
+            "https://www.djangoproject.com/weblog/2024/aug/06/security-releases",
+            "https://www.djangoproject.com/weblog/2024/aug/06/security-releases/"
+          ],
+          "PublishedDate": "2024-08-07T15:15:56.22Z",
+          "LastModifiedDate": "2026-06-17T07:48:37.327Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-64459",
+          "VendorIDs": [
+            "GHSA-frmv-pr5f-9mcr"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.2.8, 5.1.14, 4.2.26",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2025-64459",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ea1d7ccfa9715927315e4cd08497997c011e10335ab11c5803e66e1748da6f37",
+          "Title": "django: Django SQL injection",
+          "Description": "An issue was discovered in 5.1 before 5.1.14, 4.2 before 4.2.26, and 5.2 before 5.2.8.\nThe methods `QuerySet.filter()`, `QuerySet.exclude()`, and `QuerySet.get()`, and the class `Q()`, are subject to SQL injection when using a suitably crafted dictionary, with dictionary expansion, as the `_connector` argument.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank cyberstan for reporting this issue.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 4,
+            "ghsa": 4,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+              "V3Score": 8.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2025-64459",
+            "https://advisory.echohq.com/cve/CVE-2025-64459",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-frmv-pr5f-9mcr",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/06dd38324ac3d60d83d9f3adabf0dcdf423d2a85",
+            "https://github.com/django/django/commit/59ae82e67053d281ff4562a24bbba21299f0a7d4",
+            "https://github.com/django/django/commit/6703f364d767e949c5b0e4016433ef75063b4f9b",
+            "https://github.com/django/django/commit/72d2c87431f2ae0431d65d0ec792047f078c8241",
+            "https://github.com/django/django/commit/c880530ddd4fabd5939bab0e148bebe36699432a",
+            "https://github.com/omarkurt/django-connector-CVE-2025-64459-testbed",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2025-108.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-64459",
+            "https://shivasurya.me/security/django/2025/11/07/django-sql-injection-CVE-2025-64459.html",
+            "https://ubuntu.com/security/notices/USN-7859-1",
+            "https://www.cve.org/CVERecord?id=CVE-2025-64459",
+            "https://www.djangoproject.com/weblog/2025/nov/05/security-releases",
+            "https://www.djangoproject.com/weblog/2025/nov/05/security-releases/"
+          ],
+          "PublishedDate": "2025-11-05T15:15:41.08Z",
+          "LastModifiedDate": "2026-06-17T09:54:24.473Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-36053",
+          "VendorIDs": [
+            "GHSA-jh3w-4vvf-mjgr"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "3.2.20, 4.1.10, 4.2.3",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-36053",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:167e8bce7633865fec906ce41d42d8e935721235245a29e505b8cd9724ec3aa0",
+          "Title": "python-django: Potential regular expression denial of service vulnerability in EmailValidator/URLValidator",
+          "Description": "In Django 3.2 before 3.2.20, 4 before 4.1.10, and 4.2 before 4.2.3, EmailValidator and URLValidator are subject to a potential ReDoS (regular expression denial of service) attack via a very large number of domain name labels of emails and URLs.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2023-36053",
+            "https://docs.djangoproject.com/en/4.2/releases/security",
+            "https://docs.djangoproject.com/en/4.2/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/454f2fb93437f98917283336201b4048293f7582",
+            "https://github.com/django/django/commit/454f2fb93437f98917283336201b4048293f7582%20%283.2.20%29",
+            "https://github.com/django/django/commit/ad0410ec4f458aa39803e5f6b9a3736527062dcd",
+            "https://github.com/django/django/commit/ad0410ec4f458aa39803e5f6b9a3736527062dcd%20%28main%29",
+            "https://github.com/django/django/commit/b7c5feb35a31799de6e582ad6a5a91a9de74e0f9",
+            "https://github.com/django/django/commit/beb3f3d55940d9aa7198bf9d424ab74e873aec3d",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2023-100.yaml",
+            "https://groups.google.com/forum/#!forum/django-announce",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://lists.debian.org/debian-lts-announce/2023/07/msg00022.html",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NRDGTUN4LTI6HG4TWR3JYLSFVXPZT42A",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NRDGTUN4LTI6HG4TWR3JYLSFVXPZT42A/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/XG5DYKPNDCEHJQ3TKPJQO7QGSR4FAYMS",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/XG5DYKPNDCEHJQ3TKPJQO7QGSR4FAYMS/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-36053",
+            "https://ubuntu.com/security/notices/USN-6203-1",
+            "https://ubuntu.com/security/notices/USN-6203-2",
+            "https://www.cve.org/CVERecord?id=CVE-2023-36053",
+            "https://www.debian.org/security/2023/dsa-5465",
+            "https://www.djangoproject.com/weblog/2023/jul/03/security-releases",
+            "https://www.djangoproject.com/weblog/2023/jul/03/security-releases/",
+            "https://www.openwall.com/lists/oss-security/2023/07/03/1"
+          ],
+          "PublishedDate": "2023-07-03T13:15:09.737Z",
+          "LastModifiedDate": "2026-06-17T06:05:44.917Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-43665",
+          "VendorIDs": [
+            "GHSA-h8gc-pgj2-vjm3"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "3.2.22, 4.1.12, 4.2.6",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-43665",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:20c69a04a837496c60678dbee23a69aca2ba147f41987c055a98eb59da8ff4ee",
+          "Title": "python-django: Denial-of-service possibility in django.utils.text.Truncator",
+          "Description": "In Django 3.2 before 3.2.22, 4.1 before 4.1.12, and 4.2 before 4.2.6, the django.utils.text.Truncator chars() and words() methods (when used with html=True) are subject to a potential DoS (denial of service) attack via certain inputs with very long, potentially malformed HTML text. The chars() and words() methods are used to implement the truncatechars_html and truncatewords_html template filters, which are thus also vulnerable. NOTE: this issue exists because of an incomplete fix for CVE-2019-14232.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-1284"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 5.9,
+              "V40Score": 8.7
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2024/03/04/1",
+            "https://access.redhat.com/security/cve/CVE-2023-43665",
+            "https://docs.djangoproject.com/en/4.2/releases/security",
+            "https://docs.djangoproject.com/en/4.2/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/be9c27c4d18c2e6a5be8af4e53c0797440794473",
+            "https://github.com/django/django/commit/c7b7024742250414e426ad49fb80db943e7ba4e8",
+            "https://github.com/django/django/commit/ccdade1a0262537868d7ca64374de3d957ca50c5",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2023-226.yaml",
+            "https://groups.google.com/forum/#!forum/django-announce",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/HJFRPUHDYJHBH3KYHSPGULQM4JN7BMSU",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/HJFRPUHDYJHBH3KYHSPGULQM4JN7BMSU/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-43665",
+            "https://security.netapp.com/advisory/ntap-20231221-0001",
+            "https://security.netapp.com/advisory/ntap-20231221-0001/",
+            "https://ubuntu.com/security/notices/USN-6414-1",
+            "https://ubuntu.com/security/notices/USN-6414-2",
+            "https://www.cve.org/CVERecord?id=CVE-2023-43665",
+            "https://www.djangoproject.com/weblog/2023/oct/04/security-releases",
+            "https://www.djangoproject.com/weblog/2023/oct/04/security-releases/"
+          ],
+          "PublishedDate": "2023-11-03T05:15:30.047Z",
+          "LastModifiedDate": "2026-06-17T06:26:11.36Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-46695",
+          "VendorIDs": [
+            "GHSA-qmf9-6jqf-j8fq"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "3.2.23, 4.1.13, 4.2.7",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-46695",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:21a10f38b55c54f2662fb877f94a5f56978e92897c1db42e05b9d4fe51caee60",
+          "Title": "python-django: Potential denial of service vulnerability in UsernameField on Windows",
+          "Description": "An issue was discovered in Django 3.2 before 3.2.23, 4.1 before 4.1.13, and 4.2 before 4.2.7. The NFKC normalization is slow on Windows. As a consequence, django.contrib.auth.forms.UsernameField is subject to a potential DoS (denial of service) attack via certain inputs with a very large number of Unicode characters.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2023-46695",
+            "https://docs.djangoproject.com/en/4.2/releases/security",
+            "https://docs.djangoproject.com/en/4.2/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/048a9ebb6ea468426cb4e57c71572cbbd975517f",
+            "https://github.com/django/django/commit/4965bfdde2e5a5c883685019e57d123a3368a75e",
+            "https://github.com/django/django/commit/f9a7fb8466a7ba4857eaf930099b5258f3eafb2b",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2023-222.yaml",
+            "https://groups.google.com/forum/#!forum/django-announce",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-46695",
+            "https://security.netapp.com/advisory/ntap-20231214-0001",
+            "https://security.netapp.com/advisory/ntap-20231214-0001/",
+            "https://www.cve.org/CVERecord?id=CVE-2023-46695",
+            "https://www.djangoproject.com/weblog/2023/nov/01/security-releases",
+            "https://www.djangoproject.com/weblog/2023/nov/01/security-releases/"
+          ],
+          "PublishedDate": "2023-11-02T06:15:08Z",
+          "LastModifiedDate": "2026-06-17T06:31:22.76Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-24680",
+          "VendorIDs": [
+            "GHSA-xxj9-f6rv-m3x4"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "3.2.24, 4.2.10, 5.0.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-24680",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d8c8dd3228eb75a0770f588deb48c49ca2cd3fb5e797e258497cb57bf289cf36",
+          "Title": "Django: denial-of-service in ``intcomma`` template filter",
+          "Description": "An issue was discovered in Django 3.2 before 3.2.24, 4.2 before 4.2.10, and Django 5.0 before 5.0.2. The intcomma template filter was subject to a potential denial-of-service attack when used with very long strings.",
+          "Severity": "HIGH",
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "nvd": 3,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 5.9,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-24680",
+            "https://docs.djangoproject.com/en/5.0/releases/security",
+            "https://docs.djangoproject.com/en/5.0/releases/security/",
+            "https://github.com/advisories/GHSA-xxj9-f6rv-m3x4",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/16a8fe18a3b81250f4fa57e3f93f0599dc4895bc",
+            "https://github.com/django/django/commit/55519d6cf8998fe4c8f5c8abffc2b10a7c3d14e9",
+            "https://github.com/django/django/commit/572ea07e84b38ea8de0551f4b4eda685d91d09d2",
+            "https://github.com/django/django/commit/c1171ffbd570db90ca206c30f8e2b9f691243820",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-28.yaml",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://linux.oracle.com/cve/CVE-2024-24680.html",
+            "https://linux.oracle.com/errata/ELSA-2024-12803.html",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D",
+            "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-24680",
+            "https://ubuntu.com/security/notices/USN-6623-1",
+            "https://www.cve.org/CVERecord?id=CVE-2024-24680",
+            "https://www.djangoproject.com/weblog/2024/feb/06/security-releases",
+            "https://www.djangoproject.com/weblog/2024/feb/06/security-releases/"
+          ],
+          "PublishedDate": "2024-02-06T22:16:15.47Z",
+          "LastModifiedDate": "2026-06-17T07:14:40.683Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-38875",
+          "VendorIDs": [
+            "GHSA-qg2p-9jwr-mmqf"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "4.2.14, 5.0.7",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-38875",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d21137701c3eec7ac2c4a57764915af75166e2d6604428fc14ed6f4d5fe2011e",
+          "Title": "python-django: Potential denial-of-service in django.utils.html.urlize()",
+          "Description": "An issue was discovered in Django 4.2 before 4.2.14 and 5.0 before 5.0.7. urlize and urlizetrunc were subject to a potential denial of service attack via certain inputs with a very large number of brackets.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-130"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-38875",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/7285644640f085f41d60ab0c8ae4e9153f0485db",
+            "https://github.com/django/django/commit/79f368764295df109a37192f6182fb6f361d85b5",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-56.yaml",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-38875",
+            "https://security.netapp.com/advisory/ntap-20240808-0005",
+            "https://security.netapp.com/advisory/ntap-20240808-0005/",
+            "https://ubuntu.com/security/notices/USN-6888-1",
+            "https://ubuntu.com/security/notices/USN-6888-2",
+            "https://www.cve.org/CVERecord?id=CVE-2024-38875",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases/"
+          ],
+          "PublishedDate": "2024-07-10T05:15:12.02Z",
+          "LastModifiedDate": "2026-06-17T07:41:10.857Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-39330",
+          "VendorIDs": [
+            "GHSA-9jmf-237g-qf46"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.0.7, 4.2.14",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-39330",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:dca00a299314766d1ab16b0519c84335e34e1b007c13922defc4aa52d615dea1",
+          "Title": "python-django: Potential directory-traversal in django.core.files.storage.Storage.save()",
+          "Description": "An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. Derived classes of the django.core.files.storage.Storage base class, when they override generate_filename() without replicating the file-path validations from the parent class, potentially allow directory traversal via certain inputs during a save() call. (Built-in Storage sub-classes are unaffected.)",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "VendorSeverity": {
+            "bitnami": 2,
+            "ghsa": 3,
+            "redhat": 1,
+            "ubuntu": 1
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 4.3
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 4.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-39330",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/2b00edc0151a660d1eb86da4059904a0fc4e095e",
+            "https://github.com/django/django/commit/9f4f63e9ebb7bf6cb9547ee4e2526b9b96703270",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-58.yaml",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-39330",
+            "https://security.netapp.com/advisory/ntap-20240808-0005",
+            "https://security.netapp.com/advisory/ntap-20240808-0005/",
+            "https://ubuntu.com/security/notices/USN-6888-1",
+            "https://ubuntu.com/security/notices/USN-6888-2",
+            "https://www.cve.org/CVERecord?id=CVE-2024-39330",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases/"
+          ],
+          "PublishedDate": "2024-07-10T05:15:12.167Z",
+          "LastModifiedDate": "2026-06-17T07:41:43.82Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-39614",
+          "VendorIDs": [
+            "GHSA-f6f8-9mx6-9mx2"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.0.7, 4.2.14",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-39614",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:94f6aef4040c6a0b606253466bfb11950dd56234f9f9772b6fc8d8d14dad2e9f",
+          "Title": "python-django: Potential denial-of-service in django.utils.translation.get_supported_language_variant()",
+          "Description": "An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. get_supported_language_variant() was subject to a potential denial-of-service attack when used with very long strings containing specific characters.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-130"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-39614",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/17358fb35fb7217423d4c4877ccb6d1a3a40b1c3",
+            "https://github.com/django/django/commit/8e7a44e4bec0f11474699c3111a5e0a45afe7f49",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-59.yaml",
+            "https://groups.google.com/forum/#%21forum/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-39614",
+            "https://security.netapp.com/advisory/ntap-20240808-0005",
+            "https://security.netapp.com/advisory/ntap-20240808-0005/",
+            "https://ubuntu.com/security/notices/USN-6888-1",
+            "https://ubuntu.com/security/notices/USN-6888-2",
+            "https://www.cve.org/CVERecord?id=CVE-2024-39614",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases",
+            "https://www.djangoproject.com/weblog/2024/jul/09/security-releases/"
+          ],
+          "PublishedDate": "2024-07-10T05:15:12.237Z",
+          "LastModifiedDate": "2026-06-17T07:42:20.16Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-53908",
+          "VendorIDs": [
+            "GHSA-m9g8-fxxm-xg86"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.0.10, 5.1.4, 4.2.17",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2024-53908",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:3491b563713a94d539fb8ec57fae1ad5e7ab5842051f79bc14235bdb497e261b",
+          "Title": "django: Potential SQL injection in HasKey(lhs, rhs) on Oracle",
+          "Description": "An issue was discovered in Django 5.1 before 5.1.4, 5.0 before 5.0.10, and 4.2 before 4.2.17. Direct usage of the django.db.models.fields.json.HasKey lookup, when an Oracle database is used, is subject to SQL injection if untrusted data is used as an lhs value. (Applications that use the jsonfield.has_key lookup via __ are unaffected.)",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 4,
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+              "V3Score": 9.8,
+              "V40Score": 7.2
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2024-53908",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/django/django",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2024-157.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-53908",
+            "https://ubuntu.com/security/notices/USN-7136-1",
+            "https://www.cve.org/CVERecord?id=CVE-2024-53908",
+            "https://www.djangoproject.com/weblog/2024/dec/04/security-releases",
+            "https://www.djangoproject.com/weblog/2024/dec/04/security-releases/",
+            "https://www.openwall.com/lists/oss-security/2024/12/04/3"
+          ],
+          "PublishedDate": "2024-12-06T12:15:18.583Z",
+          "LastModifiedDate": "2026-06-17T08:09:28.87Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-57833",
+          "VendorIDs": [
+            "GHSA-6w2r-r2m5-xq5w"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "4.2.24, 5.1.12, 5.2.6",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2025-57833",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:60d3689e1ba31fc6420bc42a1d9673758728a0a565ea36441630896167b62a22",
+          "Title": "django: Django SQL injection in FilteredRelation column aliases",
+          "Description": "An issue was discovered in Django 4.2 before 4.2.24, 5.1 before 5.1.12, and 5.2 before 5.2.6. FilteredRelation is subject to SQL injection in column aliases, using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed QuerySet.annotate() or QuerySet.alias().",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+              "V3Score": 7.1
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+              "V3Score": 7.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+              "V3Score": 7.1
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2025/09/03/3",
+            "https://access.redhat.com/security/cve/CVE-2025-57833",
+            "https://advisory.echohq.com/cve/CVE-2025-57833",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-6w2r-r2m5-xq5w",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/102965ea93072fe3c39a30be437c683ec1106ef5",
+            "https://github.com/django/django/commit/31334e6965ad136a5e369993b01721499c5d1a92",
+            "https://github.com/django/django/commit/4c044fcc866ec226f612c475950b690b0139d243",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2025-105.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://lists.debian.org/debian-lts-announce/2025/09/msg00017.html",
+            "https://medium.com/@EyalSec/django-unauthenticated-0-click-rce-and-sql-injection-using-default-configuration-059964f3f898",
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-57833",
+            "https://ubuntu.com/security/notices/USN-7736-1",
+            "https://www.cve.org/CVERecord?id=CVE-2025-57833",
+            "https://www.djangoproject.com/weblog/2025/sep/03/security-releases",
+            "https://www.djangoproject.com/weblog/2025/sep/03/security-releases/"
+          ],
+          "PublishedDate": "2025-09-03T21:15:32.85Z",
+          "LastModifiedDate": "2026-06-17T09:43:30.48Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-59681",
+          "VendorIDs": [
+            "GHSA-hpr9-3m2g-3j9p"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "4.2.25, 5.1.13, 5.2.7",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2025-59681",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:8ad93406b77a495bbd519a9b56676c836adb3bdfc9512007cd93dd7f86418b16",
+          "Title": "django: Potential SQL injection in QuerySet.annotate(), alias(), aggregate(), and extra() on MySQL and MariaDB1",
+          "Description": "An issue was discovered in Django 4.2 before 4.2.25, 5.1 before 5.1.13, and 5.2 before 5.2.7. QuerySet.annotate(), QuerySet.alias(), QuerySet.aggregate(), and QuerySet.extra() are subject to SQL injection in column aliases, when using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed to these methods (on MySQL and MariaDB).",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 4,
+            "ghsa": 3,
+            "nvd": 4,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+              "V3Score": 7.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2025/10/01/3",
+            "https://access.redhat.com/security/cve/CVE-2025-59681",
+            "https://advisory.echohq.com/cve/CVE-2025-59681",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-hpr9-3m2g-3j9p",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/41b43c74bda19753c757036673ea9db74acf494a",
+            "https://github.com/django/django/commit/43d84aef04a9e71164c21a74885996981857e66e",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2025-106.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-59681",
+            "https://ubuntu.com/security/notices/USN-7794-1",
+            "https://www.cve.org/CVERecord?id=CVE-2025-59681",
+            "https://www.djangoproject.com/weblog/2025/oct/01/security-releases",
+            "https://www.djangoproject.com/weblog/2025/oct/01/security-releases/"
+          ],
+          "PublishedDate": "2025-10-01T19:15:36.487Z",
+          "LastModifiedDate": "2026-10-12T15:10:00.207Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-64458",
+          "VendorIDs": [
+            "GHSA-qw25-v68c-qjf3"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.2.8, 5.1.14, 4.2.26",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2025-64458",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:7352b884509995ebec30ae7e0b125fb2e2eee4c7b7048e3b74368c5b8708a1dd",
+          "Title": "Django: Denial-of-service vulnerability in Django on Windows",
+          "Description": "An issue was discovered in 5.1 before 5.1.14, 4.2 before 4.2.26, and 5.2 before 5.2.8.\nNFKC normalization in Python is slow on Windows. As a consequence, `django.http.HttpResponseRedirect`, `django.http.HttpResponsePermanentRedirect`, and the shortcut `django.shortcuts.redirect`  were subject to a potential  denial-of-service attack via certain inputs with a very large number of Unicode characters.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2025-64458",
+            "https://advisory.echohq.com/cve/CVE-2025-64458",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-qw25-v68c-qjf3",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/3790593781d26168e7306b5b2f8ea0309de16242",
+            "https://github.com/django/django/commit/4f5d904b63751dea9ffc3b0e046404a7fa5881ac",
+            "https://github.com/django/django/commit/6e13348436fccf8f22982921d6a3a3e65c956a9f",
+            "https://github.com/django/django/commit/770eea38d7a0e9ba9455140b5a9a9e33618226a7",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2025-107.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-64458",
+            "https://www.cve.org/CVERecord?id=CVE-2025-64458",
+            "https://www.djangoproject.com/weblog/2025/nov/05/security-releases",
+            "https://www.djangoproject.com/weblog/2025/nov/05/security-releases/"
+          ],
+          "PublishedDate": "2025-11-05T15:15:40.94Z",
+          "LastModifiedDate": "2026-06-17T09:54:24.323Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-1207",
+          "VendorIDs": [
+            "GHSA-mwm9-4648-f68q"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "6.0.2, 5.2.11, 4.2.28",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-1207",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:b8700482293057a57130921bb63779e40a3cae7c3091d6f89089633b50bcd190",
+          "Title": "Django: Django: SQL Injection via RasterField band index parameter",
+          "Description": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\nRaster lookups on ``RasterField`` (only implemented on PostGIS) allows remote attackers to inject SQL via the band index parameter.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Tarek Nakkouch for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+              "V3Score": 8.3
+            },
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+              "V40Score": 8.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+              "V3Score": 8.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:14835",
+            "https://access.redhat.com/errata/RHSA-2026:2694",
+            "https://access.redhat.com/errata/RHSA-2026:3958",
+            "https://access.redhat.com/errata/RHSA-2026:3959",
+            "https://access.redhat.com/errata/RHSA-2026:3960",
+            "https://access.redhat.com/errata/RHSA-2026:3962",
+            "https://access.redhat.com/errata/RHSA-2026:5970",
+            "https://access.redhat.com/errata/RHSA-2026:5971",
+            "https://access.redhat.com/errata/RHSA-2026:6291",
+            "https://access.redhat.com/security/cve/CVE-2026-1207",
+            "https://advisory.echohq.com/cve/CVE-2026-1207",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2436338",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-mwm9-4648-f68q",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/81aa5292967cd09319c45fe2c1a525ce7b6684d8",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2026-44.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-1207",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-1207.json",
+            "https://ubuntu.com/security/notices/USN-8009-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-1207",
+            "https://www.djangoproject.com/weblog/2026/feb/03/security-releases",
+            "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
+          ],
+          "PublishedDate": "2026-02-03T15:16:13.433Z",
+          "LastModifiedDate": "2026-07-15T02:18:13.4Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-1287",
+          "VendorIDs": [
+            "GHSA-gvg8-93h5-g6qq"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "6.0.2, 5.2.11, 4.2.28",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-1287",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ce11ae1ad8d4b2f1a32b09d713cdce4db8b869da3f2b047d945b16b16049ed92",
+          "Title": "Django: Django: SQL Injection via crafted column aliases",
+          "Description": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`FilteredRelation` is subject to SQL injection in column aliases via control characters, using a suitably crafted dictionary, with dictionary expansion, as the `**kwargs` passed to `QuerySet` methods `annotate()`, `aggregate()`, `extra()`, `values()`, `values_list()`, and `alias()`.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Solomon Kebede for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 8.3
+            },
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+              "V40Score": 8.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 8.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:14835",
+            "https://access.redhat.com/errata/RHSA-2026:2694",
+            "https://access.redhat.com/errata/RHSA-2026:3958",
+            "https://access.redhat.com/errata/RHSA-2026:3959",
+            "https://access.redhat.com/errata/RHSA-2026:3960",
+            "https://access.redhat.com/errata/RHSA-2026:3962",
+            "https://access.redhat.com/errata/RHSA-2026:5970",
+            "https://access.redhat.com/errata/RHSA-2026:5971",
+            "https://access.redhat.com/errata/RHSA-2026:6291",
+            "https://access.redhat.com/security/cve/CVE-2026-1287",
+            "https://advisory.echohq.com/cve/CVE-2026-1287",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2436339",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-gvg8-93h5-g6qq",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/e891a84c7ef9962bfcc3b4685690219542f86a22",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2026-46.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-1287",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-1287.json",
+            "https://ubuntu.com/security/notices/USN-8009-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-1287",
+            "https://www.djangoproject.com/weblog/2026/feb/03/security-releases",
+            "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
+          ],
+          "PublishedDate": "2026-02-03T15:16:13.703Z",
+          "LastModifiedDate": "2026-07-15T02:18:14.037Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-15307",
+          "VendorIDs": [
+            "GHSA-wvqv-fj8w-qmhm"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "5.2.17, 6.0.8",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-15307",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2262d6364b7a67d23336f4d20eb59820d48ecc87ffda5b9cb3d4b851c234d7b9",
+          "Title": "django: Django: Remote code execution via GeoDjango spatial lookups",
+          "Description": "An issue was discovered in Django 5.2 before 5.2.17 and 6.0 before 6.0.8.\nGeoDjango spatial lookups optimistically parse the right-hand-side value as a raster by passing it to the `django.contrib.gis.gdal.GDALRaster` constructor. Any value used in a spatial lookup against a `GeometryField` or `RasterField` reaches this constructor, including untrusted input, for example a spatial-field filter submitted through the Django admin changelist query string by a staff user with view permission. A `dict`, or a `str` holding its JSON representation, is opened in write mode regardless of the constructor's `write=False` default, allowing a file with an attacker-chosen name and contents to be written through a file-backed GDAL driver. Any other `str` is treated as a datasource, allowing an outbound network request through a GDAL virtual filesystem handler. Writing a file to a location later imported by the application can result in remote code execution.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Bence Nagy, localhost-detect, and kimchunbok_ for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-73",
+            "CWE-918"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 8.7
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 8.8,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.8
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-15307",
+            "https://advisory.echohq.com/cve/CVE-2026-15307",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-wvqv-fj8w-qmhm",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/115ffd0463a765ab1cc93de18e94b5459b8a300e",
+            "https://github.com/django/django/commit/208f80cb682868b584ed0a78f23e4ba6304212aa",
+            "https://github.com/django/django/commit/39b3e2d0c743a338def6c473086ebc06865e86b6",
+            "https://github.com/django/django/commit/f1949c1f9758947ade984c895ff16bef46f56520",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-15307",
+            "https://ubuntu.com/security/notices/USN-8848-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-15307",
+            "https://www.djangoproject.com/weblog/2026/aug/04/security-releases",
+            "https://www.djangoproject.com/weblog/2026/aug/04/security-releases/"
+          ],
+          "PublishedDate": "2026-08-04T17:16:46.127Z",
+          "LastModifiedDate": "2026-10-24T16:10:00.153Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-25673",
+          "VendorIDs": [
+            "GHSA-8p8v-wh79-9r56"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "6.0.3, 5.2.12, 4.2.29",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-25673",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ff6a457c682d0f3696cfc3a3a985f762af34890c8f4c6c5c00a5be57fceb0492",
+          "Title": "django: Django: Denial of Service via slow URL normalization on Windows",
+          "Description": "An issue was discovered in 6.0 before 6.0.3, 5.2 before 5.2.12, and 4.2 before 4.2.29.\n`URLField.to_python()` in Django calls `urllib.parse.urlsplit()`, which performs NFKC normalization on Windows that is disproportionately slow for certain Unicode characters, allowing a remote attacker to cause denial of service via large URL inputs containing these characters.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-25673",
+            "https://advisory.echohq.com/cve/CVE-2026-25673",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2444115",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-8p8v-wh79-9r56",
+            "https://github.com/django/django",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-25673",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-25673.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-25673",
+            "https://www.djangoproject.com/weblog/2026/mar/03/security-releases",
+            "https://www.djangoproject.com/weblog/2026/mar/03/security-releases/"
+          ],
+          "PublishedDate": "2026-03-03T15:16:19.103Z",
+          "LastModifiedDate": "2026-07-15T02:18:56.32Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33034",
+          "VendorIDs": [
+            "GHSA-933h-hp56-hf7m"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "6.0.4, 5.2.13, 4.2.30",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-33034",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:c699fcbaf6f2edb79cf5ea6d34942235d36bd6cb8f79df9ba13cd210a879d816",
+          "Title": "Django: Django: Denial of Service via missing or understated Content-Length header in ASGI requests",
+          "Description": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nASGI requests with a missing or understated `Content-Length` header could\r\nbypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit when reading\r\n`HttpRequest.body`, allowing remote attackers to load an unbounded request body into\r\nmemory.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Superior for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 2,
+            "ubuntu": 1
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-33034",
+            "https://advisory.echohq.com/cve/CVE-2026-33034",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-933h-hp56-hf7m",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/953c238058c0ce387a1a41cb491bfc1875d73ad0",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2026-49.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-33034",
+            "https://ubuntu.com/security/notices/USN-8154-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-33034",
+            "https://www.djangoproject.com/weblog/2026/apr/07/security-releases",
+            "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+          ],
+          "PublishedDate": "2026-04-07T15:17:39.393Z",
+          "LastModifiedDate": "2026-10-26T22:10:00.163Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-3902",
+          "VendorIDs": [
+            "GHSA-mvfq-ggxm-9mc5"
+          ],
+          "PkgID": "Django@4.2",
+          "PkgName": "Django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2",
+            "UID": "7451458e5ad9dd05",
+            "BOMRef": "pkg:pypi/django@4.2"
+          },
+          "InstalledVersion": "4.2",
+          "FixedVersion": "6.0.4, 5.2.13, 4.2.30",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-3902",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d662db3cc54b32f8b869a98c62fb353dcf9d7d5f966b1b9c49b15a17d0191091",
+          "Title": "Django: Django: Header spoofing via ambiguous header mapping",
+          "Description": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\n`ASGIRequest` allows a remote attacker to spoof headers by exploiting an ambiguous mapping of two header variants (with hyphens or with underscores) to a single version with underscores.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Tarek Nakkouch for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-290"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 2,
+            "ubuntu": 1
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 7.5
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-3902",
+            "https://advisory.echohq.com/cve/CVE-2026-3902",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-mvfq-ggxm-9mc5",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/caf90a971f09323775ed0cacf94eadaf39d040e0",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/django/PYSEC-2026-51.yaml",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-3902",
+            "https://ubuntu.com/security/notices/USN-8154-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-3902",
+            "https://www.djangoproject.com/weblog/2026/apr/07/security-releases",
+            "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+          ],
+          "PublishedDate": "2026-04-07T15:17:46.353Z",
+          "LastModifiedDate": "2026-10-26T21:10:00.17Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-15307",
+          "VendorIDs": [
+            "GHSA-wvqv-fj8w-qmhm"
+          ],
+          "PkgID": "django@4.2.30",
+          "PkgName": "django",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/django@4.2.30",
+            "UID": "7fb144f1e6c5d131",
+            "BOMRef": "pkg:pypi/django@4.2.30"
+          },
+          "InstalledVersion": "4.2.30",
+          "FixedVersion": "5.2.17, 6.0.8",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-15307",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:7b10b3c077ebca83b40e80a9db786063f6170ffb8eb933b4832ee61a3dba23bc",
+          "Title": "django: Django: Remote code execution via GeoDjango spatial lookups",
+          "Description": "An issue was discovered in Django 5.2 before 5.2.17 and 6.0 before 6.0.8.\nGeoDjango spatial lookups optimistically parse the right-hand-side value as a raster by passing it to the `django.contrib.gis.gdal.GDALRaster` constructor. Any value used in a spatial lookup against a `GeometryField` or `RasterField` reaches this constructor, including untrusted input, for example a spatial-field filter submitted through the Django admin changelist query string by a staff user with view permission. A `dict`, or a `str` holding its JSON representation, is opened in write mode regardless of the constructor's `write=False` default, allowing a file with an attacker-chosen name and contents to be written through a file-backed GDAL driver. Any other `str` is treated as a datasource, allowing an outbound network request through a GDAL virtual filesystem handler. Writing a file to a location later imported by the application can result in remote code execution.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Bence Nagy, localhost-detect, and kimchunbok_ for reporting this issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-73",
+            "CWE-918"
+          ],
+          "VendorSeverity": {
+            "bitnami": 3,
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "bitnami": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 8.7
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 8.8,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.8
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-15307",
+            "https://advisory.echohq.com/cve/CVE-2026-15307",
+            "https://docs.djangoproject.com/en/dev/releases/security",
+            "https://docs.djangoproject.com/en/dev/releases/security/",
+            "https://github.com/advisories/GHSA-wvqv-fj8w-qmhm",
+            "https://github.com/django/django",
+            "https://github.com/django/django/commit/115ffd0463a765ab1cc93de18e94b5459b8a300e",
+            "https://github.com/django/django/commit/208f80cb682868b584ed0a78f23e4ba6304212aa",
+            "https://github.com/django/django/commit/39b3e2d0c743a338def6c473086ebc06865e86b6",
+            "https://github.com/django/django/commit/f1949c1f9758947ade984c895ff16bef46f56520",
+            "https://groups.google.com/g/django-announce",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-15307",
+            "https://ubuntu.com/security/notices/USN-8848-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-15307",
+            "https://www.djangoproject.com/weblog/2026/aug/04/security-releases",
+            "https://www.djangoproject.com/weblog/2026/aug/04/security-releases/"
+          ],
+          "PublishedDate": "2026-08-04T17:16:46.127Z",
+          "LastModifiedDate": "2026-10-24T16:10:00.153Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114136",
+          "VendorIDs": [
+            "GHSA-3547-9m27-7rxg"
+          ],
+          "PkgID": "djangorestframework@3.14.0",
+          "PkgName": "djangorestframework",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/djangorestframework@3.14.0",
+            "UID": "f850a7cf0124bd6",
+            "BOMRef": "pkg:pypi/djangorestframework@3.14.0"
+          },
+          "InstalledVersion": "3.14.0",
+          "FixedVersion": "3.18.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114136",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d54a7d5ac9733949060fdc59494a2b76bd68c8d60ca4deec4c2bfd9bf619a31e",
+          "Title": "djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser",
+          "Description": "Django REST framework is a toolkit for building Web APIs. From 3.6.4 until 3.18.2, JSONParser.parse in rest_framework/parsers.py uses the client-supplied Content-Type charset value with codecs.getreader, which accepts byte-transform codecs such as bz2_codec rather than only text encodings. A remote unauthenticated client can therefore cause a compressed JSON request body to be expanded after Django has enforced DATA_UPLOAD_MAX_MEMORY_SIZE against only the wire bytes, allowing a very small request to consume substantial per-worker memory. The default parser set is sufficient, and any reachable endpoint that accepts a JSON body is affected. This issue is fixed in version 3.18.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-409",
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-114136",
+            "https://github.com/encode/django-rest-framework",
+            "https://github.com/encode/django-rest-framework/commit/3c2634599b26a9f789b03045118dbc276117611a",
+            "https://github.com/encode/django-rest-framework/releases/tag/3.18.2",
+            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-3547-9m27-7rxg",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114136",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114136"
+          ],
+          "PublishedDate": "2026-10-21T20:17:25.557Z",
+          "LastModifiedDate": "2026-10-30T20:16:59.68Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114137",
+          "VendorIDs": [
+            "GHSA-xw6w-gcfp-cf8m"
+          ],
+          "PkgID": "djangorestframework@3.14.0",
+          "PkgName": "djangorestframework",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/djangorestframework@3.14.0",
+            "UID": "f850a7cf0124bd6",
+            "BOMRef": "pkg:pypi/djangorestframework@3.14.0"
+          },
+          "InstalledVersion": "3.14.0",
+          "FixedVersion": "3.18.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114137",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6e786bfeb9450605d1dee9b4b6edadfda67d4cd487442bc6550f30ac45b11d1f",
+          "Title": "djangorestframework: djangorestframework: Unauthorized access via improper token revocation in TokenProxy",
+          "Description": "Django REST framework is a toolkit for building Web APIs. From 3.12.0 until 3.18.2, TokenProxy.delete() in rest_framework/authtoken/models.py uses the proxy's user-id pk while the concrete Token token-string primary key identifies rows, so Django issues a deletion query that matches no row and reports zero deletions without raising an error. Applications, administrative integrations, or operational scripts that revoke credentials through a TokenProxy instance can therefore believe revocation succeeded while the token remains live and continues authenticating. DRF's own TokenAdmin.delete_model workaround is not affected, but other callers can leave access available indefinitely because DRF tokens do not expire automatically. This issue is fixed in version 3.18.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-390",
+            "CWE-613"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-114137",
+            "https://github.com/encode/django-rest-framework",
+            "https://github.com/encode/django-rest-framework/commit/af3fabfd517307fbc5d500fba1ab8f6e25f220b0",
+            "https://github.com/encode/django-rest-framework/releases/tag/3.18.2",
+            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-xw6w-gcfp-cf8m",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114137",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114137"
+          ],
+          "PublishedDate": "2026-10-21T21:17:56.057Z",
+          "LastModifiedDate": "2026-10-23T15:17:25.65Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114138",
+          "VendorIDs": [
+            "GHSA-33wh-fxxf-88vv"
+          ],
+          "PkgID": "djangorestframework@3.14.0",
+          "PkgName": "djangorestframework",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/djangorestframework@3.14.0",
+            "UID": "f850a7cf0124bd6",
+            "BOMRef": "pkg:pypi/djangorestframework@3.14.0"
+          },
+          "InstalledVersion": "3.14.0",
+          "FixedVersion": "3.18.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114138",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ce639c447536e15c64bd0f75fe4b27ffb4b02d0c7bdbbee97d90b3849441d7c7",
+          "Title": "djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing",
+          "Description": "Django REST framework is a toolkit for building Web APIs. Prior to 3.18.2, DefaultContentNegotiation.get_accept_list in rest_framework/negotiation.py accepts an unbounded number and aggregate size of Accept tokens, while select_renderer in that file repeatedly invokes _MediaType parsing from rest_framework/utils/mediatypes.py for each attacker-controlled token, every renderer, and forced 406 renegotiation. A remote unauthenticated client can send many distinct media types containing large quoted parameter values with numerous semicolons, causing Django's parameter parser and DRF's repeated parsing structure to consume disproportionate CPU. Requests to any reachable endpoint can pin synchronous workers for prolonged periods, and concurrent requests can make the service unavailable until the requests stop. This issue is fixed in version 3.18.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-114138",
+            "https://github.com/encode/django-rest-framework",
+            "https://github.com/encode/django-rest-framework/commit/148ab6523922d5a0c110f76615935e5220b63029",
+            "https://github.com/encode/django-rest-framework/releases/tag/3.18.2",
+            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-33wh-fxxf-88vv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114138",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114138"
+          ],
+          "PublishedDate": "2026-10-21T21:17:56.2Z",
+          "LastModifiedDate": "2026-10-28T19:17:26.947Z"
+        }
+      ]
+    }
+  ]
+}

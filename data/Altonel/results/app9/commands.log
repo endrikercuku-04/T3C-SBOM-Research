@@ -1,0 +1,35 @@
+2026-12-01T00:59:39.1106919+01:00  docker version
+2026-12-01T00:59:39.2142257+01:00  git -c core.autocrlf=false clone https://github.com/miguelgrinberg/microblog.git C:\Users\nelia\T3C-Research\app9
+2026-12-01T00:59:40.5970252+01:00  git remote get-url origin > 'C:\Users\nelia\T3C-Research\results\app9\repository.txt'
+2026-12-01T00:59:40.6841299+01:00  git status --porcelain > 'C:\Users\nelia\T3C-Research\results\app9\source-status.txt'
+2026-12-01T00:59:40.7529320+01:00  git rev-parse HEAD > 'C:\Users\nelia\T3C-Research\results\app9\commit.txt'
+2026-12-01T00:59:40.9208989+01:00  docker pull python:3.11-slim
+2026-12-01T00:59:52.7913412+01:00  docker image inspect python:3.11-slim > 'C:\Users\nelia\T3C-Research\results\app9\base-image-inspect.json'
+2026-12-01T00:59:53.0998069+01:00  docker build -f C:\Users\nelia\T3C-Research\results\app9\Dockerfile.study -t t3c-app9:study .
+2026-12-01T01:00:47.0989772+01:00  docker run -d --name t3c-app9-web -p 127.0.0.1:8009:5000 t3c-app9:study
+2026-12-01T01:00:50.0471186+01:00  docker exec t3c-app9-web python -c 'import sqlite3; from config import Config; p=Config.SQLALCHEMY_DATABASE_URI.removeprefix(''sqlite:///''); c=sqlite3.connect(''file:''+p+''?mode=ro'', uri=True); print(c.execute(''SELECT COUNT(*) FROM user'').fetchone()); print(c.execute(''SELECT COUNT(*) FROM post'').fetchone())' > 'C:\Users\nelia\T3C-Research\results\app9\database-smoke-test.txt'
+2026-12-01T01:00:50.2425340+01:00  docker ps --filter name=t3c-app9-web
+2026-12-01T01:03:51.5544655+01:00  docker exec t3c-app9-web python -m pip freeze > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-python.txt'
+2026-12-01T01:03:52.4037615+01:00  docker exec t3c-app9-web python -m pip freeze --all > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-python-all.txt'
+2026-12-01T01:03:53.1429305+01:00  docker exec t3c-app9-web dpkg-query -W '-f=${Package}\t${Version}\t${db:Status-Status}\n' > 'C:\Users\nelia\T3C-Research\results\app9\ground-truth-os.tsv'
+2026-12-01T01:03:53.2849090+01:00  docker exec t3c-app9-web cat /etc/os-release > 'C:\Users\nelia\T3C-Research\results\app9\os-release.txt'
+2026-12-01T01:03:53.4151310+01:00  docker image inspect t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\image-inspect.json'
+2026-12-01T01:04:21.4484362+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro anchore/syft:v1.55.0 dir:/src -o cyclonedx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-cyclonedx.json'
+2026-12-01T01:04:25.1917109+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app9:study -o cyclonedx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-cyclonedx.json'
+2026-12-01T01:04:35.6929269+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format cyclonedx /src > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-cyclonedx.json'
+2026-12-01T01:04:38.7212489+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format cyclonedx t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-cyclonedx.json'
+2026-12-01T01:04:46.9357223+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro anchore/syft:v1.55.0 dir:/src -o spdx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-spdx.json'
+2026-12-01T01:04:50.1143691+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app9:study -o spdx-json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-spdx.json'
+2026-12-01T01:05:00.5736577+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format spdx-json /src > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-spdx.json'
+2026-12-01T01:05:03.6627023+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format spdx-json t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-spdx.json'
+2026-12-01T01:05:04.5065336+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app9:/src:ro -v C:\Users\nelia\T3C-Research\results\app9:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t python -o /output/cdxgen-source-cyclonedx.json /src
+2026-12-01T01:05:46.9529753+01:00  docker save -o C:\Users\nelia\T3C-Research\results\app9\app9-image.tar t3c-app9:study
+2026-12-01T01:05:52.4891240+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t docker -o /output/cdxgen-image-cyclonedx.json /output/app9-image.tar
+2026-12-01T01:09:31.0926847+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --scanners vuln --severity HIGH,CRITICAL --format json t3c-app9:study > 'C:\Users\nelia\T3C-Research\results\app9\trivy-direct-vulnerabilities.json'
+2026-12-01T01:09:32.3057512+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\cdxgen-image-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:33.2022193+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\cdxgen-source-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:33.9100501+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\syft-image-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:34.7332894+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\syft-source-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:35.3934323+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-image-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\trivy-image-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:36.1324992+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app9:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-source-cyclonedx.json > 'C:\Users\nelia\T3C-Research\results\app9\trivy-source-cyclonedx-vulnerabilities.json'
+2026-12-01T01:09:53.9338231+01:00  docker stop t3c-app9-web

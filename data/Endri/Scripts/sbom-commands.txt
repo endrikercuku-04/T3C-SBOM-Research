@@ -1,0 +1,197 @@
+docker compose config
+docker compose build
+docker compose up -d
+docker compose config
+syft version
+syft dir:. -o cyclonedx-json=sbom-results/source-cdx.json
+Get-Command syft -All -ErrorAction SilentlyContinue
+syft version
+syft dir:. -o cyclonedx-json=sbom-results/source-cdx.json
+syft sbom-demo-app:latest -o cyclonedx-json=sbom-results/image-cdx.json
+syft dir:. -o spdx-json=sbom-results/source-spdx.json
+syft sbom-demo-app:latest -o spdx-json=sbom-results/image-spdx.json
+$groundTruth | Set-Content .\sbom-results\ground-truth-python.txt
+trivy --version
+winget install --id AquaSecurity.Trivy -e
+trivy --version
+trivy image --format cyclonedx --output sbom-results/trivy-image-cdx.json sbom-demo-app:latest
+$syft = Get-Content ".\sbom-results\image-cdx.json" -Raw | ConvertFrom-Json
+npm.cmd install -g @cyclonedx/cdxgen
+cdxgen.cmd -r -o sbom-results/cdxgen-source-cdx.json .
+cdxgen.cmd --no-install-deps -o sbom-results/cdxgen-source-cdx.json requirements.txt
+Test-Path .\sbom-results\cdxgen-source-cdx.json
+$cdxgen = Get-Content ".\sbom-results\cdxgen-source-cdx.json" -Raw | ConvertFrom-Json
+$cdxgen.components | Select-Object name, version
+$cdxgen.components.Count
+docker run --rm -v "${PWD}:/app" ghcr.io/cyclonedx/cdxgen:latest -t python -o /app/sbom-results/cdxgen-source-cdx.json /app
+0$cdxgen = Get-Content ".\sbom-results\cdxgen-source-cdx.json" -Raw | ConvertFrom-Json
+$cdxgen.components | Select-Object name, version
+$cdxgen = Get-Content ".\sbom-results\cdxgen-source-cdx.json" -Raw | ConvertFrom-Json
+$cdxgen.components | Select-Object name, version
+PS C:\Users\endri\sbom-demo> $cdxgen = Get-Content ".\sbom-results\cdxgen-source-cdx.json" -Raw | ConvertFrom-Json
+PS C:\Users\endri\sbom-demo> $cdxgen.components | Select-Object name, version
+$syft = Get-Content ".\sbom-results\image-cdx.json" -Raw | ConvertFrom-Json
+$trivy = Get-Content ".\sbom-results\trivy-image-cdx.json" -Raw | ConvertFrom-Json
+& "C:\Users\endri\AppData\Local\Microsoft\WinGet\Packages\AquaSecurity.Trivy_Microsoft.Winget.Source_8wekyb3d8bbwe\trivy.exe" sbom --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/cdxgen-source-vulnerabilities.json sbom-results/cdxgen-source-cdx.json
+@((Get-Content ".\sbom-results\cdxgen-source-vulnerabilities.json" -Raw | ConvertFrom-Json).Results | ForEach-Object { $_.Vulnerabilities } | Where-Object { $_ }).Count
+docker compose config
+docker compose up -d --build
+docker exec sbom-python-app-2 python -m pip freeze | Set-Content sbom-results\ground-truth-python.txt
+Get-Content sbom-results\ground-truth-python.txt
+syft dir:. -o cyclonedx-json=sbom-results/syft-source-cdx.json
+syft sbom-demo-2-app:latest -o cyclonedx-json=sbom-results/syft-image-cdx.json
+trivy fs --format cyclonedx --output sbom-results/trivy-source-cdx.json .
+trivy image --format cyclonedx --output sbom-results/trivy-image-cdx.json sbom-demo-2-app:latest
+docker run --rm -v "${PWD}:/app" -w /app ghcr.io/cyclonedx/cdxgen:latest -t python -o sbom-results/cdxgen-source-cdx.json
+$cdx = Get-Content sbom-results\cdxgen-source-cdx.json -Raw | ConvertFrom-Json
+trivy image --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/direct-image-vulnerabilities.json sbom-demo-2-app:latest
+trivy sbom --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/syft-image-vulnerabilities.json sbom-results/syft-image-cdx.json
+trivy sbom --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/trivy-image-vulnerabilities.json sbom-results/trivy-image-cdx.json
+trivy sbom --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/syft-image-modified-vulnerabilities.json sbom-results/syft-image-modified-cdx.json
+trivy sbom --scanners vuln --severity HIGH,CRITICAL --format json --output sbom-results/syft-source-metadata-test-vulns.json sbom-results/syft-source-metadata-test.json
+docker compose config --services
+docker compose --profile "*" config --services
+docker compose --profile "*" build web
+docker compose --profile "*" build web
+docker compose --profile postgres --profile redis --profile web --profile worker up -d
+docker compose --profile "*" ps
+docker exec helloflask-web-1 uv pip freeze --python /home/python/.local/bin/python | Set-Content -Encoding utf8 sbom-results/ground-truth-python.txt
+docker exec helloflask-web-1 dpkg-query -W | Set-Content -Encoding utf8 sbom-results/ground-truth-os.txt
+(Get-Content sbom-results/ground-truth-python.txt).Count
+(Get-Content sbom-results/ground-truth-os.txt).Count
+syft dir:. --exclude "./sbom-results/**" -o cyclonedx-json=sbom-results/syft-source-cdx.json
+syft helloflask-web:latest -o cyclonedx-json=sbom-results/syft-image-cdx.json
+syft helloflask-web:latest -o spdx-json=sbom-results/syft-image-spdx.json
+syft dir:. --exclude "./sbom-results/**" -o spdx-json=sbom-results/syft-source-spdx.json
+trivy fs --skip-dirs sbom-results --format cyclonedx --output sbom-results/trivy-source-cdx.json .
+Get-Command trivy | Select-Object Source
+trivy --version
+winget uninstall --id AquaSecurity.Trivy -e
+winget install --id AquaSecurity.Trivy -e --version 0.76.2
+trivy --version
+docker run --rm ghcr.io/cyclonedx/cdxgen:latest --version
+docker run --rm -v "${PWD}:/app" -w /app ghcr.io/cyclonedx/cdxgen:latest -r -o /app/sbom-results/cdxgen-source-cdx.json --exclude "**/sbom-results/**" /app
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "${PWD}:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker -o /app/sbom-results/cdxgen-image-cdx.json helloflask-web:latest
+Get-Item sbom-results/cdxgen-image-cdx.json
+docker save -o sbom-results/helloflask-web.tar helloflask-web:latest
+docker run --rm -v "${PWD}:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker -o /app/sbom-results/cdxgen-image-cdx.json /app/sbom-results/helloflask-web.tar
+Get-Item sbom-results/cdxgen-image-cdx.json
+$gt = @(Get-Content sbom-results/ground-truth-python.txt |`
+$osGT = @(Get-Content sbom-results/ground-truth-os.txt |`
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "${PWD}:/project" -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --scanners vuln --severity HIGH,CRITICAL --format json --output /project/sbom-results/vuln-direct.json helloflask-web:latest
+foreach ($tool in @("syft","trivy","cdxgen")) {`
+    docker run --rm -v "${PWD}:/project" -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --severity HIGH,CRITICAL --format json --output "/project/sbom-results/vuln-$tool.json" "/project/sbom-results/$tool-image-cdx.json"`
+docker compose --profile "*" stop
+docker exec sbom-node-app-4 npm ls --all --json | Set-Content -Encoding utf8 sbom-results/ground-truth-npm.json
+docker exec sbom-node-app-4 apk info -v | Set-Content -Encoding utf8 sbom-results/ground-truth-os.txt
+Get-Content sbom-results/ground-truth-npm.json -TotalCount 40
+(Get-Content sbom-results/ground-truth-os.txt).Count
+syft dir:. --exclude "./node_modules/**" --exclude "./dist/**" --exclude "./sbom-results/**" --exclude "./.nx/**" -o cyclonedx-json=sbom-results/syft-source-cdx.json
+syft dir:. --exclude "./node_modules/**" --exclude "./dist/**" --exclude "./sbom-results/**" --exclude "./.nx/**" -o spdx-json=sbom-results/syft-source-spdx.json
+syft sbom-demo-4-app:latest -o cyclonedx-json=sbom-results/syft-image-cdx.json
+syft sbom-demo-4-app:latest -o spdx-json=sbom-results/syft-image-spdx.json
+syft dir:./sbom-source-clean -o cyclonedx-json=sbom-results/syft-source-cdx.json
+syft dir:./sbom-source-clean -o spdx-json=sbom-results/syft-source-spdx.json
+docker run --rm -v "${PWD}/sbom-source-clean:/app" -v "${PWD}/sbom-results:/results" -w /app ghcr.io/cyclonedx/cdxgen:latest -r -o /results/cdxgen-source-cdx.json /app
+docker save -o sbom-results/sbom-demo-4-app.tar sbom-demo-4-app:latest
+docker run --rm -v "${PWD}/sbom-results:/results" ghcr.io/cyclonedx/cdxgen:latest -t docker -o /results/cdxgen-image-cdx.json /results/sbom-demo-4-app.tar
+$gt = Get-Content sbom-results/ground-truth-npm.json -Raw | ConvertFrom-Json
+$osTruth = @(Get-Content sbom-results/ground-truth-os.txt |`
+$bom = Get-Content sbom-results/cdxgen-image-cdx.json -Raw | ConvertFrom-Json
+docker run --rm -v "${PWD}/sbom-results:/results" aquasec/trivy:0.76.2 sbom --severity HIGH,CRITICAL --format json --output /results/vuln-cdxgen-image.json /results/cdxgen-image-cdx.json
+docker run --rm -v "${PWD}:/app" -v sbom-maven-cache:/root/.m2 -w /app maven:3.9-eclipse-temurin-17 mvn dependency:list -DincludeScope=runtime -DoutputFile=/app/sbom-results/ground-truth-java.txt
+docker exec sbom-java-app-5 dpkg-query -W | Set-Content -Encoding utf8 sbom-results/ground-truth-os.txt
+docker run --rm -v "${PWD}:/app:ro" -w /app maven:3.9-eclipse-temurin-17 jar tf target/spring-petclinic-4.0.0-SNAPSHOT.jar | Where-Object { $_ -match '^BOOT-INF/lib/.*\.jar$' } | Set-Content -Encoding utf8 sbom-results/ground-truth-jar.txt
+Get-Content sbom-results/ground-truth-java.txt -TotalCount 20
+docker run --rm -v "${PWD}:/app" -v sbom-maven-cache:/root/.m2 -w /app maven:3.9-eclipse-temurin-17 mvn dependency:list -DincludeScope=runtime -DoutputFile=sbom-results/ground-truth-java.txt
+docker run --rm -v "${PWD}:/app" -v sbom-maven-cache:/root/.m2 -w /app maven:3.9-eclipse-temurin-17 mvn dependency:list "-DincludeScope=runtime" "-DoutputFile=/app/sbom-results/ground-truth-java.txt"
+Get-Content sbom-results/ground-truth-java.txt -TotalCount 20
+(Get-Content sbom-results/ground-truth-jar.txt).Count
+(Get-Content sbom-results/ground-truth-os.txt).Count
+syft dir:sbom-source-clean -o cyclonedx-json=sbom-results/syft-source-cdx.json
+syft dir:sbom-source-clean -o spdx-json=sbom-results/syft-source-spdx.json
+syft sbom-demo-5-app:latest -o cyclonedx-json=sbom-results/syft-image-cdx.json
+syft sbom-demo-5-app:latest -o spdx-json=sbom-results/syft-image-spdx.json
+docker run --rm -v sbom-maven-cache:/root/.m2 -v "${PWD}/sbom-source-clean:/app" -v "${PWD}/sbom-results:/results" -w /app ghcr.io/cyclonedx/cdxgen:latest -t java -r -o /results/cdxgen-source-cdx.json /app
+docker save -o sbom-results/sbom-demo-5-app.tar sbom-demo-5-app:latest
+docker run --rm -v "${PWD}/sbom-results:/results" ghcr.io/cyclonedx/cdxgen:latest -t docker -o /results/cdxgen-image-cdx.json /results/sbom-demo-5-app.tar
+Get-Content sbom-results/ground-truth-java.txt -TotalCount 20
+Get-Content sbom-results/ground-truth-jar.txt -TotalCount 10
+$jarTruth = @(Get-Content sbom-results/ground-truth-jar.txt |`
+$truth = @(Get-Content sbom-results/ground-truth-java.txt |`
+$osTruth = @(Get-Content sbom-results/ground-truth-os.txt |`
+$osTruth = @(Get-Content sbom-results/ground-truth-os.txt |`
+"Trivy SBOM:"
+Get-Content sbom-results/ground-truth-os.txt |`
+docker run --rm --entrypoint dpkg-query sbom-demo-5-app:latest -W '--showformat=${Package} ${Version}\n' | Set-Content -Encoding utf8 sbom-results/ground-truth-os.txt
+(Get-Content sbom-results/ground-truth-os.txt).Count
+Get-Content sbom-results/ground-truth-os.txt |`
+$osTruth = @(Get-Content sbom-results/ground-truth-os.txt |`
+$bom = Get-Content sbom-results/cdxgen-image-cdx.json -Raw |`
+"Extra Ubuntu packages in cdxgen:"
+docker run --rm -v "${PWD}/sbom-results:/results" aquasec/trivy:0.76.2 sbom --severity HIGH,CRITICAL --format json --output /results/vuln-cdxgen-image.json /results/cdxgen-image-cdx.json
+docker compose ls --all
+docker compose config --volumes
+docker compose -p sbom-demo-3 config --images
+docker compose -p sbom-demo-3 config --volumes
+docker compose -p sbom-demo-3 config --format json | ConvertFrom-Json | Select-Object -ExpandProperty volumes | ConvertTo-Json -Depth 5
+docker compose -p helloflask --profile "*" stop
+docker compose -p sbom-demo-3 --profile postgres --profile redis --profile web --profile worker up -d --no-build --pull never
+docker compose -p sbom-demo-3 ps
+docker compose -p helloflask --profile "*" down
+docker compose ls --all
+docker compose config --quiet
+docker compose up -d --no-build --pull never
+docker compose ps
+docker compose ls --all
+docker compose config --quiet
+docker compose up -d --no-build --pull never
+docker compose ps
+docker compose ps -a
+docker compose ls --all
+    $metrics | Export-Csv "$results\vulnerability-metrics.csv" -NoTypeInformation`
+    Get-ChildItem "$($_.FullName)\sbom-results" -Filter "ground-truth*" |`
+    $truth = @(Get-Content "$results\ground-truth-python.txt" |`
+    $metrics | Export-Csv "$results\accuracy-metrics.csv" -NoTypeInformation`
+$ground = Get-Content "$results\ground-truth-npm.json" -Raw |`
+$metrics | Export-Csv "$results\accuracy-metrics.csv" -NoTypeInformation
+$ground = Get-Content "$results\ground-truth-npm.json" -Raw |`
+$metrics | Export-Csv "$results\accuracy-metrics.csv" -NoTypeInformation
+$truth = @(Get-Content "$results\ground-truth-java.txt" |`
+$metrics | Export-Csv "$results\accuracy-metrics.csv" -NoTypeInformation
+    $truth = @(Get-Content "$results\ground-truth-os.txt" |`
+    $metrics | Export-Csv "$results\accuracy-metrics-os.csv" -NoTypeInformation`
+trivy fs --format spdx-json --output sbom-results/trivy-source-spdx.json .
+trivy image --format spdx-json --output sbom-results/trivy-image-spdx.json sbom-demo-app:latest
+syft dir:. -o spdx-json=sbom-results/syft-source-spdx.json
+syft sbom-demo-2-app:latest -o spdx-json=sbom-results/syft-image-spdx.json
+trivy fs --format spdx-json --output sbom-results/trivy-source-spdx.json .
+trivy image --format spdx-json --output sbom-results/trivy-image-spdx.json sbom-demo-2-app:latest
+docker save -o "$HOME\sbom-demo\sbom-results\app1-image.tar" sbom-demo-app:latest
+docker save -o "$HOME\sbom-demo-2\sbom-results\app2-image.tar" sbom-demo-2-app:latest
+docker run --rm -v "${HOME}/sbom-demo/sbom-results:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker /app/app1-image.tar -o /app/cdxgen-image-cdx.json
+docker run --rm -v "${HOME}/sbom-demo-2/sbom-results:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker /app/app2-image.tar -o /app/cdxgen-image-cdx.json
+    Get-Item "$HOME\$app\sbom-results\cdxgen-image-cdx.json" |`
+docker run --rm ghcr.io/cyclonedx/cdxgen:latest --help |`
+docker run --rm -v "${HOME}/sbom-demo:/project" ghcr.io/cyclonedx/cdxgen:latest -t python --format spdx /project -o /project/sbom-results/cdxgen-source-spdx.json
+docker run --rm -v "${HOME}/sbom-demo/sbom-results:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker --format spdx /app/app1-image.tar -o /app/cdxgen-image-spdx.json
+Get-ChildItem "$HOME\sbom-demo\sbom-results" -Filter "cdxgen*spdx*.json" |`
+Get-Content "$HOME\sbom-demo\sbom-results\cdxgen-source-spdx.json" -TotalCount 40
+$data = Get-Content "$HOME\sbom-demo\sbom-results\cdxgen-source-spdx.json" -Raw | ConvertFrom-Json
+    docker run --rm -v "${path}:/project" ghcr.io/cyclonedx/cdxgen:latest -t $app.Type --format spdx /project -o /project/sbom-results/cdxgen-source-spdx.json`
+    docker run --rm -v "${path}:/app" ghcr.io/cyclonedx/cdxgen:latest -t docker --format spdx "/app/$($app.Tar)" -o /app/cdxgen-image-spdx.json`
+    Get-ChildItem "$($_.FullName)\sbom-results" -Filter "cdxgen*spdx.json" |`
+    $gt = @(Get-Content "$path\ground-truth-python.txt" |`
+    $bom = Get-Content "$path\cdxgen-image-cdx.json" -Raw |`
+    $csv = "$path\accuracy-metrics.csv"`
+        Where-Object { $_.SBOM -ne "cdxgen-image-cdx.json" })`
+        SBOM = "cdxgen-image-cdx.json"`
+trivy sbom --format json --severity CRITICAL,HIGH --output sbom-results/cdxgen-image-vulnerabilities.json sbom-results/cdxgen-image-cdx.json
+trivy sbom --format json --severity CRITICAL,HIGH --output sbom-results/cdxgen-image-vulnerabilities.json sbom-results/cdxgen-image-cdx.json
+    $data = Get-Content "$HOME\$app\sbom-results\cdxgen-image-vulnerabilities.json" -Raw |`
+    $rows | Export-Csv "$path\vulnerability-metrics.csv" -NoTypeInformation`
+        GroundTruth = @(Get-ChildItem $path -Filter "ground-truth*").Count`
+        AccuracyCSV = Test-Path "$path\accuracy-metrics.csv"`
+        OSAccuracyCSV = Test-Path "$path\accuracy-metrics-os.csv"`
+        VulnerabilityCSV = Test-Path "$path\vulnerability-metrics.csv"`
+        $_ -match 'syft |trivy |cdxgen|docker save|docker compose|ground-truth|accuracy-metrics|vulnerability-metrics'`

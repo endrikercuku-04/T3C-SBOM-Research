@@ -1,0 +1,39 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a204c4-4f70-7607-b8e7-91e898c22cc1",
+  "CreatedAt": "2026-11-22T20:38:23.9843951+01:00",
+  "ArtifactName": "sbom-results\\trivy-source-cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "Flask@3.1.0",
+          "Name": "Flask",
+          "Identifier": {
+            "PURL": "pkg:pypi/flask@3.1.0",
+            "UID": "52f876e7b4d5ca09",
+            "BOMRef": "pkg:pypi/flask@3.1.0"
+          },
+          "Version": "3.1.0"
+        },
+        {
+          "ID": "psycopg2-binary@2.9.10",
+          "Name": "psycopg2-binary",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2-binary@2.9.10",
+            "UID": "9d3d1e9e0b16d62a",
+            "BOMRef": "pkg:pypi/psycopg2-binary@2.9.10"
+          },
+          "Version": "2.9.10"
+        }
+      ]
+    }
+  ]
+}

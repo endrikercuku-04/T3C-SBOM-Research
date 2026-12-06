@@ -1,0 +1,5873 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "/project",
+  "documentNamespace": "http://trivy.dev/repository//project-d4dbc9cd-75bb-44bd-bef2-32e98578a551",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.76.2"
+    ],
+    "created": "2026-11-29T13:30:30Z"
+  },
+  "packages": [
+    {
+      "name": "assets/yarn.lock",
+      "SPDXID": "SPDXRef-Application-ce057c5b7c8c1375",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "Type: yarn"
+        }
+      ]
+    },
+    {
+      "name": "uv.lock",
+      "SPDXID": "SPDXRef-Application-3bc52fafdd5c33c7",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "Type: uv"
+        }
+      ]
+    },
+    {
+      "name": "@alloc/quick-lru",
+      "SPDXID": "SPDXRef-Package-9e36e9a109a6c515",
+      "versionInfo": "5.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40alloc/quick-lru@5.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @alloc/quick-lru@5.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/core",
+      "SPDXID": "SPDXRef-Package-8805ca81b6c7a34",
+      "versionInfo": "1.11.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/core@1.11.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @emnapi/core@1.11.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/runtime",
+      "SPDXID": "SPDXRef-Package-6308d706e7045da6",
+      "versionInfo": "1.11.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/runtime@1.11.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @emnapi/runtime@1.11.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/wasi-threads",
+      "SPDXID": "SPDXRef-Package-6b279590d3abab0a",
+      "versionInfo": "1.2.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/wasi-threads@1.2.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @emnapi/wasi-threads@1.2.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/aix-ppc64",
+      "SPDXID": "SPDXRef-Package-876c3f9dadebcd0",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/aix-ppc64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/aix-ppc64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/android-arm",
+      "SPDXID": "SPDXRef-Package-72f13764e81dcce",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/android-arm@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/android-arm@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/android-arm64",
+      "SPDXID": "SPDXRef-Package-7521f5eb908697bd",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/android-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/android-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/android-x64",
+      "SPDXID": "SPDXRef-Package-c758f1cd37317f0e",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/android-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/android-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/darwin-arm64",
+      "SPDXID": "SPDXRef-Package-f3a1afcece2a33c4",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/darwin-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/darwin-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/darwin-x64",
+      "SPDXID": "SPDXRef-Package-b183b0fdaab22c2e",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/darwin-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/darwin-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/freebsd-arm64",
+      "SPDXID": "SPDXRef-Package-e7644dac861dd06d",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/freebsd-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/freebsd-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/freebsd-x64",
+      "SPDXID": "SPDXRef-Package-9aee430fc947cd16",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/freebsd-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/freebsd-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-arm",
+      "SPDXID": "SPDXRef-Package-e5bed905de62c770",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-arm@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-arm@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-arm64",
+      "SPDXID": "SPDXRef-Package-41f31971c8ab8654",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-ia32",
+      "SPDXID": "SPDXRef-Package-ae6c189658518a23",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-ia32@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-ia32@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-loong64",
+      "SPDXID": "SPDXRef-Package-fa651e7a1889fb85",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-loong64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-loong64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-mips64el",
+      "SPDXID": "SPDXRef-Package-9e4f63631363feff",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-mips64el@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-mips64el@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-ppc64",
+      "SPDXID": "SPDXRef-Package-d58a95e2fe678a4a",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-ppc64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-ppc64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-riscv64",
+      "SPDXID": "SPDXRef-Package-4aa11f0944e01c28",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-riscv64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-riscv64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-s390x",
+      "SPDXID": "SPDXRef-Package-f16c2fdffcf33136",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-s390x@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-s390x@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/linux-x64",
+      "SPDXID": "SPDXRef-Package-7f375b79861c9167",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/linux-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/linux-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/netbsd-arm64",
+      "SPDXID": "SPDXRef-Package-261bbb7a7bf18d6e",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/netbsd-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/netbsd-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/netbsd-x64",
+      "SPDXID": "SPDXRef-Package-e472697c92e70f30",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/netbsd-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/netbsd-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/openbsd-arm64",
+      "SPDXID": "SPDXRef-Package-19e660a7c07cf2a",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/openbsd-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/openbsd-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/openbsd-x64",
+      "SPDXID": "SPDXRef-Package-8ff08466c223e8c6",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/openbsd-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/openbsd-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/openharmony-arm64",
+      "SPDXID": "SPDXRef-Package-ac0b6287f8dafd58",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/openharmony-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/openharmony-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/sunos-x64",
+      "SPDXID": "SPDXRef-Package-852356af9893da47",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/sunos-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/sunos-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/win32-arm64",
+      "SPDXID": "SPDXRef-Package-97a417b941f8750d",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/win32-arm64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/win32-arm64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/win32-ia32",
+      "SPDXID": "SPDXRef-Package-2964a2079a3c21ef",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/win32-ia32@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/win32-ia32@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "SPDXID": "SPDXRef-Package-ec06bd5215ffd99b",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40esbuild/win32-x64@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @esbuild/win32-x64@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/gen-mapping",
+      "SPDXID": "SPDXRef-Package-73a2406ecf7e01a",
+      "versionInfo": "0.3.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/gen-mapping@0.3.8"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/gen-mapping@0.3.8"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/remapping",
+      "SPDXID": "SPDXRef-Package-26fe1b2c034217f6",
+      "versionInfo": "2.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/remapping@2.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/remapping@2.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "SPDXID": "SPDXRef-Package-ce2e85d77f327c83",
+      "versionInfo": "3.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/resolve-uri@3.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/resolve-uri@3.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/set-array",
+      "SPDXID": "SPDXRef-Package-efa7eec14cb87e82",
+      "versionInfo": "1.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/set-array@1.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/set-array@1.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "SPDXID": "SPDXRef-Package-14145a1428ff65b4",
+      "versionInfo": "1.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/sourcemap-codec@1.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "SPDXID": "SPDXRef-Package-1ac33f507af546f2",
+      "versionInfo": "1.5.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/sourcemap-codec@1.5.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/sourcemap-codec@1.5.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "SPDXID": "SPDXRef-Package-7b2062d10dd7ebe",
+      "versionInfo": "0.3.25",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/trace-mapping@0.3.25"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @jridgewell/trace-mapping@0.3.25"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@napi-rs/wasm-runtime",
+      "SPDXID": "SPDXRef-Package-666ecc195fc0d1cc",
+      "versionInfo": "1.2.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40napi-rs/wasm-runtime@1.2.7"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @napi-rs/wasm-runtime@1.2.7"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher",
+      "SPDXID": "SPDXRef-Package-8ddbf66763ee3040",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-android-arm64",
+      "SPDXID": "SPDXRef-Package-37004de3e978b7f",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-android-arm64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-android-arm64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-darwin-arm64",
+      "SPDXID": "SPDXRef-Package-3d9f0494a3a02238",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-darwin-arm64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-darwin-arm64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-darwin-x64",
+      "SPDXID": "SPDXRef-Package-49ac662219e48ab4",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-darwin-x64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-darwin-x64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-freebsd-x64",
+      "SPDXID": "SPDXRef-Package-ac79703c452fefb6",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-freebsd-x64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-freebsd-x64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-arm-glibc",
+      "SPDXID": "SPDXRef-Package-61a9d1716faa5936",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-arm-glibc@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-arm-glibc@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-arm-musl",
+      "SPDXID": "SPDXRef-Package-cfe9859f9c1eb98c",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-arm-musl@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-arm-musl@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-arm64-glibc",
+      "SPDXID": "SPDXRef-Package-418aa2d575ff24ed",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-arm64-glibc@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-arm64-glibc@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-arm64-musl",
+      "SPDXID": "SPDXRef-Package-19e515e1dd38269b",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-arm64-musl@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-arm64-musl@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-x64-glibc",
+      "SPDXID": "SPDXRef-Package-ffec60ec6f79ae23",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-x64-glibc@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-x64-glibc@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-linux-x64-musl",
+      "SPDXID": "SPDXRef-Package-4abff7898a0368d0",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-linux-x64-musl@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-linux-x64-musl@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-win32-arm64",
+      "SPDXID": "SPDXRef-Package-84fe2401b9a8e224",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-win32-arm64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-win32-arm64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@parcel/watcher-win32-x64",
+      "SPDXID": "SPDXRef-Package-b24424b5d2261e85",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40parcel/watcher-win32-x64@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @parcel/watcher-win32-x64@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/cli",
+      "SPDXID": "SPDXRef-Package-e82014e8bff9f33e",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/cli@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/cli@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/node",
+      "SPDXID": "SPDXRef-Package-40464a14b1b6882b",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/node@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/node@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide",
+      "SPDXID": "SPDXRef-Package-6517f934c3b2f11e",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-android-arm64",
+      "SPDXID": "SPDXRef-Package-90b38e567e5aeb14",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-android-arm64@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-android-arm64@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-darwin-arm64",
+      "SPDXID": "SPDXRef-Package-2188676d1a126f90",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-darwin-arm64@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-darwin-arm64@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-darwin-x64",
+      "SPDXID": "SPDXRef-Package-c3807bc0716eb71",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-darwin-x64@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-darwin-x64@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-freebsd-x64",
+      "SPDXID": "SPDXRef-Package-85779c7e3d4f0c20",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-freebsd-x64@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-freebsd-x64@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "SPDXID": "SPDXRef-Package-8d908e43ba10e61e",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-arm-gnueabihf@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-linux-arm-gnueabihf@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm64-gnu",
+      "SPDXID": "SPDXRef-Package-31012b18a62e61c8",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-arm64-gnu@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-linux-arm64-gnu@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-arm64-musl",
+      "SPDXID": "SPDXRef-Package-bb2a4d53d8ef2b",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-arm64-musl@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-linux-arm64-musl@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "SPDXID": "SPDXRef-Package-59ac64a58bcae141",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-x64-gnu@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-linux-x64-gnu@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-x64-musl",
+      "SPDXID": "SPDXRef-Package-436d69c64bff98e5",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-x64-musl@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-linux-x64-musl@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "SPDXID": "SPDXRef-Package-960e8665604777a",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-wasm32-wasi@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-wasm32-wasi@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-win32-arm64-msvc",
+      "SPDXID": "SPDXRef-Package-d4e7ecddb12dd76d",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-win32-arm64-msvc@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-win32-arm64-msvc@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "SPDXID": "SPDXRef-Package-e450617af4fc463",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-win32-x64-msvc@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/oxide-win32-x64-msvc@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "SPDXID": "SPDXRef-Package-db38370b87c712d5",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/postcss@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tailwindcss/postcss@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "@tybys/wasm-util",
+      "SPDXID": "SPDXRef-Package-2528af87f2be862d",
+      "versionInfo": "0.10.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tybys/wasm-util@0.10.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: @tybys/wasm-util@0.10.4"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "alembic",
+      "SPDXID": "SPDXRef-Package-c0fde4e8ede6d083",
+      "versionInfo": "1.20.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/alembic@1.20.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: alembic@1.20.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "amqp",
+      "SPDXID": "SPDXRef-Package-ef3a0457f10f0",
+      "versionInfo": "5.4.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/amqp@5.4.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: amqp@5.4.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "billiard",
+      "SPDXID": "SPDXRef-Package-533eacb8f65814d2",
+      "versionInfo": "4.3.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/billiard@4.3.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: billiard@4.3.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "blinker",
+      "SPDXID": "SPDXRef-Package-4c0f47baa283bd6f",
+      "versionInfo": "1.9.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/blinker@1.9.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: blinker@1.9.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "celery",
+      "SPDXID": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "versionInfo": "5.7.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/celery@5.7.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: celery@5.7.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "click",
+      "SPDXID": "SPDXRef-Package-4cfa91666850fcf7",
+      "versionInfo": "8.5.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/click@8.5.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: click@8.5.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "click-didyoumean",
+      "SPDXID": "SPDXRef-Package-f58595f2b0169196",
+      "versionInfo": "0.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/click-didyoumean@0.3.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: click-didyoumean@0.3.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "click-plugins",
+      "SPDXID": "SPDXRef-Package-96c73706a7dff236",
+      "versionInfo": "1.1.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/click-plugins@1.1.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: click-plugins@1.1.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "click-repl",
+      "SPDXID": "SPDXRef-Package-33081111e855c458",
+      "versionInfo": "0.4.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/click-repl@0.4.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: click-repl@0.4.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "colorama",
+      "SPDXID": "SPDXRef-Package-7558c1cfdbaf2bdd",
+      "versionInfo": "0.4.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/colorama@0.4.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: colorama@0.4.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "coverage",
+      "SPDXID": "SPDXRef-Package-ed9a6bfedb568076",
+      "versionInfo": "7.11.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/coverage@7.11.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: coverage@7.11.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "detect-libc",
+      "SPDXID": "SPDXRef-Package-cab35c4cde0a5815",
+      "versionInfo": "2.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/detect-libc@2.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: detect-libc@2.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "enhanced-resolve",
+      "SPDXID": "SPDXRef-Package-aac1cc36caf5c604",
+      "versionInfo": "5.26.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/enhanced-resolve@5.26.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: enhanced-resolve@5.26.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "esbuild",
+      "SPDXID": "SPDXRef-Package-87cf11fbf9ceab98",
+      "versionInfo": "0.28.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esbuild@0.28.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: esbuild@0.28.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "esbuild-copy-static-files",
+      "SPDXID": "SPDXRef-Package-e8ce02f3b2641e8d",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esbuild-copy-static-files@0.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: esbuild-copy-static-files@0.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "flask",
+      "SPDXID": "SPDXRef-Package-50a0ad779a629b4a",
+      "versionInfo": "3.1.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask@3.1.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask@3.1.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "flask-db",
+      "SPDXID": "SPDXRef-Package-6467be2b485ae6cc",
+      "versionInfo": "0.4.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask-db@0.4.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask-db@0.4.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "flask-debugtoolbar",
+      "SPDXID": "SPDXRef-Package-42dbdf45b1e38003",
+      "versionInfo": "0.16.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask-debugtoolbar@0.16.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask-debugtoolbar@0.16.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "flask-secrets",
+      "SPDXID": "SPDXRef-Package-5c00910bcd80ff6e",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask-secrets@0.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask-secrets@0.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "flask-sqlalchemy",
+      "SPDXID": "SPDXRef-Package-ab103eea256c3412",
+      "versionInfo": "3.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask-sqlalchemy@3.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask-sqlalchemy@3.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "flask-static-digest",
+      "SPDXID": "SPDXRef-Package-ea8b7b390c11266",
+      "versionInfo": "0.4.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask-static-digest@0.4.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: flask-static-digest@0.4.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "graceful-fs",
+      "SPDXID": "SPDXRef-Package-679d750997977c14",
+      "versionInfo": "4.2.11",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/graceful-fs@4.2.11"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: graceful-fs@4.2.11"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "gunicorn",
+      "SPDXID": "SPDXRef-Package-8100bdda8fbf2289",
+      "versionInfo": "27.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/gunicorn@27.0.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: gunicorn@27.0.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "hello",
+      "SPDXID": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/hello"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: assets/package.json"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "hello",
+      "SPDXID": "SPDXRef-Package-ab48c3ff274bc508",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/hello@0.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: hello@0.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "iniconfig",
+      "SPDXID": "SPDXRef-Package-3baffe0d2b0de3b2",
+      "versionInfo": "2.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/iniconfig@2.3.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: iniconfig@2.3.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "is-extglob",
+      "SPDXID": "SPDXRef-Package-19248943b61a1e9a",
+      "versionInfo": "2.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-extglob@2.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: is-extglob@2.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "is-glob",
+      "SPDXID": "SPDXRef-Package-6c30c6104fbb3e7b",
+      "versionInfo": "4.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-glob@4.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: is-glob@4.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "itsdangerous",
+      "SPDXID": "SPDXRef-Package-797ca0bcfec8e6f5",
+      "versionInfo": "2.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/itsdangerous@2.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: itsdangerous@2.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "jinja2",
+      "SPDXID": "SPDXRef-Package-c9b35de791f5f1d6",
+      "versionInfo": "3.1.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jinja2@3.1.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jinja2@3.1.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "jiti",
+      "SPDXID": "SPDXRef-Package-c5fd6517342beb12",
+      "versionInfo": "2.7.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jiti@2.7.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jiti@2.7.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "kombu",
+      "SPDXID": "SPDXRef-Package-68c2a48c9100e851",
+      "versionInfo": "5.7.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/kombu@5.7.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: kombu@5.7.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss",
+      "SPDXID": "SPDXRef-Package-c6b5f954378d38bf",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-android-arm64",
+      "SPDXID": "SPDXRef-Package-17f7ae357d4256da",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-android-arm64@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-android-arm64@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-darwin-arm64",
+      "SPDXID": "SPDXRef-Package-c8ea23d2c59aba11",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-darwin-arm64@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-darwin-arm64@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-darwin-x64",
+      "SPDXID": "SPDXRef-Package-f7976d1e647fe1b7",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-darwin-x64@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-darwin-x64@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-freebsd-x64",
+      "SPDXID": "SPDXRef-Package-389759e6ea592c5b",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-freebsd-x64@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-freebsd-x64@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "SPDXID": "SPDXRef-Package-3933a1ec6ae8ac6e",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-arm-gnueabihf@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-linux-arm-gnueabihf@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-arm64-gnu",
+      "SPDXID": "SPDXRef-Package-e5e13bc5d26ac92e",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-arm64-gnu@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-linux-arm64-gnu@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-arm64-musl",
+      "SPDXID": "SPDXRef-Package-52930675ff712e15",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-arm64-musl@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-linux-arm64-musl@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-x64-gnu",
+      "SPDXID": "SPDXRef-Package-be2c591246004f2",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-x64-gnu@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-linux-x64-gnu@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-x64-musl",
+      "SPDXID": "SPDXRef-Package-d6af0c2604043cfa",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-x64-musl@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-linux-x64-musl@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-win32-arm64-msvc",
+      "SPDXID": "SPDXRef-Package-d63d9efb30feadeb",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-win32-arm64-msvc@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-win32-arm64-msvc@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-win32-x64-msvc",
+      "SPDXID": "SPDXRef-Package-b57c26c74b1e4c6d",
+      "versionInfo": "1.33.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-win32-x64-msvc@1.33.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lightningcss-win32-x64-msvc@1.33.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "magic-string",
+      "SPDXID": "SPDXRef-Package-ba12a54ebc417ca4",
+      "versionInfo": "1.4.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/magic-string@1.4.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: magic-string@1.4.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "mako",
+      "SPDXID": "SPDXRef-Package-f96b922253260c95",
+      "versionInfo": "1.3.10",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/mako@1.3.10"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mako@1.3.10"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "markupsafe",
+      "SPDXID": "SPDXRef-Package-9a63c7edf36561ca",
+      "versionInfo": "3.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/markupsafe@3.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: markupsafe@3.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "mri",
+      "SPDXID": "SPDXRef-Package-44b2451080d1ad80",
+      "versionInfo": "1.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/mri@1.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mri@1.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "nanoid",
+      "SPDXID": "SPDXRef-Package-aaddc1289e7ae54d",
+      "versionInfo": "3.3.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/nanoid@3.3.20"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: nanoid@3.3.20"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "node-addon-api",
+      "SPDXID": "SPDXRef-Package-abe2ecf7d0dfb097",
+      "versionInfo": "7.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/node-addon-api@7.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: node-addon-api@7.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "packaging",
+      "SPDXID": "SPDXRef-Package-3c00416816fbae0c",
+      "versionInfo": "25.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/packaging@25.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: packaging@25.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "picocolors",
+      "SPDXID": "SPDXRef-Package-787592ef102d4064",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/picocolors@1.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: picocolors@1.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "picomatch",
+      "SPDXID": "SPDXRef-Package-a8ab23d82c03928d",
+      "versionInfo": "4.0.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/picomatch@4.0.7"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: picomatch@4.0.7"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "pluggy",
+      "SPDXID": "SPDXRef-Package-62a50d42e7db2522",
+      "versionInfo": "1.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pluggy@1.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pluggy@1.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "postcss",
+      "SPDXID": "SPDXRef-Package-7545154e65438554",
+      "versionInfo": "8.5.32",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/postcss@8.5.32"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: postcss@8.5.32"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "prompt-toolkit",
+      "SPDXID": "SPDXRef-Package-d0edbb087de86d83",
+      "versionInfo": "3.0.52",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/prompt-toolkit@3.0.52"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: prompt-toolkit@3.0.52"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "psycopg",
+      "SPDXID": "SPDXRef-Package-cfbb600a7b20d117",
+      "versionInfo": "3.3.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/psycopg@3.3.9"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: psycopg@3.3.9"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "pygments",
+      "SPDXID": "SPDXRef-Package-9d1e8f8e56e963a2",
+      "versionInfo": "2.19.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pygments@2.19.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pygments@2.19.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "pytest",
+      "SPDXID": "SPDXRef-Package-c1d042e2b4d74360",
+      "versionInfo": "9.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pytest@9.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pytest@9.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "pytest-cov",
+      "SPDXID": "SPDXRef-Package-6419b766498f6e9d",
+      "versionInfo": "7.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pytest-cov@7.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pytest-cov@7.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "SPDXID": "SPDXRef-Package-2fefd4df13ac8c7f",
+      "versionInfo": "2.9.0.post0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/python-dateutil@2.9.0.post0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: python-dateutil@2.9.0.post0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "redis",
+      "SPDXID": "SPDXRef-Package-1062e98df568995e",
+      "versionInfo": "8.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/redis@8.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: redis@8.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "ruff",
+      "SPDXID": "SPDXRef-Package-79e2ae4789d7afff",
+      "versionInfo": "0.17.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/ruff@0.17.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ruff@0.17.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "setuptools",
+      "SPDXID": "SPDXRef-Package-104a6593e40de9ff",
+      "versionInfo": "84.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/setuptools@84.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: setuptools@84.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "six",
+      "SPDXID": "SPDXRef-Package-37f53c1c055e5613",
+      "versionInfo": "1.17.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/six@1.17.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: six@1.17.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "source-map-js",
+      "SPDXID": "SPDXRef-Package-10286038e113fdf9",
+      "versionInfo": "1.2.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/source-map-js@1.2.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: source-map-js@1.2.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "source-map-js",
+      "SPDXID": "SPDXRef-Package-f29a5b15605144d5",
+      "versionInfo": "1.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/source-map-js@1.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: source-map-js@1.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "sqlalchemy",
+      "SPDXID": "SPDXRef-Package-b4544c6c0588ffaf",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sqlalchemy@2.1.9"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: sqlalchemy@2.1.9"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "sqlalchemy-utils",
+      "SPDXID": "SPDXRef-Package-7e43b0a6c73f5496",
+      "versionInfo": "0.43.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sqlalchemy-utils@0.43.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: sqlalchemy-utils@0.43.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "tailwindcss",
+      "SPDXID": "SPDXRef-Package-2df9754dd1caaab3",
+      "versionInfo": "4.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tailwindcss@4.3.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: tailwindcss@4.3.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "tapable",
+      "SPDXID": "SPDXRef-Package-f7f5dee07830bf83",
+      "versionInfo": "2.3.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tapable@2.3.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: tapable@2.3.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "tslib",
+      "SPDXID": "SPDXRef-Package-58939a86e2d9577f",
+      "versionInfo": "2.8.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: assets/yarn.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tslib@2.8.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: tslib@2.8.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: yarn"
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "SPDXID": "SPDXRef-Package-55b1153f20a6d3bf",
+      "versionInfo": "4.15.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/typing-extensions@4.15.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: typing-extensions@4.15.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "tzdata",
+      "SPDXID": "SPDXRef-Package-e82ea7cd2fcb77e5",
+      "versionInfo": "2026.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/tzdata@2026.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: tzdata@2026.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "tzlocal",
+      "SPDXID": "SPDXRef-Package-45615283709951ab",
+      "versionInfo": "5.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/tzlocal@5.3.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: tzlocal@5.3.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "vine",
+      "SPDXID": "SPDXRef-Package-f49215a451ac3d4",
+      "versionInfo": "5.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/vine@5.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: vine@5.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "wcwidth",
+      "SPDXID": "SPDXRef-Package-a892fec6ecc2c5e5",
+      "versionInfo": "0.2.14",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/wcwidth@0.2.14"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: wcwidth@0.2.14"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "werkzeug",
+      "SPDXID": "SPDXRef-Package-21c669ef6cd73c93",
+      "versionInfo": "3.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: uv.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/werkzeug@3.1.9"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: werkzeug@3.1.9"
+        },
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: uv"
+        }
+      ]
+    },
+    {
+      "name": "/project",
+      "SPDXID": "SPDXRef-Repository-638842b7e53bd554",
+      "downloadLocation": "git+/project",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.76.2",
+          "annotationDate": "2026-11-29T13:30:30Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Application-3bc52fafdd5c33c7",
+      "relatedSpdxElement": "SPDXRef-Package-ab48c3ff274bc508",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-17f7ae357d4256da",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-19e515e1dd38269b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-19e660a7c07cf2a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-2188676d1a126f90",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-261bbb7a7bf18d6e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-2964a2079a3c21ef",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-31012b18a62e61c8",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-37004de3e978b7f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-389759e6ea592c5b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-3933a1ec6ae8ac6e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-3d9f0494a3a02238",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-418aa2d575ff24ed",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-41f31971c8ab8654",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-436d69c64bff98e5",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-49ac662219e48ab4",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-4aa11f0944e01c28",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-4abff7898a0368d0",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-52930675ff712e15",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-59ac64a58bcae141",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-61a9d1716faa5936",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-72f13764e81dcce",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-7521f5eb908697bd",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-7f375b79861c9167",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-84fe2401b9a8e224",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-852356af9893da47",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-85779c7e3d4f0c20",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-876c3f9dadebcd0",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-8d908e43ba10e61e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-8ff08466c223e8c6",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-90b38e567e5aeb14",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-960e8665604777a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-97a417b941f8750d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-9aee430fc947cd16",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-9e4f63631363feff",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-ac0b6287f8dafd58",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-ac79703c452fefb6",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-ae6c189658518a23",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-b183b0fdaab22c2e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-b24424b5d2261e85",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-b57c26c74b1e4c6d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-bb2a4d53d8ef2b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-be2c591246004f2",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-c3807bc0716eb71",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-c758f1cd37317f0e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-c8ea23d2c59aba11",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-cfe9859f9c1eb98c",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-d4e7ecddb12dd76d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-d58a95e2fe678a4a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-d63d9efb30feadeb",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-d6af0c2604043cfa",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-e450617af4fc463",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-e472697c92e70f30",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-e5bed905de62c770",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-e5e13bc5d26ac92e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-e7644dac861dd06d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-ec06bd5215ffd99b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-f16c2fdffcf33136",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-f3a1afcece2a33c4",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-f7976d1e647fe1b7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-fa651e7a1889fb85",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relatedSpdxElement": "SPDXRef-Package-ffec60ec6f79ae23",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-638842b7e53bd554",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-21c669ef6cd73c93",
+      "relatedSpdxElement": "SPDXRef-Package-9a63c7edf36561ca",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-2fefd4df13ac8c7f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-33081111e855c458",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-45615283709951ab",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-4cfa91666850fcf7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-533eacb8f65814d2",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-68c2a48c9100e851",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-96c73706a7dff236",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-f49215a451ac3d4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relatedSpdxElement": "SPDXRef-Package-f58595f2b0169196",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2528af87f2be862d",
+      "relatedSpdxElement": "SPDXRef-Package-58939a86e2d9577f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-26fe1b2c034217f6",
+      "relatedSpdxElement": "SPDXRef-Package-73a2406ecf7e01a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-26fe1b2c034217f6",
+      "relatedSpdxElement": "SPDXRef-Package-7b2062d10dd7ebe",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2fefd4df13ac8c7f",
+      "relatedSpdxElement": "SPDXRef-Package-37f53c1c055e5613",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-33081111e855c458",
+      "relatedSpdxElement": "SPDXRef-Package-4cfa91666850fcf7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-33081111e855c458",
+      "relatedSpdxElement": "SPDXRef-Package-55b1153f20a6d3bf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-33081111e855c458",
+      "relatedSpdxElement": "SPDXRef-Package-d0edbb087de86d83",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-26fe1b2c034217f6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-2df9754dd1caaab3",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-aac1cc36caf5c604",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-ba12a54ebc417ca4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-c5fd6517342beb12",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-c6b5f954378d38bf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-40464a14b1b6882b",
+      "relatedSpdxElement": "SPDXRef-Package-f29a5b15605144d5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-42dbdf45b1e38003",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-45615283709951ab",
+      "relatedSpdxElement": "SPDXRef-Package-e82ea7cd2fcb77e5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-21c669ef6cd73c93",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-4c0f47baa283bd6f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-4cfa91666850fcf7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-797ca0bcfec8e6f5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-9a63c7edf36561ca",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-50a0ad779a629b4a",
+      "relatedSpdxElement": "SPDXRef-Package-c9b35de791f5f1d6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-5c00910bcd80ff6e",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6308d706e7045da6",
+      "relatedSpdxElement": "SPDXRef-Package-58939a86e2d9577f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6419b766498f6e9d",
+      "relatedSpdxElement": "SPDXRef-Package-62a50d42e7db2522",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6419b766498f6e9d",
+      "relatedSpdxElement": "SPDXRef-Package-c1d042e2b4d74360",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6419b766498f6e9d",
+      "relatedSpdxElement": "SPDXRef-Package-ed9a6bfedb568076",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-104a6593e40de9ff",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-7e43b0a6c73f5496",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-ab103eea256c3412",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6467be2b485ae6cc",
+      "relatedSpdxElement": "SPDXRef-Package-c0fde4e8ede6d083",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-666ecc195fc0d1cc",
+      "relatedSpdxElement": "SPDXRef-Package-2528af87f2be862d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relatedSpdxElement": "SPDXRef-Package-2df9754dd1caaab3",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relatedSpdxElement": "SPDXRef-Package-87cf11fbf9ceab98",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relatedSpdxElement": "SPDXRef-Package-db38370b87c712d5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relatedSpdxElement": "SPDXRef-Package-e82014e8bff9f33e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6810bfe1ae7aa6b7",
+      "relatedSpdxElement": "SPDXRef-Package-e8ce02f3b2641e8d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-68c2a48c9100e851",
+      "relatedSpdxElement": "SPDXRef-Package-e82ea7cd2fcb77e5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-68c2a48c9100e851",
+      "relatedSpdxElement": "SPDXRef-Package-ef3a0457f10f0",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-68c2a48c9100e851",
+      "relatedSpdxElement": "SPDXRef-Package-f49215a451ac3d4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6b279590d3abab0a",
+      "relatedSpdxElement": "SPDXRef-Package-58939a86e2d9577f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6c30c6104fbb3e7b",
+      "relatedSpdxElement": "SPDXRef-Package-19248943b61a1e9a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-73a2406ecf7e01a",
+      "relatedSpdxElement": "SPDXRef-Package-1ac33f507af546f2",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-73a2406ecf7e01a",
+      "relatedSpdxElement": "SPDXRef-Package-7b2062d10dd7ebe",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-73a2406ecf7e01a",
+      "relatedSpdxElement": "SPDXRef-Package-efa7eec14cb87e82",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7545154e65438554",
+      "relatedSpdxElement": "SPDXRef-Package-10286038e113fdf9",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7545154e65438554",
+      "relatedSpdxElement": "SPDXRef-Package-787592ef102d4064",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7545154e65438554",
+      "relatedSpdxElement": "SPDXRef-Package-aaddc1289e7ae54d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7b2062d10dd7ebe",
+      "relatedSpdxElement": "SPDXRef-Package-1ac33f507af546f2",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7b2062d10dd7ebe",
+      "relatedSpdxElement": "SPDXRef-Package-ce2e85d77f327c83",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7e43b0a6c73f5496",
+      "relatedSpdxElement": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8805ca81b6c7a34",
+      "relatedSpdxElement": "SPDXRef-Package-58939a86e2d9577f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8805ca81b6c7a34",
+      "relatedSpdxElement": "SPDXRef-Package-6b279590d3abab0a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8ddbf66763ee3040",
+      "relatedSpdxElement": "SPDXRef-Package-6c30c6104fbb3e7b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8ddbf66763ee3040",
+      "relatedSpdxElement": "SPDXRef-Package-a8ab23d82c03928d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8ddbf66763ee3040",
+      "relatedSpdxElement": "SPDXRef-Package-abe2ecf7d0dfb097",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8ddbf66763ee3040",
+      "relatedSpdxElement": "SPDXRef-Package-cab35c4cde0a5815",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-2528af87f2be862d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-58939a86e2d9577f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-6308d706e7045da6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-666ecc195fc0d1cc",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-6b279590d3abab0a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-960e8665604777a",
+      "relatedSpdxElement": "SPDXRef-Package-8805ca81b6c7a34",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-96c73706a7dff236",
+      "relatedSpdxElement": "SPDXRef-Package-4cfa91666850fcf7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-aac1cc36caf5c604",
+      "relatedSpdxElement": "SPDXRef-Package-679d750997977c14",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-aac1cc36caf5c604",
+      "relatedSpdxElement": "SPDXRef-Package-f7f5dee07830bf83",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab103eea256c3412",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab103eea256c3412",
+      "relatedSpdxElement": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-104a6593e40de9ff",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-1062e98df568995e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-21c669ef6cd73c93",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-22aa0ff4e220dcc1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-42dbdf45b1e38003",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-5c00910bcd80ff6e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-6419b766498f6e9d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-6467be2b485ae6cc",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-79e2ae4789d7afff",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-7e43b0a6c73f5496",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-8100bdda8fbf2289",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-ab103eea256c3412",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-c0fde4e8ede6d083",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-c1d042e2b4d74360",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-c9b35de791f5f1d6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-cfbb600a7b20d117",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ab48c3ff274bc508",
+      "relatedSpdxElement": "SPDXRef-Package-ea8b7b390c11266",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relatedSpdxElement": "SPDXRef-Package-55b1153f20a6d3bf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ba12a54ebc417ca4",
+      "relatedSpdxElement": "SPDXRef-Package-14145a1428ff65b4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c0fde4e8ede6d083",
+      "relatedSpdxElement": "SPDXRef-Package-55b1153f20a6d3bf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c0fde4e8ede6d083",
+      "relatedSpdxElement": "SPDXRef-Package-b4544c6c0588ffaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c0fde4e8ede6d083",
+      "relatedSpdxElement": "SPDXRef-Package-f96b922253260c95",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c1d042e2b4d74360",
+      "relatedSpdxElement": "SPDXRef-Package-3baffe0d2b0de3b2",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c1d042e2b4d74360",
+      "relatedSpdxElement": "SPDXRef-Package-3c00416816fbae0c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c1d042e2b4d74360",
+      "relatedSpdxElement": "SPDXRef-Package-62a50d42e7db2522",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c1d042e2b4d74360",
+      "relatedSpdxElement": "SPDXRef-Package-7558c1cfdbaf2bdd",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c1d042e2b4d74360",
+      "relatedSpdxElement": "SPDXRef-Package-9d1e8f8e56e963a2",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c6b5f954378d38bf",
+      "relatedSpdxElement": "SPDXRef-Package-cab35c4cde0a5815",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c9b35de791f5f1d6",
+      "relatedSpdxElement": "SPDXRef-Package-9a63c7edf36561ca",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-cfbb600a7b20d117",
+      "relatedSpdxElement": "SPDXRef-Package-e82ea7cd2fcb77e5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0edbb087de86d83",
+      "relatedSpdxElement": "SPDXRef-Package-a892fec6ecc2c5e5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-db38370b87c712d5",
+      "relatedSpdxElement": "SPDXRef-Package-2df9754dd1caaab3",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-db38370b87c712d5",
+      "relatedSpdxElement": "SPDXRef-Package-40464a14b1b6882b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-db38370b87c712d5",
+      "relatedSpdxElement": "SPDXRef-Package-6517f934c3b2f11e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-db38370b87c712d5",
+      "relatedSpdxElement": "SPDXRef-Package-7545154e65438554",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-db38370b87c712d5",
+      "relatedSpdxElement": "SPDXRef-Package-9e36e9a109a6c515",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-2df9754dd1caaab3",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-40464a14b1b6882b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-44b2451080d1ad80",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-6517f934c3b2f11e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-787592ef102d4064",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-8ddbf66763ee3040",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e82014e8bff9f33e",
+      "relatedSpdxElement": "SPDXRef-Package-aac1cc36caf5c604",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ea8b7b390c11266",
+      "relatedSpdxElement": "SPDXRef-Package-50a0ad779a629b4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ef3a0457f10f0",
+      "relatedSpdxElement": "SPDXRef-Package-f49215a451ac3d4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f58595f2b0169196",
+      "relatedSpdxElement": "SPDXRef-Package-4cfa91666850fcf7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f96b922253260c95",
+      "relatedSpdxElement": "SPDXRef-Package-9a63c7edf36561ca",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-638842b7e53bd554",
+      "relatedSpdxElement": "SPDXRef-Application-3bc52fafdd5c33c7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-638842b7e53bd554",
+      "relatedSpdxElement": "SPDXRef-Application-ce057c5b7c8c1375",
+      "relationshipType": "CONTAINS"
+    }
+  ]
+}

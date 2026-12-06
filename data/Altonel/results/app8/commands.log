@@ -1,0 +1,34 @@
+2026-11-30T18:38:06.5315999+01:00  docker version
+2026-11-30T18:38:06.6321585+01:00  docker compose version
+2026-11-30T18:38:06.8593099+01:00  git -c core.autocrlf=false clone https://github.com/caarmen/fastapi-postgres-docker-example.git C:\Users\nelia\T3C-Research\app8
+2026-11-30T18:38:08.3155229+01:00  git remote get-url origin
+2026-11-30T18:38:08.4115424+01:00  git status --porcelain
+2026-11-30T18:38:08.4731237+01:00  git rev-parse HEAD
+2026-11-30T18:38:08.5491131+01:00  docker build -t t3c-app8:study .
+2026-11-30T18:39:42.6058722+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml up -d --no-build
+2026-11-30T18:40:27.2941863+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml exec -T db psql -U postgres -d app -c 'SELECT COUNT(*) FROM greetings;'
+2026-11-30T18:40:27.6339311+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml ps
+2026-12-01T00:31:29.6870413+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml exec -T server python -m pip freeze
+2026-12-01T00:31:30.4391939+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml exec -T server python -m pip freeze --all
+2026-12-01T00:31:31.1810987+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml exec -T server dpkg-query -W '-f=${Package}\t${Version}\t${db:Status-Status}\n'
+2026-12-01T00:31:31.4170567+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml exec -T server cat /etc/os-release
+2026-12-01T00:31:31.6496398+01:00  docker image inspect t3c-app8:study
+2026-12-01T00:31:49.5904176+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app8:/src:ro anchore/syft:v1.55.0 dir:/src -o cyclonedx-json
+2026-12-01T00:31:53.3166600+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app8:study -o cyclonedx-json
+2026-12-01T00:32:19.8590828+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app8:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format cyclonedx /src
+2026-12-01T00:32:21.5857185+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format cyclonedx t3c-app8:study
+2026-12-01T00:32:45.0811822+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app8:/src:ro anchore/syft:v1.55.0 dir:/src -o spdx-json
+2026-12-01T00:32:47.8160693+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/syft:v1.55.0 docker:t3c-app8:study -o spdx-json
+2026-12-01T00:33:15.4650039+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app8:/src:ro -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 fs --format spdx-json /src
+2026-12-01T00:33:16.7097643+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --format spdx-json t3c-app8:study
+2026-12-01T00:33:17.6240498+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\app8:/src:ro -v C:\Users\nelia\T3C-Research\results\app8:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t python -o /output/cdxgen-source-cyclonedx.json /src
+2026-12-01T00:33:28.7142526+01:00  docker save -o C:\Users\nelia\T3C-Research\results\app8\app8-image.tar t3c-app8:study
+2026-12-01T00:33:44.0124803+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output ghcr.io/cyclonedx/cdxgen:13.2.0 -t docker -o /output/cdxgen-image-cyclonedx.json /output/app8-image.tar
+2026-12-01T00:37:22.8154963+01:00  docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 image --scanners vuln --severity HIGH,CRITICAL --format json t3c-app8:study
+2026-12-01T00:37:31.8423959+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-image-cyclonedx.json
+2026-12-01T00:37:32.9419265+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/cdxgen-source-cyclonedx.json
+2026-12-01T00:37:33.6386523+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-image-cyclonedx.json
+2026-12-01T00:37:34.8620632+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/syft-source-cyclonedx.json
+2026-12-01T00:37:35.5462904+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-image-cyclonedx.json
+2026-12-01T00:37:40.0158665+01:00  docker run --rm -v C:\Users\nelia\T3C-Research\results\app8:/output -v trivy-cache:/root/.cache/trivy aquasec/trivy:0.76.2 sbom --skip-db-update --severity HIGH,CRITICAL --format json /output/trivy-source-cyclonedx.json
+2026-12-01T00:37:58.8378453+01:00  docker compose -p t3c-app8 -f C:\Users\nelia\T3C-Research\results\app8\compose.study.yml stop

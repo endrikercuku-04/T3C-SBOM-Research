@@ -1,0 +1,8 @@
+ M docker-compose.yml
+?? Dockerfile
+?? Dockerfile.txt
+?? docker-compose.original.yml
+?? git-commit.txt
+?? sbom-results/
+?? sbom-source-clean/
+?? sbom-source.zip

@@ -1,0 +1,7 @@
+"Application","SBOM","Ecosystem","GroundTruth","Detected","TP","FN","UnverifiedExtra","ReferencePrecision","Recall","ReferenceF1"
+"sbom-demo-5","cdxgen-image-cdx.json","Maven","107","94","93","14","1","98.94","86.92","92.54"
+"sbom-demo-5","cdxgen-source-cdx.json","Maven","107","159","107","0","52","67.3","100","80.45"
+"sbom-demo-5","syft-image-cdx.json","Maven","107","96","66","41","30","68.75","61.68","65.02"
+"sbom-demo-5","syft-source-cdx.json","Maven","107","3","2","105","1","66.67","1.87","3.64"
+"sbom-demo-5","trivy-image-cdx.json","Maven","107","95","92","15","3","96.84","85.98","91.09"
+"sbom-demo-5","trivy-source-cdx.json","Maven","107","107","106","1","1","99.07","99.07","99.07"

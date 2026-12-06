@@ -1,0 +1,173 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:fbf6957b-2789-41bd-8052-814d889c38a4",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-05T21:50:10+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "e0d0571d-80a8-4ffa-9eac-4ed8fa911171",
+      "type": "application",
+      "name": "/src",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "b69ee9bf-599f-4116-8490-766b928e4237",
+      "type": "application",
+      "name": "requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi@0.95.1",
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.95.1",
+      "purl": "pkg:pypi/fastapi@0.95.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/psycopg2@2.9.6",
+      "type": "library",
+      "name": "psycopg2",
+      "version": "2.9.6",
+      "purl": "pkg:pypi/psycopg2@2.9.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@1.10.7",
+      "type": "library",
+      "name": "pydantic",
+      "version": "1.10.7",
+      "purl": "pkg:pypi/pydantic@1.10.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/python-dotenv@1.0.0",
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/python-dotenv@1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy@2.0.11",
+      "type": "library",
+      "name": "SQLAlchemy",
+      "version": "2.0.11",
+      "purl": "pkg:pypi/sqlalchemy@2.0.11",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn@0.22.0",
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.22.0",
+      "purl": "pkg:pypi/uvicorn@0.22.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "b69ee9bf-599f-4116-8490-766b928e4237",
+      "dependsOn": [
+        "pkg:pypi/fastapi@0.95.1",
+        "pkg:pypi/psycopg2@2.9.6",
+        "pkg:pypi/pydantic@1.10.7",
+        "pkg:pypi/python-dotenv@1.0.0",
+        "pkg:pypi/sqlalchemy@2.0.11",
+        "pkg:pypi/uvicorn@0.22.0"
+      ]
+    },
+    {
+      "ref": "e0d0571d-80a8-4ffa-9eac-4ed8fa911171",
+      "dependsOn": [
+        "b69ee9bf-599f-4116-8490-766b928e4237"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/fastapi@0.95.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/psycopg2@2.9.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic@1.10.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-dotenv@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sqlalchemy@2.0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.22.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,6 @@
+ M Dockerfile
+?? compose.yaml
+?? git-commit.txt
+?? sbom-results/
+?? sbom-source-clean/
+?? source-clean.zip

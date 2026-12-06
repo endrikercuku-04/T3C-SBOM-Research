@@ -1,0 +1,4 @@
+"Application","SBOM","Ecosystem","GroundTruth","Detected","TP","FN","UnverifiedExtra","ReferencePrecision","Recall","ReferenceF1"
+"sbom-demo-5","cdxgen-image-cdx.json","deb","143","200","143","0","57","71.5","100","83.38"
+"sbom-demo-5","syft-image-cdx.json","deb","143","143","143","0","0","100","100","100"
+"sbom-demo-5","trivy-image-cdx.json","deb","143","143","143","0","0","100","100","100"

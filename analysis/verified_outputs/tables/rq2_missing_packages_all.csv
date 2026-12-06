@@ -1,0 +1,353 @@
+Application,Tool,Scan,Ecosystem,Package,Version,Declaration,FunctionalCategory,Manifest
+App1,syft,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,syft,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,syft,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,syft,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,syft,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,syft,source,Python,werkzeug,3.1.9,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App1,trivy,source,Python,werkzeug,3.1.9,Not directly declared (transitive candidate),Other/unclassified,App1/requirements.txt
+App2,syft,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,certifi,2026.11.20,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,charset-normalizer,3.5.2,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,App2/requirements.txt
+App2,syft,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,numpy,2.4.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,python-dateutil,4.0.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,pytz,2026.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,tzdata,2026.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,urllib3,2.8.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,syft,source,Python,werkzeug,3.1.9,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,certifi,2026.11.20,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,charset-normalizer,3.5.2,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,App2/requirements.txt
+App2,trivy,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,numpy,2.4.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,python-dateutil,4.0.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,pytz,2026.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,tzdata,2026.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,urllib3,2.8.0,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,trivy,source,Python,werkzeug,3.1.9,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,cdxgen,source,Python,numpy,2.4.6,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App2,cdxgen,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,App2/requirements.txt
+App5,syft,source,Maven,ch.qos.logback:logback-classic,1.6.6,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,ch.qos.logback:logback-core,1.6.6,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.fasterxml.jackson.core:jackson-annotations,2.21,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.fasterxml:classmate,1.8.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.github.ben-manes.caffeine:caffeine,3.3.1,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.google.errorprone:error_prone_annotations,2.50.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.h2database:h2,2.5.252,Declared in manifest,Database-related,App5/pom.xml
+App5,syft,source,Maven,com.mysql:mysql-connector-j,26.10.0,Declared in manifest,Database-related,App5/pom.xml
+App5,syft,source,Maven,com.sun.istack:istack-commons-runtime,4.1.2,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,com.zaxxer:HikariCP,7.1.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,commons-logging:commons-logging,1.4.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,io.micrometer:micrometer-commons,1.18.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,io.micrometer:micrometer-core,1.18.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,io.micrometer:micrometer-jakarta9,1.18.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,io.micrometer:micrometer-observation,1.18.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,jakarta.activation:jakarta.activation-api,2.1.4,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,jakarta.annotation:jakarta.annotation-api,3.0.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,jakarta.inject:jakarta.inject-api,2.0.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,jakarta.persistence:jakarta.persistence-api,3.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,jakarta.transaction:jakarta.transaction-api,2.0.1,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,jakarta.validation:jakarta.validation-api,3.1.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,jakarta.xml.bind:jakarta.xml.bind-api,4.0.5,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,javax.cache:cache-api,1.1.1,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,net.bytebuddy:byte-buddy,1.18.17,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.antlr:antlr4-runtime,4.13.2,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.apache.logging.log4j:log4j-api,2.26.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.apache.logging.log4j:log4j-to-slf4j,2.26.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.apache.tomcat.embed:tomcat-embed-core,11.0.27,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.apache.tomcat.embed:tomcat-embed-el,11.0.27,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.apache.tomcat.embed:tomcat-embed-websocket,11.0.27,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.aspectj:aspectjweaver,1.9.27,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.attoparser:attoparser,2.0.10.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.checkerframework:checker-qual,3.55.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.eclipse.angus:angus-activation,2.0.3,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.glassfish.jaxb:jaxb-core,4.0.9,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.glassfish.jaxb:jaxb-runtime,4.0.9,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.glassfish.jaxb:txw2,4.0.9,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.hdrhistogram:HdrHistogram,2.2.2,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.hibernate.models:hibernate-models,1.1.2,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.hibernate.orm:hibernate-core,7.4.15.Final,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.hibernate.validator:hibernate-validator,9.1.6.Final,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.jboss.logging:jboss-logging,3.6.3.Final,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.jspecify:jspecify,1.0.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.postgresql:postgresql,42.7.14,Declared in manifest,Database-related,App5/pom.xml
+App5,syft,source,Maven,org.slf4j:jul-to-slf4j,2.0.20,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.slf4j:slf4j-api,2.0.20,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-actuator,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-actuator-autoconfigure,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-autoconfigure,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-cache,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-data-commons,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-data-jpa,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-devtools,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-health,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-hibernate,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-http-converter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-jpa,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-micrometer-observation,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-persistence,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-servlet,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-sql,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-actuator,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-cache,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-data-jpa,4.2.0,Declared in manifest,Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-logging,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-thymeleaf,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-tomcat-runtime,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-validation,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-starter-webmvc,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-thymeleaf,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-transaction,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-validation,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-web-server,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.boot:spring-boot-webmvc,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework.data:spring-data-commons,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework.data:spring-data-jpa,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-aop,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-aspects,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-beans,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-context,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-context-support,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-core,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-expression,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-jdbc,7.1.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-orm,7.1.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-tx,7.1.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-web,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.springframework:spring-webmvc,7.1.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.thymeleaf:thymeleaf,3.1.7.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.thymeleaf:thymeleaf-spring6,3.1.7.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.unbescape:unbescape,1.1.8.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.webjars:webjars-locator-lite,1.1.5,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,org.yaml:snakeyaml,2.7,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,tools.jackson.core:jackson-core,3.1.8,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,source,Maven,tools.jackson.core:jackson-databind,3.1.8,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.aspectj:aspectjweaver,1.9.27,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.checkerframework:checker-qual,3.55.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.hibernate.orm:hibernate-core,7.4.15.Final,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.jspecify:jspecify,1.0.1,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-cache,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-data-commons,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-data-jpa,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-devtools,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-health,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-hibernate,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-http-converter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-jpa,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-micrometer-observation,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-persistence,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-servlet,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-sql,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-actuator,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-cache,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-data-jpa,4.2.0,Declared in manifest,Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-logging,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-thymeleaf,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-tomcat-runtime,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-validation,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-starter-webmvc,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-thymeleaf,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-transaction,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-validation,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-web-server,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.springframework.boot:spring-boot-webmvc,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.thymeleaf:thymeleaf,3.1.7.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.thymeleaf:thymeleaf-spring6,3.1.7.RELEASE,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,syft,image,Maven,org.webjars.npm:font-awesome,4.7.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,source,Maven,org.springframework.boot:spring-boot-devtools,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.hibernate.orm:hibernate-core,7.4.15.Final,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-devtools,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-actuator,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-cache,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-data-jpa,4.2.0,Declared in manifest,Database-related,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-logging,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-thymeleaf,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-tomcat-runtime,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-validation,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,trivy,image,Maven,org.springframework.boot:spring-boot-starter-webmvc,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-devtools,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-actuator,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-cache,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-data-jpa,4.2.0,Declared in manifest,Database-related,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-jackson,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-jdbc,4.2.0,Not directly declared (transitive candidate),Database-related,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-logging,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-micrometer-metrics,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-thymeleaf,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-tomcat,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-tomcat-runtime,4.2.0,Not directly declared (transitive candidate),Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-validation,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App5,cdxgen,image,Maven,org.springframework.boot:spring-boot-starter-webmvc,4.2.0,Declared in manifest,Other/unclassified,App5/pom.xml
+App6,syft,source,Python,annotated-types,0.8.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,anyio,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,bcrypt,5.0.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,cffi,2.1.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,cryptography,50.0.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,dnspython,2.9.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,ecdsa,0.19.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,app6/requirements.txt
+App6,syft,source,Python,h11,0.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,httptools,0.9.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,mako,1.4.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,pyasn1,0.6.5,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,pycparser,3.12,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,pydantic-core,2.16.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,python-dotenv,1.2.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,pyyaml,6.0.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,rsa,4.9.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,six,1.17.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,starlette,0.36.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,uvloop,0.23.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,watchfiles,1.3.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,syft,source,Python,websockets,17.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,annotated-types,0.8.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,anyio,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,bcrypt,5.0.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,cffi,2.1.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,cryptography,50.0.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,dnspython,2.9.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,ecdsa,0.19.2,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,app6/requirements.txt
+App6,trivy,source,Python,h11,0.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,httptools,0.9.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,mako,1.4.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,pyasn1,0.6.5,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,pycparser,3.12,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,pydantic-core,2.16.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,python-dotenv,1.2.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,pyyaml,6.0.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,rsa,4.9.1,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,six,1.17.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,starlette,0.36.3,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,uvloop,0.23.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,watchfiles,1.3.0,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App6,trivy,source,Python,websockets,17.4,Not directly declared (transitive candidate),Other/unclassified,app6/requirements.txt
+App7,syft,source,Python,asgiref,3.11.1,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,django,4.2.30,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,djangorestframework,3.14.0,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,drf-yasg,1.21.15,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,inflection,0.5.1,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,psycopg2-binary,2.9.12,Declared in manifest,Database-related,app7/app/requirements.txt
+App7,syft,source,Python,pytz,2026.6,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,pyyaml,6.0.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,sqlparse,0.5.5,Not directly declared (transitive candidate),Database-related,app7/app/requirements.txt
+App7,syft,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,syft,source,Python,uritemplate,4.2.0,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,asgiref,3.11.1,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,django,4.2.30,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,djangorestframework,3.14.0,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,drf-yasg,1.21.15,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,inflection,0.5.1,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,psycopg2-binary,2.9.12,Declared in manifest,Database-related,app7/app/requirements.txt
+App7,trivy,source,Python,pytz,2026.6,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,pyyaml,6.0.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,sqlparse,0.5.5,Not directly declared (transitive candidate),Database-related,app7/app/requirements.txt
+App7,trivy,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,trivy,source,Python,uritemplate,4.2.0,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,cdxgen,source,Python,asgiref,3.11.1,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,cdxgen,source,Python,drf-yasg,1.21.15,Declared in manifest,Other/unclassified,app7/app/requirements.txt
+App7,cdxgen,source,Python,packaging,26.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,cdxgen,source,Python,psycopg2-binary,2.9.12,Declared in manifest,Database-related,app7/app/requirements.txt
+App7,cdxgen,source,Python,pyyaml,6.0.3,Not directly declared (transitive candidate),Other/unclassified,app7/app/requirements.txt
+App7,cdxgen,source,Python,sqlparse,0.5.5,Not directly declared (transitive candidate),Database-related,app7/app/requirements.txt
+App8,syft,source,Python,anyio,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,syft,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,syft,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,app8/requirements.txt
+App8,syft,source,Python,h11,0.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,syft,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,syft,source,Python,starlette,0.26.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,syft,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,anyio,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,app8/requirements.txt
+App8,trivy,source,Python,h11,0.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,starlette,0.26.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,trivy,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,anyio,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,greenlet,3.5.6,Not directly declared (transitive candidate),Database-related,app8/requirements.txt
+App8,cdxgen,source,Python,h11,0.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,idna,3.20,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,starlette,0.26.1,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App8,cdxgen,source,Python,typing-extensions,4.16.0,Not directly declared (transitive candidate),Other/unclassified,app8/requirements.txt
+App9,syft,source,Python,cffi,2.1.1,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,syft,source,Python,cryptography,50.0.2,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,syft,source,Python,pycparser,3.12,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,syft,source,Python,pymysql,1.2.4,Not listed; directness unresolved,Database-related,app9/requirements.txt
+App9,trivy,source,Python,cffi,2.1.1,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,trivy,source,Python,cryptography,50.0.2,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,trivy,source,Python,pycparser,3.12,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,trivy,source,Python,pymysql,1.2.4,Not listed; directness unresolved,Database-related,app9/requirements.txt
+App9,cdxgen,source,Python,cffi,2.1.1,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,cdxgen,source,Python,cryptography,50.0.2,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,cdxgen,source,Python,pycparser,3.12,Not listed; directness unresolved,Other/unclassified,app9/requirements.txt
+App9,cdxgen,source,Python,pymysql,1.2.4,Not listed; directness unresolved,Database-related,app9/requirements.txt
+App10,syft,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,syft,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,syft,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,syft,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,syft,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,syft,source,Python,packaging,26.4,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,blinker,1.9.0,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,click,8.5.1,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,itsdangerous,2.2.0,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,jinja2,3.1.6,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,markupsafe,3.0.4,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,trivy,source,Python,packaging,26.4,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt
+App10,cdxgen,source,Python,packaging,26.4,Not directly declared (transitive candidate),Other/unclassified,app10/requirements.txt

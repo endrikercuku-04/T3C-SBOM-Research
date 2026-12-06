@@ -1,0 +1,4877 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a22943-5af2-726d-8775-99e22b351e65",
+  "CreatedAt": "2026-11-29T21:43:29.778161049Z",
+  "ArtifactName": "/results/syft-image-cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Metadata": {
+    "OS": {
+      "Family": "ubuntu",
+      "Name": "22.04"
+    }
+  },
+  "Results": [
+    {
+      "Target": "/results/syft-image-cdx.json (ubuntu 22.04)",
+      "Class": "os-pkgs",
+      "Type": "ubuntu",
+      "Packages": [
+        {
+          "ID": "adduser@3.118ubuntu5",
+          "Name": "adduser",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/adduser@3.118ubuntu5?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "f2986a313c793b35",
+            "BOMRef": "pkg:deb/ubuntu/adduser@3.118ubuntu5?arch=all\u0026distro=ubuntu-22.04\u0026package-id=2cb0c052ff683d2c"
+          },
+          "Version": "3.118ubuntu5",
+          "Arch": "all",
+          "SrcName": "adduser",
+          "SrcVersion": "3.118ubuntu5",
+          "Licenses": [
+            "sha256:3e67668ed552fe3a0684e77282325d07fa8847f2575ea1e1906000de571b5c1e"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "passwd@1:4.8.1-2ubuntu2.2"
+          ]
+        },
+        {
+          "ID": "apt@2.4.15ubuntu0.1",
+          "Name": "apt",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/apt@2.4.15ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "48a87894b057981b",
+            "BOMRef": "pkg:deb/ubuntu/apt@2.4.15ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=87805b4efd0fc5bb"
+          },
+          "Version": "2.4.15ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "apt",
+          "SrcVersion": "2.4.15ubuntu0.1",
+          "Licenses": [
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "adduser@3.118ubuntu5",
+            "gpgv@2.2.27-3ubuntu2.5",
+            "libapt-pkg6.0@2.4.15ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcc-s1@12.3.0-1ubuntu1~22.04.3",
+            "libgnutls30@3.7.3-4ubuntu1.9",
+            "libseccomp2@2.5.3-2ubuntu3~22.04.1",
+            "libstdc++6@12.3.0-1ubuntu1~22.04.3",
+            "libsystemd0@249.11-0ubuntu3.23",
+            "ubuntu-keyring@2021.03.26"
+          ]
+        },
+        {
+          "ID": "base-files@12ubuntu4.7",
+          "Name": "base-files",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/base-files@12ubuntu4.7?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "221f246a402523d3",
+            "BOMRef": "pkg:deb/ubuntu/base-files@12ubuntu4.7?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=735532a74dae385d"
+          },
+          "Version": "12ubuntu4.7",
+          "Arch": "amd64",
+          "SrcName": "base-files",
+          "SrcVersion": "12ubuntu4.7",
+          "Licenses": [
+            "sha256:cdb5461d8515002d0fe3babb764eec3877458b20f4e4bb16219f62ea953afeea"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1",
+            "mawk@1.3.4.20200120-3"
+          ]
+        },
+        {
+          "ID": "base-passwd@3.5.52build1",
+          "Name": "base-passwd",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/base-passwd@3.5.52build1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "7367a3aeb49f2ef0",
+            "BOMRef": "pkg:deb/ubuntu/base-passwd@3.5.52build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=58331f6585cf0de6"
+          },
+          "Version": "3.5.52build1",
+          "Arch": "amd64",
+          "SrcName": "base-passwd",
+          "SrcVersion": "3.5.52build1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libdebconfclient0@0.261ubuntu1"
+          ]
+        },
+        {
+          "ID": "bash@5.1-6ubuntu1.1",
+          "Name": "bash",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/bash@5.1-6ubuntu1.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "eba8be0739a8a6da",
+            "BOMRef": "pkg:deb/ubuntu/bash@5.1-6ubuntu1.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=5ff803083558c2ae"
+          },
+          "Version": "5.1-6ubuntu1.1",
+          "Arch": "amd64",
+          "SrcName": "bash",
+          "SrcVersion": "5.1-6ubuntu1.1",
+          "Licenses": [
+            "sha256:da7a8d93abf1eccdeaf326642c8ce9ed760f3a973ca46f3f69b3cf755bb81ade"
+          ],
+          "DependsOn": [
+            "base-files@12ubuntu4.7",
+            "debianutils@5.5-1ubuntu2",
+            "libc6@2.35-0ubuntu3.18",
+            "libtinfo6@6.3-2ubuntu0.3"
+          ]
+        },
+        {
+          "ID": "bsdutils@1:2.37.2-4ubuntu3.6",
+          "Name": "bsdutils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/bsdutils@1:2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux%402.37.2-4ubuntu3.6",
+            "UID": "1798988f5a7f1905",
+            "BOMRef": "pkg:deb/ubuntu/bsdutils@1%3A2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=15e6ea7d9ec33987\u0026upstream=util-linux%402.37.2-4ubuntu3.6"
+          },
+          "Version": "1:2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "bsdutils",
+          "SrcVersion": "1:2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libsystemd0@249.11-0ubuntu3.23"
+          ]
+        },
+        {
+          "ID": "ca-certificates@20260816ubuntu0.22.04.2",
+          "Name": "ca-certificates",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ca-certificates@20260816ubuntu0.22.04.2?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "8f978175c9734839",
+            "BOMRef": "pkg:deb/ubuntu/ca-certificates@20260816ubuntu0.22.04.2?arch=all\u0026distro=ubuntu-22.04\u0026package-id=758c5dd3618a43e5"
+          },
+          "Version": "20260816ubuntu0.22.04.2",
+          "Arch": "all",
+          "SrcName": "ca-certificates",
+          "SrcVersion": "20260816ubuntu0.22.04.2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "MPL-2.0"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "openssl@3.0.2-0ubuntu1.30"
+          ]
+        },
+        {
+          "ID": "coreutils@8.32-4.1ubuntu1.4",
+          "Name": "coreutils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/coreutils@8.32-4.1ubuntu1.4?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "9cae3be44ce0eb71",
+            "BOMRef": "pkg:deb/ubuntu/coreutils@8.32-4.1ubuntu1.4?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1723405ab84ea8a4"
+          },
+          "Version": "8.32-4.1ubuntu1.4",
+          "Arch": "amd64",
+          "SrcName": "coreutils",
+          "SrcVersion": "8.32-4.1ubuntu1.4",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GFDL-1.2-no-invariants-or-later",
+            "GPL-3.0-or-later",
+            "ISC"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.1-1",
+            "libattr1@1:2.5.1-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "curl@7.81.0-1ubuntu1.30",
+          "Name": "curl",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/curl@7.81.0-1ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "afa6c8df458c85ff",
+            "BOMRef": "pkg:deb/ubuntu/curl@7.81.0-1ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7aa8b71ead63ed3e"
+          },
+          "Version": "7.81.0-1ubuntu1.30",
+          "Arch": "amd64",
+          "SrcName": "curl",
+          "SrcVersion": "7.81.0-1ubuntu1.30",
+          "Licenses": [
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "ISC",
+            "curl",
+            "other",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcurl4@7.81.0-1ubuntu1.30",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "dash@0.5.11+git20210903+057cd650a4ed-3build1",
+          "Name": "dash",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/dash@0.5.11%2Bgit20210903%2B057cd650a4ed-3build1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "fb015dadd63b24fc",
+            "BOMRef": "pkg:deb/ubuntu/dash@0.5.11%2Bgit20210903%2B057cd650a4ed-3build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=cf829562826a7b60"
+          },
+          "Version": "0.5.11+git20210903+057cd650a4ed-3build1",
+          "Arch": "amd64",
+          "SrcName": "dash",
+          "SrcVersion": "0.5.11+git20210903+057cd650a4ed-3build1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "FSFUL",
+            "FSFULLR",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "Expat",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "debianutils@5.5-1ubuntu2",
+            "dpkg@1.21.1ubuntu2.6",
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "debconf@1.5.79ubuntu1",
+          "Name": "debconf",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/debconf@1.5.79ubuntu1?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "a9ab6456865daa97",
+            "BOMRef": "pkg:deb/ubuntu/debconf@1.5.79ubuntu1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=a369ab4c1182348c"
+          },
+          "Version": "1.5.79ubuntu1",
+          "Arch": "all",
+          "SrcName": "debconf",
+          "SrcVersion": "1.5.79ubuntu1",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "DependsOn": [
+            "perl-base@5.34.0-3ubuntu1.10"
+          ]
+        },
+        {
+          "ID": "debianutils@5.5-1ubuntu2",
+          "Name": "debianutils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/debianutils@5.5-1ubuntu2?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "5f08d9737270a92d",
+            "BOMRef": "pkg:deb/ubuntu/debianutils@5.5-1ubuntu2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1e3c26f79625a42f"
+          },
+          "Version": "5.5-1ubuntu2",
+          "Arch": "amd64",
+          "SrcName": "debianutils",
+          "SrcVersion": "5.5-1ubuntu2",
+          "Licenses": [
+            "sha256:3c8b5112cb8f74ba959233291908d73f527afa6f1d96f93649aeb912b5884567"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "diffutils@1:3.8-0ubuntu2.1",
+          "Name": "diffutils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/diffutils@1:3.8-0ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "bb5277698049bade",
+            "BOMRef": "pkg:deb/ubuntu/diffutils@1%3A3.8-0ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=3336b656f23ae602"
+          },
+          "Version": "1:3.8-0ubuntu2.1",
+          "Arch": "amd64",
+          "SrcName": "diffutils",
+          "SrcVersion": "1:3.8-0ubuntu2.1",
+          "Licenses": [
+            "sha256:217cf1b67ce79cfc930dfb4a8bdaccfa4c263226131e650f13cd2b342d9171d8"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "dirmngr@2.2.27-3ubuntu2.5",
+          "Name": "dirmngr",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/dirmngr@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "a4cea5b47862d82a",
+            "BOMRef": "pkg:deb/ubuntu/dirmngr@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=18e79e36690ec1e6\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "dirmngr",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "adduser@3.118ubuntu5",
+            "gpgconf@2.2.27-3ubuntu2.5",
+            "init-system-helpers@1.62",
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgnutls30@3.7.3-4ubuntu1.9",
+            "libgpg-error0@1.43-3",
+            "libksba8@1.6.0-2ubuntu0.2",
+            "libldap-2.5-0@2.5.20+dfsg-0ubuntu0.22.04.1",
+            "libnpth0@1.6-3build2",
+            "lsb-base@11.1.0ubuntu4"
+          ]
+        },
+        {
+          "ID": "dpkg@1.21.1ubuntu2.6",
+          "Name": "dpkg",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/dpkg@1.21.1ubuntu2.6?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "4a4686f54299ab6c",
+            "BOMRef": "pkg:deb/ubuntu/dpkg@1.21.1ubuntu2.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=06ea9b3407481040"
+          },
+          "Version": "1.21.1ubuntu2.6",
+          "Arch": "amd64",
+          "SrcName": "dpkg",
+          "SrcVersion": "1.21.1ubuntu2.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "public-domain-md5",
+            "public-domain-s-s-d"
+          ],
+          "DependsOn": [
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "liblzma5@5.2.5-2ubuntu1.2",
+            "libselinux1@3.3-1build2",
+            "libzstd1@1.4.8+dfsg-3build1",
+            "tar@1.34+dfsg-1ubuntu0.1.22.04.6",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "e2fsprogs@1.46.5-2ubuntu1.2",
+          "Name": "e2fsprogs",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/e2fsprogs@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "ca391a4ccfa5aa1c",
+            "BOMRef": "pkg:deb/ubuntu/e2fsprogs@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=b69c89ab1a32d6b3"
+          },
+          "Version": "1.46.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "e2fsprogs",
+          "SrcVersion": "1.46.5-2ubuntu1.2",
+          "Licenses": [
+            "sha256:b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1"
+          ],
+          "DependsOn": [
+            "libblkid1@2.37.2-4ubuntu3.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libcom-err2@1.46.5-2ubuntu1.2",
+            "libext2fs2@1.46.5-2ubuntu1.2",
+            "libss2@1.46.5-2ubuntu1.2",
+            "libuuid1@2.37.2-4ubuntu3.6",
+            "logsave@1.46.5-2ubuntu1.2"
+          ]
+        },
+        {
+          "ID": "findutils@4.8.0-1ubuntu3",
+          "Name": "findutils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/findutils@4.8.0-1ubuntu3?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "58252244151a2c8f",
+            "BOMRef": "pkg:deb/ubuntu/findutils@4.8.0-1ubuntu3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d016cc5a4ecd4a24"
+          },
+          "Version": "4.8.0-1ubuntu3",
+          "Arch": "amd64",
+          "SrcName": "findutils",
+          "SrcVersion": "4.8.0-1ubuntu3",
+          "Licenses": [
+            "sha256:e4ad5b1bb6aa6e7aa93d7e2b516e1ae8de6e75b20cfb4c18934d111d3e918ae4"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "fontconfig@2.13.1-4.2ubuntu5",
+          "Name": "fontconfig",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/fontconfig@2.13.1-4.2ubuntu5?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "3c97479a6c3520c9",
+            "BOMRef": "pkg:deb/ubuntu/fontconfig@2.13.1-4.2ubuntu5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=4d46e101f66bcb2e"
+          },
+          "Version": "2.13.1-4.2ubuntu5",
+          "Arch": "amd64",
+          "SrcName": "fontconfig",
+          "SrcVersion": "2.13.1-4.2ubuntu5",
+          "Licenses": [
+            "HPND-sell-variant"
+          ],
+          "DependsOn": [
+            "fontconfig-config@2.13.1-4.2ubuntu5",
+            "libc6@2.35-0ubuntu3.18",
+            "libfontconfig1@2.13.1-4.2ubuntu5",
+            "libfreetype6@2.11.1+dfsg-1ubuntu0.4"
+          ]
+        },
+        {
+          "ID": "fontconfig-config@2.13.1-4.2ubuntu5",
+          "Name": "fontconfig-config",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/fontconfig-config@2.13.1-4.2ubuntu5?arch=all\u0026distro=ubuntu-22.04\u0026upstream=fontconfig",
+            "UID": "5517a53df02918d9",
+            "BOMRef": "pkg:deb/ubuntu/fontconfig-config@2.13.1-4.2ubuntu5?arch=all\u0026distro=ubuntu-22.04\u0026package-id=37482b25b4c198fd\u0026upstream=fontconfig"
+          },
+          "Version": "2.13.1-4.2ubuntu5",
+          "Arch": "all",
+          "SrcName": "fontconfig-config",
+          "SrcVersion": "2.13.1-4.2ubuntu5",
+          "Licenses": [
+            "HPND-sell-variant"
+          ],
+          "DependsOn": [
+            "fonts-dejavu-core@2.37-2build1",
+            "ucf@3.0043"
+          ]
+        },
+        {
+          "ID": "fonts-dejavu-core@2.37-2build1",
+          "Name": "fonts-dejavu-core",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/fonts-dejavu-core@2.37-2build1?arch=all\u0026distro=ubuntu-22.04\u0026upstream=fonts-dejavu",
+            "UID": "c3246938dd34538e",
+            "BOMRef": "pkg:deb/ubuntu/fonts-dejavu-core@2.37-2build1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=fb2af68922acb93c\u0026upstream=fonts-dejavu"
+          },
+          "Version": "2.37-2build1",
+          "Arch": "all",
+          "SrcName": "fonts-dejavu-core",
+          "SrcVersion": "2.37-2build1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "Bitstream-Vera"
+          ]
+        },
+        {
+          "ID": "gcc-12-base@12.3.0-1ubuntu1~22.04.3",
+          "Name": "gcc-12-base",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-12-base@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gcc-12",
+            "UID": "45b137db1090b4b9",
+            "BOMRef": "pkg:deb/ubuntu/gcc-12-base@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d1d73f5962046e8e\u0026upstream=gcc-12"
+          },
+          "Version": "12.3.0-1ubuntu1~22.04.3",
+          "Arch": "amd64",
+          "SrcName": "gcc-12-base",
+          "SrcVersion": "12.3.0-1ubuntu1~22.04.3",
+          "Licenses": [
+            "sha256:da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3"
+          ]
+        },
+        {
+          "ID": "gnupg@2.2.27-3ubuntu2.5",
+          "Name": "gnupg",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gnupg@2.2.27-3ubuntu2.5?arch=all\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "fe1de59f758f995b",
+            "BOMRef": "pkg:deb/ubuntu/gnupg@2.2.27-3ubuntu2.5?arch=all\u0026distro=ubuntu-22.04\u0026package-id=5ca18295772007ef\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "all",
+          "SrcName": "gnupg",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "dirmngr@2.2.27-3ubuntu2.5",
+            "gnupg-l10n@2.2.27-3ubuntu2.5",
+            "gnupg-utils@2.2.27-3ubuntu2.5",
+            "gpg-agent@2.2.27-3ubuntu2.5",
+            "gpg-wks-client@2.2.27-3ubuntu2.5",
+            "gpg-wks-server@2.2.27-3ubuntu2.5",
+            "gpg@2.2.27-3ubuntu2.5",
+            "gpgsm@2.2.27-3ubuntu2.5",
+            "gpgv@2.2.27-3ubuntu2.5"
+          ]
+        },
+        {
+          "ID": "gnupg-l10n@2.2.27-3ubuntu2.5",
+          "Name": "gnupg-l10n",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gnupg-l10n@2.2.27-3ubuntu2.5?arch=all\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "fcab9eaa6291bc87",
+            "BOMRef": "pkg:deb/ubuntu/gnupg-l10n@2.2.27-3ubuntu2.5?arch=all\u0026distro=ubuntu-22.04\u0026package-id=b940a8f4bf950f93\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "all",
+          "SrcName": "gnupg-l10n",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ]
+        },
+        {
+          "ID": "gnupg-utils@2.2.27-3ubuntu2.5",
+          "Name": "gnupg-utils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gnupg-utils@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "a10855e864b645d5",
+            "BOMRef": "pkg:deb/ubuntu/gnupg-utils@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=66ed8a5298092844\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gnupg-utils",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "libassuan0@2.5.5-1build1",
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "libksba8@1.6.0-2ubuntu0.2",
+            "libreadline8@8.1.2-1",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "gpg@2.2.27-3ubuntu2.5",
+          "Name": "gpg",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpg@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "7ed3ff45ef8f5ace",
+            "BOMRef": "pkg:deb/ubuntu/gpg@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=ca08f83e8f38a8a1\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpg",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "gpgconf@2.2.27-3ubuntu2.5",
+            "libassuan0@2.5.5-1build1",
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "libreadline8@8.1.2-1",
+            "libsqlite3-0@3.37.2-2ubuntu0.8",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "gpg-agent@2.2.27-3ubuntu2.5",
+          "Name": "gpg-agent",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpg-agent@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "facc0699e355585",
+            "BOMRef": "pkg:deb/ubuntu/gpg-agent@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=74768ec3aa604c4f\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpg-agent",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "gpgconf@2.2.27-3ubuntu2.5",
+            "init-system-helpers@1.62",
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "libnpth0@1.6-3build2",
+            "pinentry-curses@1.1.1-1build2"
+          ]
+        },
+        {
+          "ID": "gpg-wks-client@2.2.27-3ubuntu2.5",
+          "Name": "gpg-wks-client",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpg-wks-client@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "1243c4f42c753aa5",
+            "BOMRef": "pkg:deb/ubuntu/gpg-wks-client@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=4db0dd2294a2d642\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpg-wks-client",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "dirmngr@2.2.27-3ubuntu2.5",
+            "gpg-agent@2.2.27-3ubuntu2.5",
+            "gpg@2.2.27-3ubuntu2.5",
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3"
+          ]
+        },
+        {
+          "ID": "gpg-wks-server@2.2.27-3ubuntu2.5",
+          "Name": "gpg-wks-server",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpg-wks-server@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "2d025ff3f9acfccb",
+            "BOMRef": "pkg:deb/ubuntu/gpg-wks-server@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=46e3607b425e357f\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpg-wks-server",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "gpg-agent@2.2.27-3ubuntu2.5",
+            "gpg@2.2.27-3ubuntu2.5",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3"
+          ]
+        },
+        {
+          "ID": "gpgconf@2.2.27-3ubuntu2.5",
+          "Name": "gpgconf",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpgconf@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "5045bfd33af5b56",
+            "BOMRef": "pkg:deb/ubuntu/gpgconf@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=fec82e99e5b6f8f1\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpgconf",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "libreadline8@8.1.2-1"
+          ]
+        },
+        {
+          "ID": "gpgsm@2.2.27-3ubuntu2.5",
+          "Name": "gpgsm",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpgsm@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "e5b393966dbe6fce",
+            "BOMRef": "pkg:deb/ubuntu/gpgsm@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1d390dbabef1f192\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpgsm",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "gpgconf@2.2.27-3ubuntu2.5",
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "libksba8@1.6.0-2ubuntu0.2",
+            "libreadline8@8.1.2-1"
+          ]
+        },
+        {
+          "ID": "gpgv@2.2.27-3ubuntu2.5",
+          "Name": "gpgv",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gpgv@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnupg2",
+            "UID": "4e1f68ef652834eb",
+            "BOMRef": "pkg:deb/ubuntu/gpgv@2.2.27-3ubuntu2.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=61382b16a298a7d5\u0026upstream=gnupg2"
+          },
+          "Version": "2.2.27-3ubuntu2.5",
+          "Arch": "amd64",
+          "SrcName": "gpgv",
+          "SrcVersion": "2.2.27-3ubuntu2.5",
+          "Licenses": [
+            "BSD-3-Clause",
+            "CC0-1.0",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "RFC-Reference",
+            "TinySCHEME",
+            "permissive"
+          ],
+          "DependsOn": [
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "libgpg-error0@1.43-3",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "grep@3.7-1build1",
+          "Name": "grep",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/grep@3.7-1build1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "f718ea3f5def6cb7",
+            "BOMRef": "pkg:deb/ubuntu/grep@3.7-1build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=92b46d3c3590136a"
+          },
+          "Version": "3.7-1build1",
+          "Arch": "amd64",
+          "SrcName": "grep",
+          "SrcVersion": "3.7-1build1",
+          "Licenses": [
+            "GPL-3.0-only",
+            "GPL-3.0-or-later"
+          ],
+          "DependsOn": [
+            "dpkg@1.21.1ubuntu2.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libpcre3@2:8.39-13ubuntu0.22.04.1"
+          ]
+        },
+        {
+          "ID": "gzip@1.10-4ubuntu4.2",
+          "Name": "gzip",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gzip@1.10-4ubuntu4.2?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "5f7226f916a1d870",
+            "BOMRef": "pkg:deb/ubuntu/gzip@1.10-4ubuntu4.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=ac29b02bfa737cdb"
+          },
+          "Version": "1.10-4ubuntu4.2",
+          "Arch": "amd64",
+          "SrcName": "gzip",
+          "SrcVersion": "1.10-4ubuntu4.2",
+          "Licenses": [
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "FSF-manpages",
+            "GFDL-1.3+-no-invariant",
+            "GFDL-3"
+          ],
+          "DependsOn": [
+            "dpkg@1.21.1ubuntu2.6",
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "hostname@3.23ubuntu2",
+          "Name": "hostname",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/hostname@3.23ubuntu2?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "4cf5b014688da968",
+            "BOMRef": "pkg:deb/ubuntu/hostname@3.23ubuntu2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7e16af9a45b63a05"
+          },
+          "Version": "3.23ubuntu2",
+          "Arch": "amd64",
+          "SrcName": "hostname",
+          "SrcVersion": "3.23ubuntu2",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "init-system-helpers@1.62",
+          "Name": "init-system-helpers",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/init-system-helpers@1.62?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "7294018b8bd2e3b1",
+            "BOMRef": "pkg:deb/ubuntu/init-system-helpers@1.62?arch=all\u0026distro=ubuntu-22.04\u0026package-id=f750be2a3522b2ad"
+          },
+          "Version": "1.62",
+          "Arch": "all",
+          "SrcName": "init-system-helpers",
+          "SrcVersion": "1.62",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "perl-base@5.34.0-3ubuntu1.10"
+          ]
+        },
+        {
+          "ID": "libacl1@2.3.1-1",
+          "Name": "libacl1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libacl1@2.3.1-1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=acl",
+            "UID": "d715c74d682188ab",
+            "BOMRef": "pkg:deb/ubuntu/libacl1@2.3.1-1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=e95c384c2ede03f0\u0026upstream=acl"
+          },
+          "Version": "2.3.1-1",
+          "Arch": "amd64",
+          "SrcName": "libacl1",
+          "SrcVersion": "2.3.1-1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libapt-pkg6.0@2.4.15ubuntu0.1",
+          "Name": "libapt-pkg6.0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libapt-pkg6.0@2.4.15ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=apt",
+            "UID": "cac14ee0a5f14b1a",
+            "BOMRef": "pkg:deb/ubuntu/libapt-pkg6.0@2.4.15ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=2d7c739187fa4e4d\u0026upstream=apt"
+          },
+          "Version": "2.4.15ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libapt-pkg6.0",
+          "SrcVersion": "2.4.15ubuntu0.1",
+          "Licenses": [
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcc-s1@12.3.0-1ubuntu1~22.04.3",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "liblz4-1@1.9.3-2build2",
+            "liblzma5@5.2.5-2ubuntu1.2",
+            "libstdc++6@12.3.0-1ubuntu1~22.04.3",
+            "libsystemd0@249.11-0ubuntu3.23",
+            "libudev1@249.11-0ubuntu3.23",
+            "libxxhash0@0.8.1-1",
+            "libzstd1@1.4.8+dfsg-3build1",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libassuan0@2.5.5-1build1",
+          "Name": "libassuan0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libassuan0@2.5.5-1build1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libassuan",
+            "UID": "12d8cee8184e88c7",
+            "BOMRef": "pkg:deb/ubuntu/libassuan0@2.5.5-1build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=ef019ea4804682bc\u0026upstream=libassuan"
+          },
+          "Version": "2.5.5-1build1",
+          "Arch": "amd64",
+          "SrcName": "libassuan0",
+          "SrcVersion": "2.5.5-1build1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "GAP",
+            "GAP~FSF"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgpg-error0@1.43-3"
+          ]
+        },
+        {
+          "ID": "libattr1@1:2.5.1-1ubuntu0.1",
+          "Name": "libattr1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libattr1@1:2.5.1-1ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=attr",
+            "UID": "8565052b8be99b37",
+            "BOMRef": "pkg:deb/ubuntu/libattr1@1%3A2.5.1-1ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=e323aa1d231473db\u0026upstream=attr"
+          },
+          "Version": "1:2.5.1-1ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libattr1",
+          "SrcVersion": "1:2.5.1-1ubuntu0.1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libaudit-common@1:3.0.7-1ubuntu0.1",
+          "Name": "libaudit-common",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libaudit-common@1:3.0.7-1ubuntu0.1?arch=all\u0026distro=ubuntu-22.04\u0026upstream=audit",
+            "UID": "52baa807de741756",
+            "BOMRef": "pkg:deb/ubuntu/libaudit-common@1%3A3.0.7-1ubuntu0.1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=d35dd18dbcf9f8d7\u0026upstream=audit"
+          },
+          "Version": "1:3.0.7-1ubuntu0.1",
+          "Arch": "all",
+          "SrcName": "libaudit-common",
+          "SrcVersion": "1:3.0.7-1ubuntu0.1",
+          "Licenses": [
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ]
+        },
+        {
+          "ID": "libaudit1@1:3.0.7-1ubuntu0.1",
+          "Name": "libaudit1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libaudit1@1:3.0.7-1ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=audit",
+            "UID": "5974ce38402f16f7",
+            "BOMRef": "pkg:deb/ubuntu/libaudit1@1%3A3.0.7-1ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1e3d93f6d4452ea9\u0026upstream=audit"
+          },
+          "Version": "1:3.0.7-1ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libaudit1",
+          "SrcVersion": "1:3.0.7-1ubuntu0.1",
+          "Licenses": [
+            "GPL-1.0-only",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libaudit-common@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libcap-ng0@0.7.9-2.2build3"
+          ]
+        },
+        {
+          "ID": "libblkid1@2.37.2-4ubuntu3.6",
+          "Name": "libblkid1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libblkid1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux",
+            "UID": "efd7959d023daa3d",
+            "BOMRef": "pkg:deb/ubuntu/libblkid1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=da9e260348c90948\u0026upstream=util-linux"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "libblkid1",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libbrotli1@1.0.9-2ubuntu0.1",
+          "Name": "libbrotli1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libbrotli1@1.0.9-2ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=brotli",
+            "UID": "f5889d1595518a03",
+            "BOMRef": "pkg:deb/ubuntu/libbrotli1@1.0.9-2ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7913f7049d58dde3\u0026upstream=brotli"
+          },
+          "Version": "1.0.9-2ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libbrotli1",
+          "SrcVersion": "1.0.9-2ubuntu0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libbz2-1.0@1.0.8-5ubuntu0.1",
+          "Name": "libbz2-1.0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libbz2-1.0@1.0.8-5ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=bzip2",
+            "UID": "2aacf521c4c4378",
+            "BOMRef": "pkg:deb/ubuntu/libbz2-1.0@1.0.8-5ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=948c552a89b6cb79\u0026upstream=bzip2"
+          },
+          "Version": "1.0.8-5ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libbz2-1.0",
+          "SrcVersion": "1.0.8-5ubuntu0.1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "BSD-variant"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libc-bin@2.35-0ubuntu3.18",
+          "Name": "libc-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libc-bin@2.35-0ubuntu3.18?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=glibc",
+            "UID": "e8f0be6a67edb511",
+            "BOMRef": "pkg:deb/ubuntu/libc-bin@2.35-0ubuntu3.18?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=6dc0a00336c833ce\u0026upstream=glibc"
+          },
+          "Version": "2.35-0ubuntu3.18",
+          "Arch": "amd64",
+          "SrcName": "libc-bin",
+          "SrcVersion": "2.35-0ubuntu3.18",
+          "Licenses": [
+            "sha256:d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libc6@2.35-0ubuntu3.18",
+          "Name": "libc6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libc6@2.35-0ubuntu3.18?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=glibc",
+            "UID": "c36d4f7d4a321f79",
+            "BOMRef": "pkg:deb/ubuntu/libc6@2.35-0ubuntu3.18?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1b830e49a013e27e\u0026upstream=glibc"
+          },
+          "Version": "2.35-0ubuntu3.18",
+          "Arch": "amd64",
+          "SrcName": "libc6",
+          "SrcVersion": "2.35-0ubuntu3.18",
+          "Licenses": [
+            "sha256:d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265"
+          ],
+          "DependsOn": [
+            "libcrypt1@1:4.4.27-1",
+            "libgcc-s1@12.3.0-1ubuntu1~22.04.3"
+          ]
+        },
+        {
+          "ID": "libcap-ng0@0.7.9-2.2build3",
+          "Name": "libcap-ng0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libcap-ng0@0.7.9-2.2build3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libcap-ng",
+            "UID": "7c4815d911d796b2",
+            "BOMRef": "pkg:deb/ubuntu/libcap-ng0@0.7.9-2.2build3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1859f0aac6e234ae\u0026upstream=libcap-ng"
+          },
+          "Version": "0.7.9-2.2build3",
+          "Arch": "amd64",
+          "SrcName": "libcap-ng0",
+          "SrcVersion": "0.7.9-2.2build3",
+          "Licenses": [
+            "sha256:8cdc2d0eeeb4ed84963c58be27389b148e830ce5ec42c2598cf194721d0430ec"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libcap2@1:2.44-1ubuntu0.22.04.3",
+          "Name": "libcap2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libcap2@1:2.44-1ubuntu0.22.04.3?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "db49d490fdc73f58",
+            "BOMRef": "pkg:deb/ubuntu/libcap2@1%3A2.44-1ubuntu0.22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=1334a07cb00c6f82"
+          },
+          "Version": "1:2.44-1ubuntu0.22.04.3",
+          "Arch": "amd64",
+          "SrcName": "libcap2",
+          "SrcVersion": "1:2.44-1ubuntu0.22.04.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libcom-err2@1.46.5-2ubuntu1.2",
+          "Name": "libcom-err2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libcom-err2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=e2fsprogs",
+            "UID": "468fd73f95855189",
+            "BOMRef": "pkg:deb/ubuntu/libcom-err2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=a2c6590d8cefa93b\u0026upstream=e2fsprogs"
+          },
+          "Version": "1.46.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "libcom-err2",
+          "SrcVersion": "1.46.5-2ubuntu1.2",
+          "Licenses": [
+            "sha256:9e3a4384b6d8d2358d44103f62bcd948328b3f8a63a1a6baa66abeb43302d581"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libcrypt1@1:4.4.27-1",
+          "Name": "libcrypt1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libcrypt1@1:4.4.27-1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libxcrypt",
+            "UID": "c051e1663c185fb2",
+            "BOMRef": "pkg:deb/ubuntu/libcrypt1@1%3A4.4.27-1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=14de0cf8dbc61d04\u0026upstream=libxcrypt"
+          },
+          "Version": "1:4.4.27-1",
+          "Arch": "amd64",
+          "SrcName": "libcrypt1",
+          "SrcVersion": "1:4.4.27-1",
+          "Licenses": [
+            "sha256:5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libcurl4@7.81.0-1ubuntu1.30",
+          "Name": "libcurl4",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libcurl4@7.81.0-1ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=curl",
+            "UID": "de922ba801e3a6f7",
+            "BOMRef": "pkg:deb/ubuntu/libcurl4@7.81.0-1ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=a7a46d0bc9108cb8\u0026upstream=curl"
+          },
+          "Version": "7.81.0-1ubuntu1.30",
+          "Arch": "amd64",
+          "SrcName": "libcurl4",
+          "SrcVersion": "7.81.0-1ubuntu1.30",
+          "Licenses": [
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "ISC",
+            "curl",
+            "other",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libbrotli1@1.0.9-2ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgssapi-krb5-2@1.19.2-2ubuntu0.10",
+            "libidn2-0@2.3.2-2build1",
+            "libldap-2.5-0@2.5.20+dfsg-0ubuntu0.22.04.1",
+            "libnghttp2-14@1.43.0-1ubuntu0.4",
+            "libpsl5@0.21.0-1.2build2",
+            "librtmp1@2.4+20151223.gitfa8646d.1-2build4",
+            "libssh-4@0.9.6-2ubuntu0.22.04.8",
+            "libssl3@3.0.2-0ubuntu1.30",
+            "libzstd1@1.4.8+dfsg-3build1",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libdb5.3@5.3.28+dfsg1-0.8ubuntu3",
+          "Name": "libdb5.3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libdb5.3@5.3.28%2Bdfsg1-0.8ubuntu3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=db5.3",
+            "UID": "f100776e1d4fd36b",
+            "BOMRef": "pkg:deb/ubuntu/libdb5.3@5.3.28%2Bdfsg1-0.8ubuntu3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=c0507b9a2512e660\u0026upstream=db5.3"
+          },
+          "Version": "5.3.28+dfsg1-0.8ubuntu3",
+          "Arch": "amd64",
+          "SrcName": "libdb5.3",
+          "SrcVersion": "5.3.28+dfsg1-0.8ubuntu3",
+          "Licenses": [
+            "sha256:b3bbc6fbb3f2a0e6a487e953eb8c3cc4bdb6f4150f7f51d20b1e9a3c8ef92d3d"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libdebconfclient0@0.261ubuntu1",
+          "Name": "libdebconfclient0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libdebconfclient0@0.261ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=cdebconf",
+            "UID": "c6ec9c7e2d149fe9",
+            "BOMRef": "pkg:deb/ubuntu/libdebconfclient0@0.261ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=daf8c12db72b97e0\u0026upstream=cdebconf"
+          },
+          "Version": "0.261ubuntu1",
+          "Arch": "amd64",
+          "SrcName": "libdebconfclient0",
+          "SrcVersion": "0.261ubuntu1",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libexpat1@2.4.7-1ubuntu0.9",
+          "Name": "libexpat1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libexpat1@2.4.7-1ubuntu0.9?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=expat",
+            "UID": "d3b5b366f33d219e",
+            "BOMRef": "pkg:deb/ubuntu/libexpat1@2.4.7-1ubuntu0.9?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=eb063fad39d765f5\u0026upstream=expat"
+          },
+          "Version": "2.4.7-1ubuntu0.9",
+          "Arch": "amd64",
+          "SrcName": "libexpat1",
+          "SrcVersion": "2.4.7-1ubuntu0.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libext2fs2@1.46.5-2ubuntu1.2",
+          "Name": "libext2fs2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libext2fs2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=e2fsprogs",
+            "UID": "b1a2f7c13018b74f",
+            "BOMRef": "pkg:deb/ubuntu/libext2fs2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9c2a662a8eecfd07\u0026upstream=e2fsprogs"
+          },
+          "Version": "1.46.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "libext2fs2",
+          "SrcVersion": "1.46.5-2ubuntu1.2",
+          "Licenses": [
+            "sha256:b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libffi8@3.4.2-4",
+          "Name": "libffi8",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libffi8@3.4.2-4?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libffi",
+            "UID": "8994605a4933d6aa",
+            "BOMRef": "pkg:deb/ubuntu/libffi8@3.4.2-4?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=532514201260e0c9\u0026upstream=libffi"
+          },
+          "Version": "3.4.2-4",
+          "Arch": "amd64",
+          "SrcName": "libffi8",
+          "SrcVersion": "3.4.2-4",
+          "Licenses": [
+            "sha256:7258c8acc378030d8dbe1fcdf394e915769fa31dcbaf3d2991d9a79891f3bcdc"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libfontconfig1@2.13.1-4.2ubuntu5",
+          "Name": "libfontconfig1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libfontconfig1@2.13.1-4.2ubuntu5?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=fontconfig",
+            "UID": "4db7b3b3cf8c043c",
+            "BOMRef": "pkg:deb/ubuntu/libfontconfig1@2.13.1-4.2ubuntu5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=36a9879df5a22129\u0026upstream=fontconfig"
+          },
+          "Version": "2.13.1-4.2ubuntu5",
+          "Arch": "amd64",
+          "SrcName": "libfontconfig1",
+          "SrcVersion": "2.13.1-4.2ubuntu5",
+          "Licenses": [
+            "HPND-sell-variant"
+          ],
+          "DependsOn": [
+            "fontconfig-config@2.13.1-4.2ubuntu5",
+            "libc6@2.35-0ubuntu3.18",
+            "libexpat1@2.4.7-1ubuntu0.9",
+            "libfreetype6@2.11.1+dfsg-1ubuntu0.4",
+            "libuuid1@2.37.2-4ubuntu3.6"
+          ]
+        },
+        {
+          "ID": "libfreetype6@2.11.1+dfsg-1ubuntu0.4",
+          "Name": "libfreetype6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libfreetype6@2.11.1%2Bdfsg-1ubuntu0.4?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=freetype",
+            "UID": "4dd65043d4d3ed47",
+            "BOMRef": "pkg:deb/ubuntu/libfreetype6@2.11.1%2Bdfsg-1ubuntu0.4?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9dd545fa9276e38d\u0026upstream=freetype"
+          },
+          "Version": "2.11.1+dfsg-1ubuntu0.4",
+          "Arch": "amd64",
+          "SrcName": "libfreetype6",
+          "SrcVersion": "2.11.1+dfsg-1ubuntu0.4",
+          "Licenses": [
+            "BSD-3-Clause",
+            "BSL-1.0",
+            "FSFAP",
+            "FTL",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "MIT",
+            "Zlib",
+            "OpenGroup-BSD-like",
+            "Public-Domain"
+          ],
+          "DependsOn": [
+            "libbrotli1@1.0.9-2ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libpng16-16@1.6.37-3ubuntu0.7",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libgcc-s1@12.3.0-1ubuntu1~22.04.3",
+          "Name": "libgcc-s1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gcc-12",
+            "UID": "e93d4c8ffdf3d0b1",
+            "BOMRef": "pkg:deb/ubuntu/libgcc-s1@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=bf99fb83571acbae\u0026upstream=gcc-12"
+          },
+          "Version": "12.3.0-1ubuntu1~22.04.3",
+          "Arch": "amd64",
+          "SrcName": "libgcc-s1",
+          "SrcVersion": "12.3.0-1ubuntu1~22.04.3",
+          "Licenses": [
+            "sha256:da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3"
+          ],
+          "DependsOn": [
+            "gcc-12-base@12.3.0-1ubuntu1~22.04.3",
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libgcrypt20@1.9.4-3ubuntu3.3",
+          "Name": "libgcrypt20",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgcrypt20@1.9.4-3ubuntu3.3?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "44ab603145408714",
+            "BOMRef": "pkg:deb/ubuntu/libgcrypt20@1.9.4-3ubuntu3.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=f0911e6f162c6a00"
+          },
+          "Version": "1.9.4-3ubuntu3.3",
+          "Arch": "amd64",
+          "SrcName": "libgcrypt20",
+          "SrcVersion": "1.9.4-3ubuntu3.3",
+          "Licenses": [
+            "sha256:8bf0ea526b7b497bf7b31842e799c37caa69090cc53fd080c76403cc8b79f659"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgpg-error0@1.43-3"
+          ]
+        },
+        {
+          "ID": "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+          "Name": "libgmp10",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgmp10@2:6.2.1%2Bdfsg-3ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gmp",
+            "UID": "dd15bedae6ae94be",
+            "BOMRef": "pkg:deb/ubuntu/libgmp10@2%3A6.2.1%2Bdfsg-3ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=56cc97955224e8a8\u0026upstream=gmp"
+          },
+          "Version": "2:6.2.1+dfsg-3ubuntu1",
+          "Arch": "amd64",
+          "SrcName": "libgmp10",
+          "SrcVersion": "2:6.2.1+dfsg-3ubuntu1",
+          "Licenses": [
+            "sha256:f73f781beb9f85b3f921f9bf540fc89d6eff9e20689ef9323ce510d077a30878"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libgnutls30@3.7.3-4ubuntu1.9",
+          "Name": "libgnutls30",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgnutls30@3.7.3-4ubuntu1.9?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gnutls28",
+            "UID": "f505fcbe76b59637",
+            "BOMRef": "pkg:deb/ubuntu/libgnutls30@3.7.3-4ubuntu1.9?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=f5bfc3162dc74485\u0026upstream=gnutls28"
+          },
+          "Version": "3.7.3-4ubuntu1.9",
+          "Arch": "amd64",
+          "SrcName": "libgnutls30",
+          "SrcVersion": "3.7.3-4ubuntu1.9",
+          "Licenses": [
+            "sha256:c2a08ee31ea9f0a4fc0f4d590c5481f5b7fc2d325b04ae74c719fa7894dcbdd7"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+            "libhogweed6@3.7.3-1build2",
+            "libidn2-0@2.3.2-2build1",
+            "libnettle8@3.7.3-1build2",
+            "libp11-kit0@0.24.0-6ubuntu0.1",
+            "libtasn1-6@4.18.0-4ubuntu0.2",
+            "libunistring2@1.0-1"
+          ]
+        },
+        {
+          "ID": "libgpg-error0@1.43-3",
+          "Name": "libgpg-error0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgpg-error0@1.43-3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libgpg-error",
+            "UID": "4008f2eea9f0828c",
+            "BOMRef": "pkg:deb/ubuntu/libgpg-error0@1.43-3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=c852466b338722ec\u0026upstream=libgpg-error"
+          },
+          "Version": "1.43-3",
+          "Arch": "amd64",
+          "SrcName": "libgpg-error0",
+          "SrcVersion": "1.43-3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "g10-permissive"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libgssapi-krb5-2@1.19.2-2ubuntu0.10",
+          "Name": "libgssapi-krb5-2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgssapi-krb5-2@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=krb5",
+            "UID": "df7006a501494bf0",
+            "BOMRef": "pkg:deb/ubuntu/libgssapi-krb5-2@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=f087f9fbd1bed502\u0026upstream=krb5"
+          },
+          "Version": "1.19.2-2ubuntu0.10",
+          "Arch": "amd64",
+          "SrcName": "libgssapi-krb5-2",
+          "SrcVersion": "1.19.2-2ubuntu0.10",
+          "Licenses": [
+            "sha256:4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcom-err2@1.46.5-2ubuntu1.2",
+            "libk5crypto3@1.19.2-2ubuntu0.10",
+            "libkrb5-3@1.19.2-2ubuntu0.10",
+            "libkrb5support0@1.19.2-2ubuntu0.10"
+          ]
+        },
+        {
+          "ID": "libhogweed6@3.7.3-1build2",
+          "Name": "libhogweed6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libhogweed6@3.7.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=nettle",
+            "UID": "ea4a15a5ba8a1d1d",
+            "BOMRef": "pkg:deb/ubuntu/libhogweed6@3.7.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=05ac6df5a18ee925\u0026upstream=nettle"
+          },
+          "Version": "3.7.3-1build2",
+          "Arch": "amd64",
+          "SrcName": "libhogweed6",
+          "SrcVersion": "3.7.3-1build2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "GAP",
+            "GPL",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+            "libnettle8@3.7.3-1build2"
+          ]
+        },
+        {
+          "ID": "libidn2-0@2.3.2-2build1",
+          "Name": "libidn2-0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libidn2-0@2.3.2-2build1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libidn2",
+            "UID": "fa618cef8f5a838e",
+            "BOMRef": "pkg:deb/ubuntu/libidn2-0@2.3.2-2build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=a1a86ab7d38659de\u0026upstream=libidn2"
+          },
+          "Version": "2.3.2-2build1",
+          "Arch": "amd64",
+          "SrcName": "libidn2-0",
+          "SrcVersion": "2.3.2-2build1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "Unicode"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libunistring2@1.0-1"
+          ]
+        },
+        {
+          "ID": "libk5crypto3@1.19.2-2ubuntu0.10",
+          "Name": "libk5crypto3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libk5crypto3@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=krb5",
+            "UID": "1c94dbed65e60ffc",
+            "BOMRef": "pkg:deb/ubuntu/libk5crypto3@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0fc3ed04e20fb9bc\u0026upstream=krb5"
+          },
+          "Version": "1.19.2-2ubuntu0.10",
+          "Arch": "amd64",
+          "SrcName": "libk5crypto3",
+          "SrcVersion": "1.19.2-2ubuntu0.10",
+          "Licenses": [
+            "sha256:4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libkrb5support0@1.19.2-2ubuntu0.10"
+          ]
+        },
+        {
+          "ID": "libkeyutils1@1.6.1-2ubuntu3",
+          "Name": "libkeyutils1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libkeyutils1@1.6.1-2ubuntu3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=keyutils",
+            "UID": "d59c75fe9be2169e",
+            "BOMRef": "pkg:deb/ubuntu/libkeyutils1@1.6.1-2ubuntu3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=4188bd847939ca93\u0026upstream=keyutils"
+          },
+          "Version": "1.6.1-2ubuntu3",
+          "Arch": "amd64",
+          "SrcName": "libkeyutils1",
+          "SrcVersion": "1.6.1-2ubuntu3",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libkrb5-3@1.19.2-2ubuntu0.10",
+          "Name": "libkrb5-3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libkrb5-3@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=krb5",
+            "UID": "77d27bd007be8d0b",
+            "BOMRef": "pkg:deb/ubuntu/libkrb5-3@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d6cd17498aa40096\u0026upstream=krb5"
+          },
+          "Version": "1.19.2-2ubuntu0.10",
+          "Arch": "amd64",
+          "SrcName": "libkrb5-3",
+          "SrcVersion": "1.19.2-2ubuntu0.10",
+          "Licenses": [
+            "sha256:4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcom-err2@1.46.5-2ubuntu1.2",
+            "libk5crypto3@1.19.2-2ubuntu0.10",
+            "libkeyutils1@1.6.1-2ubuntu3",
+            "libkrb5support0@1.19.2-2ubuntu0.10",
+            "libssl3@3.0.2-0ubuntu1.30"
+          ]
+        },
+        {
+          "ID": "libkrb5support0@1.19.2-2ubuntu0.10",
+          "Name": "libkrb5support0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libkrb5support0@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=krb5",
+            "UID": "83ad8f5b4016e064",
+            "BOMRef": "pkg:deb/ubuntu/libkrb5support0@1.19.2-2ubuntu0.10?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7a328d7e5bacac2d\u0026upstream=krb5"
+          },
+          "Version": "1.19.2-2ubuntu0.10",
+          "Arch": "amd64",
+          "SrcName": "libkrb5support0",
+          "SrcVersion": "1.19.2-2ubuntu0.10",
+          "Licenses": [
+            "sha256:4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libksba8@1.6.0-2ubuntu0.2",
+          "Name": "libksba8",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libksba8@1.6.0-2ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libksba",
+            "UID": "5c3de86e9b471151",
+            "BOMRef": "pkg:deb/ubuntu/libksba8@1.6.0-2ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=a6ddc1d168146f91\u0026upstream=libksba"
+          },
+          "Version": "1.6.0-2ubuntu0.2",
+          "Arch": "amd64",
+          "SrcName": "libksba8",
+          "SrcVersion": "1.6.0-2ubuntu0.2",
+          "Licenses": [
+            "sha256:b84c864ba35df1f3160ad00a4e4ee32e8a95783c3d3604301b2909163ff198cf"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgpg-error0@1.43-3"
+          ]
+        },
+        {
+          "ID": "libldap-2.5-0@2.5.20+dfsg-0ubuntu0.22.04.1",
+          "Name": "libldap-2.5-0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libldap-2.5-0@2.5.20%2Bdfsg-0ubuntu0.22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=openldap",
+            "UID": "eed78eefb527675c",
+            "BOMRef": "pkg:deb/ubuntu/libldap-2.5-0@2.5.20%2Bdfsg-0ubuntu0.22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=70a8564a252d10ce\u0026upstream=openldap"
+          },
+          "Version": "2.5.20+dfsg-0ubuntu0.22.04.1",
+          "Arch": "amd64",
+          "SrcName": "libldap-2.5-0",
+          "SrcVersion": "2.5.20+dfsg-0ubuntu0.22.04.1",
+          "Licenses": [
+            "sha256:0690f1ee382f98e95b446743db55395641d5e258de65939e9cb1c660d67a43a8"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgnutls30@3.7.3-4ubuntu1.9",
+            "libsasl2-2@2.1.27+dfsg2-3ubuntu1.2"
+          ]
+        },
+        {
+          "ID": "liblz4-1@1.9.3-2build2",
+          "Name": "liblz4-1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/liblz4-1@1.9.3-2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=lz4",
+            "UID": "df8b52157c3184b7",
+            "BOMRef": "pkg:deb/ubuntu/liblz4-1@1.9.3-2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d2cb685a7cc24d36\u0026upstream=lz4"
+          },
+          "Version": "1.9.3-2build2",
+          "Arch": "amd64",
+          "SrcName": "liblz4-1",
+          "SrcVersion": "1.9.3-2build2",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "liblzma5@5.2.5-2ubuntu1.2",
+          "Name": "liblzma5",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/liblzma5@5.2.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=xz-utils",
+            "UID": "79aedcbf744297a6",
+            "BOMRef": "pkg:deb/ubuntu/liblzma5@5.2.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=2f6d171fd88b2fbf\u0026upstream=xz-utils"
+          },
+          "Version": "5.2.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "liblzma5",
+          "SrcVersion": "5.2.5-2ubuntu1.2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "LGPL-2.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Autoconf",
+            "PD",
+            "PD-debian",
+            "config-h",
+            "noderivs",
+            "permissive-fsf",
+            "permissive-nowarranty",
+            "probably-PD"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libmount1@2.37.2-4ubuntu3.6",
+          "Name": "libmount1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libmount1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux",
+            "UID": "d2436acecff3cdaa",
+            "BOMRef": "pkg:deb/ubuntu/libmount1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9f3593fa62b47943\u0026upstream=util-linux"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "libmount1",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libblkid1@2.37.2-4ubuntu3.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "libncurses6@6.3-2ubuntu0.3",
+          "Name": "libncurses6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libncurses6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=ncurses",
+            "UID": "f7d82f9e03a6549b",
+            "BOMRef": "pkg:deb/ubuntu/libncurses6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=2be7c9063e0b4c5b\u0026upstream=ncurses"
+          },
+          "Version": "6.3-2ubuntu0.3",
+          "Arch": "amd64",
+          "SrcName": "libncurses6",
+          "SrcVersion": "6.3-2ubuntu0.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libtinfo6@6.3-2ubuntu0.3"
+          ]
+        },
+        {
+          "ID": "libncursesw6@6.3-2ubuntu0.3",
+          "Name": "libncursesw6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libncursesw6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=ncurses",
+            "UID": "ca6820937fd5e57a",
+            "BOMRef": "pkg:deb/ubuntu/libncursesw6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=761b8725e80bb6f9\u0026upstream=ncurses"
+          },
+          "Version": "6.3-2ubuntu0.3",
+          "Arch": "amd64",
+          "SrcName": "libncursesw6",
+          "SrcVersion": "6.3-2ubuntu0.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libtinfo6@6.3-2ubuntu0.3"
+          ]
+        },
+        {
+          "ID": "libnettle8@3.7.3-1build2",
+          "Name": "libnettle8",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libnettle8@3.7.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=nettle",
+            "UID": "3f9f1b7726bdd92d",
+            "BOMRef": "pkg:deb/ubuntu/libnettle8@3.7.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0d78fa8d3df519cb\u0026upstream=nettle"
+          },
+          "Version": "3.7.3-1build2",
+          "Arch": "amd64",
+          "SrcName": "libnettle8",
+          "SrcVersion": "3.7.3-1build2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-3.0-or-later",
+            "Expat",
+            "GAP",
+            "GPL",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libnghttp2-14@1.43.0-1ubuntu0.4",
+          "Name": "libnghttp2-14",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libnghttp2-14@1.43.0-1ubuntu0.4?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=nghttp2",
+            "UID": "27d8361bbb98a688",
+            "BOMRef": "pkg:deb/ubuntu/libnghttp2-14@1.43.0-1ubuntu0.4?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=6953a4917b87ed29\u0026upstream=nghttp2"
+          },
+          "Version": "1.43.0-1ubuntu0.4",
+          "Arch": "amd64",
+          "SrcName": "libnghttp2-14",
+          "SrcVersion": "1.43.0-1ubuntu0.4",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "MIT",
+            "Expat",
+            "SIL-OFL-1.1",
+            "all-permissive"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libnpth0@1.6-3build2",
+          "Name": "libnpth0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libnpth0@1.6-3build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=npth",
+            "UID": "f1cfac12da996504",
+            "BOMRef": "pkg:deb/ubuntu/libnpth0@1.6-3build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=33dc405ff2b809f1\u0026upstream=npth"
+          },
+          "Version": "1.6-3build2",
+          "Arch": "amd64",
+          "SrcName": "libnpth0",
+          "SrcVersion": "1.6-3build2",
+          "Licenses": [
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libnsl2@1.3.0-2build2",
+          "Name": "libnsl2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libnsl2@1.3.0-2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libnsl",
+            "UID": "eeee2948824d659a",
+            "BOMRef": "pkg:deb/ubuntu/libnsl2@1.3.0-2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=5065187d8ffd2264\u0026upstream=libnsl"
+          },
+          "Version": "1.3.0-2build2",
+          "Arch": "amd64",
+          "SrcName": "libnsl2",
+          "SrcVersion": "1.3.0-2build2",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-3.0-only",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "MIT",
+            "GPL-2+-autoconf-exception",
+            "GPL-2+-libtool-exception",
+            "GPL-3+-autoconf-exception",
+            "permissive-autoconf-m4",
+            "permissive-autoconf-m4-no-warranty",
+            "permissive-configure",
+            "permissive-fsf",
+            "permissive-makefile-in"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libtirpc3@1.3.2-2ubuntu0.1"
+          ]
+        },
+        {
+          "ID": "libp11-kit0@0.24.0-6ubuntu0.1",
+          "Name": "libp11-kit0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libp11-kit0@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=p11-kit",
+            "UID": "9ca870d9aca1bf",
+            "BOMRef": "pkg:deb/ubuntu/libp11-kit0@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=71bd04fb9f6d7101\u0026upstream=p11-kit"
+          },
+          "Version": "0.24.0-6ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libp11-kit0",
+          "SrcVersion": "0.24.0-6ubuntu0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "ISC",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "ISC+IBM",
+            "permissive-like-automake-output",
+            "same-as-rest-of-p11kit"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libffi8@3.4.2-4"
+          ]
+        },
+        {
+          "ID": "libpam-modules@1.4.0-11ubuntu2.8",
+          "Name": "libpam-modules",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpam-modules@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pam",
+            "UID": "7eefb113f07c5ff6",
+            "BOMRef": "pkg:deb/ubuntu/libpam-modules@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9b9d6818b48d5f0d\u0026upstream=pam"
+          },
+          "Version": "1.4.0-11ubuntu2.8",
+          "Arch": "amd64",
+          "SrcName": "libpam-modules",
+          "SrcVersion": "1.4.0-11ubuntu2.8",
+          "Licenses": [
+            "sha256:7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1",
+            "libdb5.3@5.3.28+dfsg1-0.8ubuntu3",
+            "libnsl2@1.3.0-2build2",
+            "libpam-modules-bin@1.4.0-11ubuntu2.8",
+            "libpam0g@1.4.0-11ubuntu2.8",
+            "libselinux1@3.3-1build2",
+            "libtirpc3@1.3.2-2ubuntu0.1"
+          ]
+        },
+        {
+          "ID": "libpam-modules-bin@1.4.0-11ubuntu2.8",
+          "Name": "libpam-modules-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpam-modules-bin@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pam",
+            "UID": "117d5dad411873e9",
+            "BOMRef": "pkg:deb/ubuntu/libpam-modules-bin@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=de4cace113055129\u0026upstream=pam"
+          },
+          "Version": "1.4.0-11ubuntu2.8",
+          "Arch": "amd64",
+          "SrcName": "libpam-modules-bin",
+          "SrcVersion": "1.4.0-11ubuntu2.8",
+          "Licenses": [
+            "sha256:7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e"
+          ],
+          "DependsOn": [
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1",
+            "libpam0g@1.4.0-11ubuntu2.8",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "libpam-runtime@1.4.0-11ubuntu2.8",
+          "Name": "libpam-runtime",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpam-runtime@1.4.0-11ubuntu2.8?arch=all\u0026distro=ubuntu-22.04\u0026upstream=pam",
+            "UID": "39c2628868d89280",
+            "BOMRef": "pkg:deb/ubuntu/libpam-runtime@1.4.0-11ubuntu2.8?arch=all\u0026distro=ubuntu-22.04\u0026package-id=07a9e887e968314a\u0026upstream=pam"
+          },
+          "Version": "1.4.0-11ubuntu2.8",
+          "Arch": "all",
+          "SrcName": "libpam-runtime",
+          "SrcVersion": "1.4.0-11ubuntu2.8",
+          "Licenses": [
+            "sha256:7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "libpam-modules@1.4.0-11ubuntu2.8"
+          ]
+        },
+        {
+          "ID": "libpam0g@1.4.0-11ubuntu2.8",
+          "Name": "libpam0g",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpam0g@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pam",
+            "UID": "dd44583c988d5dc2",
+            "BOMRef": "pkg:deb/ubuntu/libpam0g@1.4.0-11ubuntu2.8?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0d0c2cabc3933d71\u0026upstream=pam"
+          },
+          "Version": "1.4.0-11ubuntu2.8",
+          "Arch": "amd64",
+          "SrcName": "libpam0g",
+          "SrcVersion": "1.4.0-11ubuntu2.8",
+          "Licenses": [
+            "sha256:7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libpcre2-8-0@10.39-3ubuntu0.2",
+          "Name": "libpcre2-8-0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpcre2-8-0@10.39-3ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pcre2",
+            "UID": "4bbfc6b799391203",
+            "BOMRef": "pkg:deb/ubuntu/libpcre2-8-0@10.39-3ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0cc40b5a935fd0e2\u0026upstream=pcre2"
+          },
+          "Version": "10.39-3ubuntu0.2",
+          "Arch": "amd64",
+          "SrcName": "libpcre2-8-0",
+          "SrcVersion": "10.39-3ubuntu0.2",
+          "Licenses": [
+            "sha256:f65dae37239e4d61a1bdeaf2ded76b8569d012a054aa042233b78615e7a83210"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libpcre3@2:8.39-13ubuntu0.22.04.1",
+          "Name": "libpcre3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpcre3@2:8.39-13ubuntu0.22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pcre3",
+            "UID": "314d65bfc3041374",
+            "BOMRef": "pkg:deb/ubuntu/libpcre3@2%3A8.39-13ubuntu0.22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=eb0887c55bed3626\u0026upstream=pcre3"
+          },
+          "Version": "2:8.39-13ubuntu0.22.04.1",
+          "Arch": "amd64",
+          "SrcName": "libpcre3",
+          "SrcVersion": "2:8.39-13ubuntu0.22.04.1",
+          "Licenses": [
+            "sha256:ac9276490d2fa167442ae1aae33926514ad10c8886baa40046c5e367fccc5938"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libpng16-16@1.6.37-3ubuntu0.7",
+          "Name": "libpng16-16",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpng16-16@1.6.37-3ubuntu0.7?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libpng1.6",
+            "UID": "a4193e3d938e5039",
+            "BOMRef": "pkg:deb/ubuntu/libpng16-16@1.6.37-3ubuntu0.7?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=19915fefc176c4c8\u0026upstream=libpng1.6"
+          },
+          "Version": "1.6.37-3ubuntu0.7",
+          "Arch": "amd64",
+          "SrcName": "libpng16-16",
+          "SrcVersion": "1.6.37-3ubuntu0.7",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "Libpng",
+            "BSD-like-with-advertising-clause",
+            "expat"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libprocps8@2:3.3.17-6ubuntu2.1",
+          "Name": "libprocps8",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libprocps8@2:3.3.17-6ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=procps",
+            "UID": "78132402c943da4b",
+            "BOMRef": "pkg:deb/ubuntu/libprocps8@2%3A3.3.17-6ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=38aedcc197018bc3\u0026upstream=procps"
+          },
+          "Version": "2:3.3.17-6ubuntu2.1",
+          "Arch": "amd64",
+          "SrcName": "libprocps8",
+          "SrcVersion": "2:3.3.17-6ubuntu2.1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libsystemd0@249.11-0ubuntu3.23"
+          ]
+        },
+        {
+          "ID": "libpsl5@0.21.0-1.2build2",
+          "Name": "libpsl5",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libpsl5@0.21.0-1.2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libpsl",
+            "UID": "8ce2aa7dc137ee60",
+            "BOMRef": "pkg:deb/ubuntu/libpsl5@0.21.0-1.2build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0110de1194c2af1f\u0026upstream=libpsl"
+          },
+          "Version": "0.21.0-1.2build2",
+          "Arch": "amd64",
+          "SrcName": "libpsl5",
+          "SrcVersion": "0.21.0-1.2build2",
+          "Licenses": [
+            "MIT",
+            "Chromium"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libidn2-0@2.3.2-2build1",
+            "libunistring2@1.0-1"
+          ]
+        },
+        {
+          "ID": "libreadline8@8.1.2-1",
+          "Name": "libreadline8",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libreadline8@8.1.2-1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=readline",
+            "UID": "914cbf474f8b1639",
+            "BOMRef": "pkg:deb/ubuntu/libreadline8@8.1.2-1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d658b27ea677b0be\u0026upstream=readline"
+          },
+          "Version": "8.1.2-1",
+          "Arch": "amd64",
+          "SrcName": "libreadline8",
+          "SrcVersion": "8.1.2-1",
+          "Licenses": [
+            "sha256:3a3174c995a17c797069650c273120b145bc26157eed25ad6bd1be18a25d1096"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libtinfo6@6.3-2ubuntu0.3",
+            "readline-common@8.1.2-1"
+          ]
+        },
+        {
+          "ID": "librtmp1@2.4+20151223.gitfa8646d.1-2build4",
+          "Name": "librtmp1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/librtmp1@2.4%2B20151223.gitfa8646d.1-2build4?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=rtmpdump",
+            "UID": "15588fc30513a1db",
+            "BOMRef": "pkg:deb/ubuntu/librtmp1@2.4%2B20151223.gitfa8646d.1-2build4?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9fe1351ffea2d8cc\u0026upstream=rtmpdump"
+          },
+          "Version": "2.4+20151223.gitfa8646d.1-2build4",
+          "Arch": "amd64",
+          "SrcName": "librtmp1",
+          "SrcVersion": "2.4+20151223.gitfa8646d.1-2build4",
+          "Licenses": [
+            "sha256:4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+            "libgnutls30@3.7.3-4ubuntu1.9",
+            "libhogweed6@3.7.3-1build2",
+            "libnettle8@3.7.3-1build2",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libsasl2-2@2.1.27+dfsg2-3ubuntu1.2",
+          "Name": "libsasl2-2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsasl2-2@2.1.27%2Bdfsg2-3ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=cyrus-sasl2",
+            "UID": "52bef784e6ebcbc0",
+            "BOMRef": "pkg:deb/ubuntu/libsasl2-2@2.1.27%2Bdfsg2-3ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=9a8920f38e2db7cb\u0026upstream=cyrus-sasl2"
+          },
+          "Version": "2.1.27+dfsg2-3ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "libsasl2-2",
+          "SrcVersion": "2.1.27+dfsg2-3ubuntu1.2",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "BSD-4-Clause-UC",
+            "FSFULLR",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "MIT-CMU",
+            "OpenSSL",
+            "RSA-MD",
+            "BSD-2.2-clause",
+            "BSD-3-clause-JANET",
+            "BSD-3-clause-PADL",
+            "IBM-as-is",
+            "MIT-Export",
+            "MIT-OpenVision",
+            "OpenLDAP",
+            "SSLeay"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libsasl2-modules-db@2.1.27+dfsg2-3ubuntu1.2"
+          ]
+        },
+        {
+          "ID": "libsasl2-modules-db@2.1.27+dfsg2-3ubuntu1.2",
+          "Name": "libsasl2-modules-db",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsasl2-modules-db@2.1.27%2Bdfsg2-3ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=cyrus-sasl2",
+            "UID": "38d1eb9f64814481",
+            "BOMRef": "pkg:deb/ubuntu/libsasl2-modules-db@2.1.27%2Bdfsg2-3ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=c89aa9950bf2e04b\u0026upstream=cyrus-sasl2"
+          },
+          "Version": "2.1.27+dfsg2-3ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "libsasl2-modules-db",
+          "SrcVersion": "2.1.27+dfsg2-3ubuntu1.2",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "BSD-4-Clause-UC",
+            "FSFULLR",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "MIT-CMU",
+            "OpenSSL",
+            "RSA-MD",
+            "BSD-2.2-clause",
+            "BSD-3-clause-JANET",
+            "BSD-3-clause-PADL",
+            "IBM-as-is",
+            "MIT-Export",
+            "MIT-OpenVision",
+            "OpenLDAP",
+            "SSLeay"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libdb5.3@5.3.28+dfsg1-0.8ubuntu3"
+          ]
+        },
+        {
+          "ID": "libseccomp2@2.5.3-2ubuntu3~22.04.1",
+          "Name": "libseccomp2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libseccomp2@2.5.3-2ubuntu3~22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libseccomp",
+            "UID": "af1b5222d86fb0f2",
+            "BOMRef": "pkg:deb/ubuntu/libseccomp2@2.5.3-2ubuntu3~22.04.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=3a9adbb846c7ca3c\u0026upstream=libseccomp"
+          },
+          "Version": "2.5.3-2ubuntu3~22.04.1",
+          "Arch": "amd64",
+          "SrcName": "libseccomp2",
+          "SrcVersion": "2.5.3-2ubuntu3~22.04.1",
+          "Licenses": [
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libselinux1@3.3-1build2",
+          "Name": "libselinux1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libselinux1@3.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libselinux",
+            "UID": "c431e03a1c82c7f5",
+            "BOMRef": "pkg:deb/ubuntu/libselinux1@3.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7bd0407cd0b1489e\u0026upstream=libselinux"
+          },
+          "Version": "3.3-1build2",
+          "Arch": "amd64",
+          "SrcName": "libselinux1",
+          "SrcVersion": "3.3-1build2",
+          "Licenses": [
+            "sha256:641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libpcre2-8-0@10.39-3ubuntu0.2"
+          ]
+        },
+        {
+          "ID": "libsemanage-common@3.3-1build2",
+          "Name": "libsemanage-common",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsemanage-common@3.3-1build2?arch=all\u0026distro=ubuntu-22.04\u0026upstream=libsemanage",
+            "UID": "5eef0581d9ad074f",
+            "BOMRef": "pkg:deb/ubuntu/libsemanage-common@3.3-1build2?arch=all\u0026distro=ubuntu-22.04\u0026package-id=c980a3265dafe30e\u0026upstream=libsemanage"
+          },
+          "Version": "3.3-1build2",
+          "Arch": "all",
+          "SrcName": "libsemanage-common",
+          "SrcVersion": "3.3-1build2",
+          "Licenses": [
+            "sha256:e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51"
+          ]
+        },
+        {
+          "ID": "libsemanage2@3.3-1build2",
+          "Name": "libsemanage2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsemanage2@3.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libsemanage",
+            "UID": "c54bf7547a961e06",
+            "BOMRef": "pkg:deb/ubuntu/libsemanage2@3.3-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=e7b8fb26239aee64\u0026upstream=libsemanage"
+          },
+          "Version": "3.3-1build2",
+          "Arch": "amd64",
+          "SrcName": "libsemanage2",
+          "SrcVersion": "3.3-1build2",
+          "Licenses": [
+            "sha256:e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51"
+          ],
+          "DependsOn": [
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libbz2-1.0@1.0.8-5ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libselinux1@3.3-1build2",
+            "libsemanage-common@3.3-1build2",
+            "libsepol2@3.3-1build1"
+          ]
+        },
+        {
+          "ID": "libsepol2@3.3-1build1",
+          "Name": "libsepol2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsepol2@3.3-1build1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libsepol",
+            "UID": "a7234beb13b2a49b",
+            "BOMRef": "pkg:deb/ubuntu/libsepol2@3.3-1build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=eea29090784830a9\u0026upstream=libsepol"
+          },
+          "Version": "3.3-1build1",
+          "Arch": "amd64",
+          "SrcName": "libsepol2",
+          "SrcVersion": "3.3-1build1",
+          "Licenses": [
+            "sha256:34414ad829fcea0064729c14f1f900632bfa7d38061b13a9797eec320c372d9e"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libsmartcols1@2.37.2-4ubuntu3.6",
+          "Name": "libsmartcols1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsmartcols1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux",
+            "UID": "54e00d17ac4d7f7c",
+            "BOMRef": "pkg:deb/ubuntu/libsmartcols1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=90cab1f5d16b74b3\u0026upstream=util-linux"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "libsmartcols1",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libsqlite3-0@3.37.2-2ubuntu0.8",
+          "Name": "libsqlite3-0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsqlite3-0@3.37.2-2ubuntu0.8?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=sqlite3",
+            "UID": "e29279e1a8c21998",
+            "BOMRef": "pkg:deb/ubuntu/libsqlite3-0@3.37.2-2ubuntu0.8?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=58ab8da891373f8d\u0026upstream=sqlite3"
+          },
+          "Version": "3.37.2-2ubuntu0.8",
+          "Arch": "amd64",
+          "SrcName": "libsqlite3-0",
+          "SrcVersion": "3.37.2-2ubuntu0.8",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libss2@1.46.5-2ubuntu1.2",
+          "Name": "libss2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libss2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=e2fsprogs",
+            "UID": "7a8c25a1c553d5d7",
+            "BOMRef": "pkg:deb/ubuntu/libss2@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=e7403a4b93c5a049\u0026upstream=e2fsprogs"
+          },
+          "Version": "1.46.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "libss2",
+          "SrcVersion": "1.46.5-2ubuntu1.2",
+          "Licenses": [
+            "sha256:6f717a1464301a641ac17e7301f1a1b221da802e8edf8cf4bc963721d487b146"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcom-err2@1.46.5-2ubuntu1.2"
+          ]
+        },
+        {
+          "ID": "libssh-4@0.9.6-2ubuntu0.22.04.8",
+          "Name": "libssh-4",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libssh-4@0.9.6-2ubuntu0.22.04.8?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libssh",
+            "UID": "3db800c253952789",
+            "BOMRef": "pkg:deb/ubuntu/libssh-4@0.9.6-2ubuntu0.22.04.8?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=d26a87b9f9ac4c26\u0026upstream=libssh"
+          },
+          "Version": "0.9.6-2ubuntu0.22.04.8",
+          "Arch": "amd64",
+          "SrcName": "libssh-4",
+          "SrcVersion": "0.9.6-2ubuntu0.22.04.8",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "LGPL-2.1-only",
+            "LGPL-2.1+~OpenSSL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgssapi-krb5-2@1.19.2-2ubuntu0.10",
+            "libssl3@3.0.2-0ubuntu1.30",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "libssl3@3.0.2-0ubuntu1.30",
+          "Name": "libssl3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libssl3@3.0.2-0ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=openssl",
+            "UID": "1b2dcb950669086e",
+            "BOMRef": "pkg:deb/ubuntu/libssl3@3.0.2-0ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=7254989ce38d3392\u0026upstream=openssl"
+          },
+          "Version": "3.0.2-0ubuntu1.30",
+          "Arch": "amd64",
+          "SrcName": "libssl3",
+          "SrcVersion": "3.0.2-0ubuntu1.30",
+          "Licenses": [
+            "Apache-2.0",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "Artistic"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libstdc++6@12.3.0-1ubuntu1~22.04.3",
+          "Name": "libstdc++6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=gcc-12",
+            "UID": "b08da4414a339d72",
+            "BOMRef": "pkg:deb/ubuntu/libstdc%2B%2B6@12.3.0-1ubuntu1~22.04.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=cded315c8e1f8611\u0026upstream=gcc-12"
+          },
+          "Version": "12.3.0-1ubuntu1~22.04.3",
+          "Arch": "amd64",
+          "SrcName": "libstdc++6",
+          "SrcVersion": "12.3.0-1ubuntu1~22.04.3",
+          "Licenses": [
+            "sha256:da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3"
+          ],
+          "DependsOn": [
+            "gcc-12-base@12.3.0-1ubuntu1~22.04.3",
+            "libc6@2.35-0ubuntu3.18",
+            "libgcc-s1@12.3.0-1ubuntu1~22.04.3"
+          ]
+        },
+        {
+          "ID": "libsystemd0@249.11-0ubuntu3.23",
+          "Name": "libsystemd0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libsystemd0@249.11-0ubuntu3.23?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=systemd",
+            "UID": "ff360f0e12798001",
+            "BOMRef": "pkg:deb/ubuntu/libsystemd0@249.11-0ubuntu3.23?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=18a698bc0e2568d1\u0026upstream=systemd"
+          },
+          "Version": "249.11-0ubuntu3.23",
+          "Arch": "amd64",
+          "SrcName": "libsystemd0",
+          "SrcVersion": "249.11-0ubuntu3.23",
+          "Licenses": [
+            "CC0-1.0",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Expat",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libcap2@1:2.44-1ubuntu0.22.04.3",
+            "libgcrypt20@1.9.4-3ubuntu3.3",
+            "liblz4-1@1.9.3-2build2",
+            "liblzma5@5.2.5-2ubuntu1.2",
+            "libzstd1@1.4.8+dfsg-3build1"
+          ]
+        },
+        {
+          "ID": "libtasn1-6@4.18.0-4ubuntu0.2",
+          "Name": "libtasn1-6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libtasn1-6@4.18.0-4ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "2320b6c2e72ce14",
+            "BOMRef": "pkg:deb/ubuntu/libtasn1-6@4.18.0-4ubuntu0.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=811cafdf6749daef"
+          },
+          "Version": "4.18.0-4ubuntu0.2",
+          "Arch": "amd64",
+          "SrcName": "libtasn1-6",
+          "SrcVersion": "4.18.0-4ubuntu0.2",
+          "Licenses": [
+            "sha256:88a94e40a34bb28145805747cad4018e7eb976b5fd0bf2329dedf90088ebc6e4"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libtinfo6@6.3-2ubuntu0.3",
+          "Name": "libtinfo6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libtinfo6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=ncurses",
+            "UID": "65fa28dc5df1cfff",
+            "BOMRef": "pkg:deb/ubuntu/libtinfo6@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=513172a464850f4a\u0026upstream=ncurses"
+          },
+          "Version": "6.3-2ubuntu0.3",
+          "Arch": "amd64",
+          "SrcName": "libtinfo6",
+          "SrcVersion": "6.3-2ubuntu0.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libtirpc-common@1.3.2-2ubuntu0.1",
+          "Name": "libtirpc-common",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libtirpc-common@1.3.2-2ubuntu0.1?arch=all\u0026distro=ubuntu-22.04\u0026upstream=libtirpc",
+            "UID": "af1627ed040327f9",
+            "BOMRef": "pkg:deb/ubuntu/libtirpc-common@1.3.2-2ubuntu0.1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=4576c02af8864ccf\u0026upstream=libtirpc"
+          },
+          "Version": "1.3.2-2ubuntu0.1",
+          "Arch": "all",
+          "SrcName": "libtirpc-common",
+          "SrcVersion": "1.3.2-2ubuntu0.1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ]
+        },
+        {
+          "ID": "libtirpc3@1.3.2-2ubuntu0.1",
+          "Name": "libtirpc3",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libtirpc3@1.3.2-2ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libtirpc",
+            "UID": "bc44efe2a4a20adb",
+            "BOMRef": "pkg:deb/ubuntu/libtirpc3@1.3.2-2ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=abf07ed213ebbb75\u0026upstream=libtirpc"
+          },
+          "Version": "1.3.2-2ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "libtirpc3",
+          "SrcVersion": "1.3.2-2ubuntu0.1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libgssapi-krb5-2@1.19.2-2ubuntu0.10",
+            "libtirpc-common@1.3.2-2ubuntu0.1"
+          ]
+        },
+        {
+          "ID": "libudev1@249.11-0ubuntu3.23",
+          "Name": "libudev1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libudev1@249.11-0ubuntu3.23?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=systemd",
+            "UID": "cef79d4817445a43",
+            "BOMRef": "pkg:deb/ubuntu/libudev1@249.11-0ubuntu3.23?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=4dffddf0a3e51167\u0026upstream=systemd"
+          },
+          "Version": "249.11-0ubuntu3.23",
+          "Arch": "amd64",
+          "SrcName": "libudev1",
+          "SrcVersion": "249.11-0ubuntu3.23",
+          "Licenses": [
+            "CC0-1.0",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "Expat",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libunistring2@1.0-1",
+          "Name": "libunistring2",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libunistring2@1.0-1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libunistring",
+            "UID": "6286bda14ec587b6",
+            "BOMRef": "pkg:deb/ubuntu/libunistring2@1.0-1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=c87dbcc1c017e141\u0026upstream=libunistring"
+          },
+          "Version": "1.0-1",
+          "Arch": "amd64",
+          "SrcName": "libunistring2",
+          "SrcVersion": "1.0-1",
+          "Licenses": [
+            "GFDL-1.2-only",
+            "GFDL-1.2-or-later",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "FreeSoftware"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libuuid1@2.37.2-4ubuntu3.6",
+          "Name": "libuuid1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libuuid1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux",
+            "UID": "15ebad70baa7b40a",
+            "BOMRef": "pkg:deb/ubuntu/libuuid1@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=ad409e7998c4f51f\u0026upstream=util-linux"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "libuuid1",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libxxhash0@0.8.1-1",
+          "Name": "libxxhash0",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libxxhash0@0.8.1-1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=xxhash",
+            "UID": "68eb1867aff8346e",
+            "BOMRef": "pkg:deb/ubuntu/libxxhash0@0.8.1-1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=60926b9b99aa4161\u0026upstream=xxhash"
+          },
+          "Version": "0.8.1-1",
+          "Arch": "amd64",
+          "SrcName": "libxxhash0",
+          "SrcVersion": "0.8.1-1",
+          "Licenses": [
+            "BSD-2-Clause",
+            "GPL-2.0-only"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "libzstd1@1.4.8+dfsg-3build1",
+          "Name": "libzstd1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libzstd1@1.4.8%2Bdfsg-3build1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=libzstd",
+            "UID": "9d928a75830164f3",
+            "BOMRef": "pkg:deb/ubuntu/libzstd1@1.4.8%2Bdfsg-3build1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=8cb1b696b168a7f2\u0026upstream=libzstd"
+          },
+          "Version": "1.4.8+dfsg-3build1",
+          "Arch": "amd64",
+          "SrcName": "libzstd1",
+          "SrcVersion": "1.4.8+dfsg-3build1",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only",
+            "Zlib",
+            "Expat"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "locales@2.35-0ubuntu3.18",
+          "Name": "locales",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/locales@2.35-0ubuntu3.18?arch=all\u0026distro=ubuntu-22.04\u0026upstream=glibc",
+            "UID": "fc6460043ad89880",
+            "BOMRef": "pkg:deb/ubuntu/locales@2.35-0ubuntu3.18?arch=all\u0026distro=ubuntu-22.04\u0026package-id=76e9962bdfc326a1\u0026upstream=glibc"
+          },
+          "Version": "2.35-0ubuntu3.18",
+          "Arch": "all",
+          "SrcName": "locales",
+          "SrcVersion": "2.35-0ubuntu3.18",
+          "Licenses": [
+            "sha256:d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1",
+            "libc-bin@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "login@1:4.8.1-2ubuntu2.2",
+          "Name": "login",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/login@1:4.8.1-2ubuntu2.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=shadow",
+            "UID": "6207f7fd18f570e3",
+            "BOMRef": "pkg:deb/ubuntu/login@1%3A4.8.1-2ubuntu2.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=68cc9ec41d1850a8\u0026upstream=shadow"
+          },
+          "Version": "1:4.8.1-2ubuntu2.2",
+          "Arch": "amd64",
+          "SrcName": "login",
+          "SrcVersion": "1:4.8.1-2ubuntu2.2",
+          "Licenses": [
+            "sha256:56ca9c00cdef4d69b35d2013465c539eb9e09a80fec538d0f6dc91423dbaa1d3"
+          ],
+          "DependsOn": [
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1",
+            "libpam-modules@1.4.0-11ubuntu2.8",
+            "libpam-runtime@1.4.0-11ubuntu2.8",
+            "libpam0g@1.4.0-11ubuntu2.8"
+          ]
+        },
+        {
+          "ID": "logsave@1.46.5-2ubuntu1.2",
+          "Name": "logsave",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/logsave@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=e2fsprogs",
+            "UID": "d3110081059a7ef5",
+            "BOMRef": "pkg:deb/ubuntu/logsave@1.46.5-2ubuntu1.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=b755e2c93d2cf1fb\u0026upstream=e2fsprogs"
+          },
+          "Version": "1.46.5-2ubuntu1.2",
+          "Arch": "amd64",
+          "SrcName": "logsave",
+          "SrcVersion": "1.46.5-2ubuntu1.2",
+          "Licenses": [
+            "sha256:b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "lsb-base@11.1.0ubuntu4",
+          "Name": "lsb-base",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/lsb-base@11.1.0ubuntu4?arch=all\u0026distro=ubuntu-22.04\u0026upstream=lsb",
+            "UID": "86e55dd927c9914c",
+            "BOMRef": "pkg:deb/ubuntu/lsb-base@11.1.0ubuntu4?arch=all\u0026distro=ubuntu-22.04\u0026package-id=31d53883fb6aa7e0\u0026upstream=lsb"
+          },
+          "Version": "11.1.0ubuntu4",
+          "Arch": "all",
+          "SrcName": "lsb-base",
+          "SrcVersion": "11.1.0ubuntu4",
+          "Licenses": [
+            "BSD-3-Clause",
+            "GPL-2.0-only"
+          ]
+        },
+        {
+          "ID": "mawk@1.3.4.20200120-3",
+          "Name": "mawk",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/mawk@1.3.4.20200120-3?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "e1c2046874697960",
+            "BOMRef": "pkg:deb/ubuntu/mawk@1.3.4.20200120-3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=670b074f6c018f49"
+          },
+          "Version": "1.3.4.20200120-3",
+          "Arch": "amd64",
+          "SrcName": "mawk",
+          "SrcVersion": "1.3.4.20200120-3",
+          "Licenses": [
+            "sha256:74a10b02e3422fe1be9a5ae06568ea587592123505284dea9df65ab72d94d183"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        },
+        {
+          "ID": "mount@2.37.2-4ubuntu3.6",
+          "Name": "mount",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/mount@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=util-linux",
+            "UID": "6ace50e8859851bf",
+            "BOMRef": "pkg:deb/ubuntu/mount@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=a558d616bd5951ee\u0026upstream=util-linux"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "mount",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libblkid1@2.37.2-4ubuntu3.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libmount1@2.37.2-4ubuntu3.6",
+            "libselinux1@3.3-1build2",
+            "libsmartcols1@2.37.2-4ubuntu3.6"
+          ]
+        },
+        {
+          "ID": "ncurses-base@6.3-2ubuntu0.3",
+          "Name": "ncurses-base",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ncurses-base@6.3-2ubuntu0.3?arch=all\u0026distro=ubuntu-22.04\u0026upstream=ncurses",
+            "UID": "6eec17ffcd8ba182",
+            "BOMRef": "pkg:deb/ubuntu/ncurses-base@6.3-2ubuntu0.3?arch=all\u0026distro=ubuntu-22.04\u0026package-id=bbf0d2b05186a277\u0026upstream=ncurses"
+          },
+          "Version": "6.3-2ubuntu0.3",
+          "Arch": "all",
+          "SrcName": "ncurses-base",
+          "SrcVersion": "6.3-2ubuntu0.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ]
+        },
+        {
+          "ID": "ncurses-bin@6.3-2ubuntu0.3",
+          "Name": "ncurses-bin",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ncurses-bin@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=ncurses",
+            "UID": "1f234b14778e814e",
+            "BOMRef": "pkg:deb/ubuntu/ncurses-bin@6.3-2ubuntu0.3?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=c26f5d828818374d\u0026upstream=ncurses"
+          },
+          "Version": "6.3-2ubuntu0.3",
+          "Arch": "amd64",
+          "SrcName": "ncurses-bin",
+          "SrcVersion": "6.3-2ubuntu0.3",
+          "Licenses": [
+            "BSD-3-Clause",
+            "X11",
+            "MIT/X11"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libtinfo6@6.3-2ubuntu0.3"
+          ]
+        },
+        {
+          "ID": "openssl@3.0.2-0ubuntu1.30",
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/openssl@3.0.2-0ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "66a7e619eedfe794",
+            "BOMRef": "pkg:deb/ubuntu/openssl@3.0.2-0ubuntu1.30?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0f37fa75e6f4bf11"
+          },
+          "Version": "3.0.2-0ubuntu1.30",
+          "Arch": "amd64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.0.2-0ubuntu1.30",
+          "Licenses": [
+            "Apache-2.0",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "Artistic"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libssl3@3.0.2-0ubuntu1.30"
+          ]
+        },
+        {
+          "ID": "p11-kit@0.24.0-6ubuntu0.1",
+          "Name": "p11-kit",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/p11-kit@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "1aaca2707ad389d9",
+            "BOMRef": "pkg:deb/ubuntu/p11-kit@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=0edb716b733e0f31"
+          },
+          "Version": "0.24.0-6ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "p11-kit",
+          "SrcVersion": "0.24.0-6ubuntu0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "ISC",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "ISC+IBM",
+            "permissive-like-automake-output",
+            "same-as-rest-of-p11kit"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libp11-kit0@0.24.0-6ubuntu0.1",
+            "libtasn1-6@4.18.0-4ubuntu0.2",
+            "p11-kit-modules@0.24.0-6ubuntu0.1"
+          ]
+        },
+        {
+          "ID": "p11-kit-modules@0.24.0-6ubuntu0.1",
+          "Name": "p11-kit-modules",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/p11-kit-modules@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=p11-kit",
+            "UID": "82a9f3b17528c3e",
+            "BOMRef": "pkg:deb/ubuntu/p11-kit-modules@0.24.0-6ubuntu0.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=b834cfa31b61501e\u0026upstream=p11-kit"
+          },
+          "Version": "0.24.0-6ubuntu0.1",
+          "Arch": "amd64",
+          "SrcName": "p11-kit-modules",
+          "SrcVersion": "0.24.0-6ubuntu0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "ISC",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "ISC+IBM",
+            "permissive-like-automake-output",
+            "same-as-rest-of-p11kit"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libffi8@3.4.2-4",
+            "libp11-kit0@0.24.0-6ubuntu0.1",
+            "libtasn1-6@4.18.0-4ubuntu0.2"
+          ]
+        },
+        {
+          "ID": "passwd@1:4.8.1-2ubuntu2.2",
+          "Name": "passwd",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/passwd@1:4.8.1-2ubuntu2.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=shadow",
+            "UID": "afcc215ef02ca042",
+            "BOMRef": "pkg:deb/ubuntu/passwd@1%3A4.8.1-2ubuntu2.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=22f92f897fb7eb79\u0026upstream=shadow"
+          },
+          "Version": "1:4.8.1-2ubuntu2.2",
+          "Arch": "amd64",
+          "SrcName": "passwd",
+          "SrcVersion": "1:4.8.1-2ubuntu2.2",
+          "Licenses": [
+            "sha256:56ca9c00cdef4d69b35d2013465c539eb9e09a80fec538d0f6dc91423dbaa1d3"
+          ],
+          "DependsOn": [
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1",
+            "libpam-modules@1.4.0-11ubuntu2.8",
+            "libpam0g@1.4.0-11ubuntu2.8",
+            "libselinux1@3.3-1build2",
+            "libsemanage2@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "perl-base@5.34.0-3ubuntu1.10",
+          "Name": "perl-base",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/perl-base@5.34.0-3ubuntu1.10?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=perl",
+            "UID": "62e1b81cd7c1c26f",
+            "BOMRef": "pkg:deb/ubuntu/perl-base@5.34.0-3ubuntu1.10?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=daefc643494402ff\u0026upstream=perl"
+          },
+          "Version": "5.34.0-3ubuntu1.10",
+          "Arch": "amd64",
+          "SrcName": "perl-base",
+          "SrcVersion": "5.34.0-3ubuntu1.10",
+          "Licenses": [
+            "Artistic-2.0",
+            "Artistic-dist",
+            "BSD-3-Clause",
+            "GPL-1.0-only",
+            "GPL-1.0-or-later",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "Zlib",
+            "Artistic",
+            "BSD-3-clause-GENERIC",
+            "BSD-3-clause-with-weird-numbering",
+            "BSD-4-clause-POWERDOG",
+            "BZIP",
+            "DONT-CHANGE-THE-GPL",
+            "Expat",
+            "GPL-3+-WITH-BISON-EXCEPTION",
+            "HSIEH-BSD",
+            "HSIEH-DERIVATIVE",
+            "REGCOMP",
+            "REGCOMP,",
+            "RRA-KEEP-THIS-NOTICE",
+            "SDBM-PUBLIC-DOMAIN",
+            "TEXT-TABS",
+            "Unicode"
+          ],
+          "DependsOn": [
+            "dpkg@1.21.1ubuntu2.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libcrypt1@1:4.4.27-1"
+          ]
+        },
+        {
+          "ID": "pinentry-curses@1.1.1-1build2",
+          "Name": "pinentry-curses",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/pinentry-curses@1.1.1-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=pinentry",
+            "UID": "95f1f7aeafe0cc03",
+            "BOMRef": "pkg:deb/ubuntu/pinentry-curses@1.1.1-1build2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=6ad8e41d65ed09fe\u0026upstream=pinentry"
+          },
+          "Version": "1.1.1-1build2",
+          "Arch": "amd64",
+          "SrcName": "pinentry-curses",
+          "SrcVersion": "1.1.1-1build2",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "X11"
+          ],
+          "DependsOn": [
+            "libassuan0@2.5.5-1build1",
+            "libc6@2.35-0ubuntu3.18",
+            "libgpg-error0@1.43-3",
+            "libncursesw6@6.3-2ubuntu0.3",
+            "libtinfo6@6.3-2ubuntu0.3"
+          ]
+        },
+        {
+          "ID": "procps@2:3.3.17-6ubuntu2.1",
+          "Name": "procps",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/procps@2:3.3.17-6ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "1fbb6094db88e96a",
+            "BOMRef": "pkg:deb/ubuntu/procps@2%3A3.3.17-6ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=ff9bfccffd0891c4"
+          },
+          "Version": "2:3.3.17-6ubuntu2.1",
+          "Arch": "amd64",
+          "SrcName": "procps",
+          "SrcVersion": "2:3.3.17-6ubuntu2.1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later"
+          ],
+          "DependsOn": [
+            "init-system-helpers@1.62",
+            "libc6@2.35-0ubuntu3.18",
+            "libncurses6@6.3-2ubuntu0.3",
+            "libncursesw6@6.3-2ubuntu0.3",
+            "libprocps8@2:3.3.17-6ubuntu2.1",
+            "libtinfo6@6.3-2ubuntu0.3",
+            "lsb-base@11.1.0ubuntu4"
+          ]
+        },
+        {
+          "ID": "readline-common@8.1.2-1",
+          "Name": "readline-common",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/readline-common@8.1.2-1?arch=all\u0026distro=ubuntu-22.04\u0026upstream=readline",
+            "UID": "4f11aa735a020ccf",
+            "BOMRef": "pkg:deb/ubuntu/readline-common@8.1.2-1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=8ba9fe2bc2d94cb4\u0026upstream=readline"
+          },
+          "Version": "8.1.2-1",
+          "Arch": "all",
+          "SrcName": "readline-common",
+          "SrcVersion": "8.1.2-1",
+          "Licenses": [
+            "sha256:3a3174c995a17c797069650c273120b145bc26157eed25ad6bd1be18a25d1096"
+          ],
+          "DependsOn": [
+            "dpkg@1.21.1ubuntu2.6"
+          ]
+        },
+        {
+          "ID": "sed@4.8-1ubuntu2.1",
+          "Name": "sed",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/sed@4.8-1ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "6add1c0c4685d443",
+            "BOMRef": "pkg:deb/ubuntu/sed@4.8-1ubuntu2.1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=8753d28214e8d4ad"
+          },
+          "Version": "4.8-1ubuntu2.1",
+          "Arch": "amd64",
+          "SrcName": "sed",
+          "SrcVersion": "4.8-1ubuntu2.1",
+          "Licenses": [
+            "sha256:60886b6264e9531565ccf1e31a63cd9b23f0bf4bbd7053b46aa9e6ae7622d31d"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.1-1",
+            "libc6@2.35-0ubuntu3.18",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "sensible-utils@0.0.17",
+          "Name": "sensible-utils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/sensible-utils@0.0.17?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "6309884ca914f2cf",
+            "BOMRef": "pkg:deb/ubuntu/sensible-utils@0.0.17?arch=all\u0026distro=ubuntu-22.04\u0026package-id=23e7707bc4325234"
+          },
+          "Version": "0.0.17",
+          "Arch": "all",
+          "SrcName": "sensible-utils",
+          "SrcVersion": "0.0.17",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "All-permissive",
+            "configure",
+            "installsh"
+          ]
+        },
+        {
+          "ID": "sysvinit-utils@3.01-1ubuntu1",
+          "Name": "sysvinit-utils",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/sysvinit-utils@3.01-1ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=sysvinit",
+            "UID": "eb940f5a6f82ce8a",
+            "BOMRef": "pkg:deb/ubuntu/sysvinit-utils@3.01-1ubuntu1?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=3e80e70518888d34\u0026upstream=sysvinit"
+          },
+          "Version": "3.01-1ubuntu1",
+          "Arch": "amd64",
+          "SrcName": "sysvinit-utils",
+          "SrcVersion": "3.01-1ubuntu1",
+          "Licenses": [
+            "GPL-2.0-only",
+            "GPL-2.0-or-later"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "lsb-base@11.1.0ubuntu4"
+          ]
+        },
+        {
+          "ID": "tar@1.34+dfsg-1ubuntu0.1.22.04.6",
+          "Name": "tar",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/tar@1.34%2Bdfsg-1ubuntu0.1.22.04.6?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "30a1202926c4e98d",
+            "BOMRef": "pkg:deb/ubuntu/tar@1.34%2Bdfsg-1ubuntu0.1.22.04.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=30e65ea952ce57b4"
+          },
+          "Version": "1.34+dfsg-1ubuntu0.1.22.04.6",
+          "Arch": "amd64",
+          "SrcName": "tar",
+          "SrcVersion": "1.34+dfsg-1ubuntu0.1.22.04.6",
+          "Licenses": [
+            "sha256:5e07fa97dc98e502dc15d09d4c14647ec77509f949267a30d1341cadf84d629f"
+          ],
+          "DependsOn": [
+            "libacl1@2.3.1-1",
+            "libc6@2.35-0ubuntu3.18",
+            "libselinux1@3.3-1build2"
+          ]
+        },
+        {
+          "ID": "tzdata@2026e-0ubuntu0.22.04.1",
+          "Name": "tzdata",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/tzdata@2026e-0ubuntu0.22.04.1?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "e245ad317e980cc5",
+            "BOMRef": "pkg:deb/ubuntu/tzdata@2026e-0ubuntu0.22.04.1?arch=all\u0026distro=ubuntu-22.04\u0026package-id=1f10a4c264088763"
+          },
+          "Version": "2026e-0ubuntu0.22.04.1",
+          "Arch": "all",
+          "SrcName": "tzdata",
+          "SrcVersion": "2026e-0ubuntu0.22.04.1",
+          "Licenses": [
+            "sha256:a86faf1f08ae5f9f4274ec99cdbdd14e3332f28ce1561ba8121f6457e49d3fab"
+          ],
+          "DependsOn": [
+            "debconf@1.5.79ubuntu1"
+          ]
+        },
+        {
+          "ID": "ubuntu-keyring@2021.03.26",
+          "Name": "ubuntu-keyring",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ubuntu-keyring@2021.03.26?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "452f358a3af4ded6",
+            "BOMRef": "pkg:deb/ubuntu/ubuntu-keyring@2021.03.26?arch=all\u0026distro=ubuntu-22.04\u0026package-id=00e0cfbfc578a556"
+          },
+          "Version": "2021.03.26",
+          "Arch": "all",
+          "SrcName": "ubuntu-keyring",
+          "SrcVersion": "2021.03.26",
+          "Licenses": [
+            "sha256:191cdb1291b2fc3b9fdcd8648b16ab7f9e4f15b74dc5b30959a9fdcfb4782b6c"
+          ]
+        },
+        {
+          "ID": "ucf@3.0043",
+          "Name": "ucf",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ucf@3.0043?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "580f160765c00873",
+            "BOMRef": "pkg:deb/ubuntu/ucf@3.0043?arch=all\u0026distro=ubuntu-22.04\u0026package-id=a551ddb75788b6b7"
+          },
+          "Version": "3.0043",
+          "Arch": "all",
+          "SrcName": "ucf",
+          "SrcVersion": "3.0043",
+          "Licenses": [
+            "GPL-2.0-only"
+          ],
+          "DependsOn": [
+            "coreutils@8.32-4.1ubuntu1.4",
+            "debconf@1.5.79ubuntu1",
+            "sensible-utils@0.0.17"
+          ]
+        },
+        {
+          "ID": "usrmerge@25ubuntu2",
+          "Name": "usrmerge",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/usrmerge@25ubuntu2?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "a69adaefcb0d2b24",
+            "BOMRef": "pkg:deb/ubuntu/usrmerge@25ubuntu2?arch=all\u0026distro=ubuntu-22.04\u0026package-id=b6c4520366505ece"
+          },
+          "Version": "25ubuntu2",
+          "Arch": "all",
+          "SrcName": "usrmerge",
+          "SrcVersion": "25ubuntu2",
+          "Licenses": [
+            "sha256:8d802155eff627acf34a860d95a9ecc8263c84a94eccb891c5fc5fe62f0b6c92"
+          ],
+          "DependsOn": [
+            "perl-base@5.34.0-3ubuntu1.10"
+          ]
+        },
+        {
+          "ID": "util-linux@2.37.2-4ubuntu3.6",
+          "Name": "util-linux",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/util-linux@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "b9d7e27c17bb0717",
+            "BOMRef": "pkg:deb/ubuntu/util-linux@2.37.2-4ubuntu3.6?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=84e8e6c5c430bfb3"
+          },
+          "Version": "2.37.2-4ubuntu3.6",
+          "Arch": "amd64",
+          "SrcName": "util-linux",
+          "SrcVersion": "2.37.2-4ubuntu3.6",
+          "Licenses": [
+            "BSD-2-Clause",
+            "BSD-3-Clause",
+            "BSD-4-Clause",
+            "GPL-2.0-only",
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GPL-3.0-or-later",
+            "LGPL-2.0-only",
+            "LGPL-2.0-or-later",
+            "LGPL-2.1-only",
+            "LGPL-2.1-or-later",
+            "LGPL-3.0-only",
+            "LGPL-3.0-or-later",
+            "MIT",
+            "LGPL",
+            "public-domain"
+          ],
+          "DependsOn": [
+            "libaudit1@1:3.0.7-1ubuntu0.1",
+            "libblkid1@2.37.2-4ubuntu3.6",
+            "libc6@2.35-0ubuntu3.18",
+            "libcap-ng0@0.7.9-2.2build3",
+            "libcrypt1@1:4.4.27-1",
+            "libmount1@2.37.2-4ubuntu3.6",
+            "libpam0g@1.4.0-11ubuntu2.8",
+            "libselinux1@3.3-1build2",
+            "libsmartcols1@2.37.2-4ubuntu3.6",
+            "libsystemd0@249.11-0ubuntu3.23",
+            "libtinfo6@6.3-2ubuntu0.3",
+            "libudev1@249.11-0ubuntu3.23",
+            "libuuid1@2.37.2-4ubuntu3.6",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "wget@1.21.2-2ubuntu1.5",
+          "Name": "wget",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/wget@1.21.2-2ubuntu1.5?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "5733e45aeac21af3",
+            "BOMRef": "pkg:deb/ubuntu/wget@1.21.2-2ubuntu1.5?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=27ff26bcf0f7c747"
+          },
+          "Version": "1.21.2-2ubuntu1.5",
+          "Arch": "amd64",
+          "SrcName": "wget",
+          "SrcVersion": "1.21.2-2ubuntu1.5",
+          "Licenses": [
+            "sha256:c58cb5a2d94f35f0e9b0f1a038d48b73477aa12782ff17328c21d8a86f5f99d5"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18",
+            "libidn2-0@2.3.2-2build1",
+            "libpcre2-8-0@10.39-3ubuntu0.2",
+            "libpsl5@0.21.0-1.2build2",
+            "libssl3@3.0.2-0ubuntu1.30",
+            "libuuid1@2.37.2-4ubuntu3.6",
+            "zlib1g@1:1.2.11.dfsg-2ubuntu9.2"
+          ]
+        },
+        {
+          "ID": "zlib1g@1:1.2.11.dfsg-2ubuntu9.2",
+          "Name": "zlib1g",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/zlib1g@1:1.2.11.dfsg-2ubuntu9.2?arch=amd64\u0026distro=ubuntu-22.04\u0026upstream=zlib",
+            "UID": "411ffd9b83b3910e",
+            "BOMRef": "pkg:deb/ubuntu/zlib1g@1%3A1.2.11.dfsg-2ubuntu9.2?arch=amd64\u0026distro=ubuntu-22.04\u0026package-id=71b78199404b3fb7\u0026upstream=zlib"
+          },
+          "Version": "1:1.2.11.dfsg-2ubuntu9.2",
+          "Arch": "amd64",
+          "SrcName": "zlib1g",
+          "SrcVersion": "1:1.2.11.dfsg-2ubuntu9.2",
+          "Licenses": [
+            "Zlib"
+          ],
+          "DependsOn": [
+            "libc6@2.35-0ubuntu3.18"
+          ]
+        }
+      ]
+    },
+    {
+      "Target": "Java",
+      "Class": "lang-pkgs",
+      "Type": "jar",
+      "Packages": [
+        {
+          "ID": "ch.qos.logback:logback-classic:1.6.6",
+          "Name": "ch.qos.logback:logback-classic",
+          "Identifier": {
+            "PURL": "pkg:maven/ch.qos.logback/logback-classic@1.6.6",
+            "UID": "640233dcf41b8471",
+            "BOMRef": "pkg:maven/ch.qos.logback/logback-classic@1.6.6?package-id=962c3c83e7ea7f02"
+          },
+          "Version": "1.6.6",
+          "Licenses": [
+            "https://www.eclipse.org/legal/epl-v20.html, https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+          ]
+        },
+        {
+          "ID": "ch.qos.logback:logback-core:1.6.6",
+          "Name": "ch.qos.logback:logback-core",
+          "Identifier": {
+            "PURL": "pkg:maven/ch.qos.logback/logback-core@1.6.6",
+            "UID": "d636af9b64e30d61",
+            "BOMRef": "pkg:maven/ch.qos.logback/logback-core@1.6.6?package-id=618e07af3e95cd53"
+          },
+          "Version": "1.6.6",
+          "Licenses": [
+            "https://www.eclipse.org/legal/epl-v20.html, https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+          ]
+        },
+        {
+          "ID": "checker-qual:checker-qual:3.55.1",
+          "Name": "checker-qual:checker-qual",
+          "Identifier": {
+            "PURL": "pkg:maven/checker-qual/checker-qual@3.55.1",
+            "UID": "2aa404182df23564",
+            "BOMRef": "pkg:maven/checker-qual/checker-qual@3.55.1?package-id=e304afa37956f25b"
+          },
+          "Version": "3.55.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "com.fasterxml.jackson.core:jackson-annotations:2.21",
+          "Name": "com.fasterxml.jackson.core:jackson-annotations",
+          "Identifier": {
+            "PURL": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21",
+            "UID": "f2b58406230550a6",
+            "BOMRef": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=5ea4478d43db88b8"
+          },
+          "Version": "2.21",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "com.fasterxml:classmate:1.8.0",
+          "Name": "com.fasterxml:classmate",
+          "Identifier": {
+            "PURL": "pkg:maven/com.fasterxml/classmate@1.8.0",
+            "UID": "e925b65f73e6e2a6",
+            "BOMRef": "pkg:maven/com.fasterxml/classmate@1.8.0?package-id=2a165240cdc2c4fa"
+          },
+          "Version": "1.8.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "com.github.ben-manes.caffeine:caffeine:3.3.1",
+          "Name": "com.github.ben-manes.caffeine:caffeine",
+          "Identifier": {
+            "PURL": "pkg:maven/com.github.ben-manes.caffeine/caffeine@3.3.1",
+            "UID": "6aad46aebec72183",
+            "BOMRef": "pkg:maven/com.github.ben-manes.caffeine/caffeine@3.3.1?package-id=68abe1ba97ee0073"
+          },
+          "Version": "3.3.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "com.google.errorprone:error_prone_annotations:2.50.0",
+          "Name": "com.google.errorprone:error_prone_annotations",
+          "Identifier": {
+            "PURL": "pkg:maven/com.google.errorprone/error_prone_annotations@2.50.0",
+            "UID": "126ddae73fbeaa46",
+            "BOMRef": "pkg:maven/com.google.errorprone/error_prone_annotations@2.50.0?package-id=aaba6841caa6bfc4"
+          },
+          "Version": "2.50.0",
+          "Licenses": [
+            "\"Apache 2.0\";link=\"http://www.apache.org/licenses/LICENSE-2.0.txt\""
+          ]
+        },
+        {
+          "ID": "com.h2database:h2:2.5.252",
+          "Name": "com.h2database:h2",
+          "Identifier": {
+            "PURL": "pkg:maven/com.h2database/h2@2.5.252",
+            "UID": "8f1b631cb37f2c3a",
+            "BOMRef": "pkg:maven/com.h2database/h2@2.5.252?package-id=c587dee8f37bd8c0"
+          },
+          "Version": "2.5.252",
+          "Licenses": [
+            "https://h2database.com/html/license.html"
+          ]
+        },
+        {
+          "ID": "com.mysql:mysql-connector-j:26.10.0",
+          "Name": "com.mysql:mysql-connector-j",
+          "Identifier": {
+            "PURL": "pkg:maven/com.mysql/mysql-connector-j@26.10.0",
+            "UID": "e2c46aecaa4d57cf",
+            "BOMRef": "pkg:maven/com.mysql/mysql-connector-j@26.10.0?package-id=8ea479ac29ceb6ab"
+          },
+          "Version": "26.10.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "EPL-1.0",
+            "GPL-2.0-only",
+            "LGPL-2.1-only"
+          ]
+        },
+        {
+          "ID": "com.sun.istack:istack-commons-runtime:4.1.2",
+          "Name": "com.sun.istack:istack-commons-runtime",
+          "Identifier": {
+            "PURL": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2",
+            "UID": "cbad60be2515d935",
+            "BOMRef": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=7cae27d7ef115e19"
+          },
+          "Version": "4.1.2",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "com.zaxxer:HikariCP:7.1.0",
+          "Name": "com.zaxxer:HikariCP",
+          "Identifier": {
+            "PURL": "pkg:maven/com.zaxxer/HikariCP@7.1.0",
+            "UID": "5f444b6c8275bc5f",
+            "BOMRef": "pkg:maven/com.zaxxer/HikariCP@7.1.0?package-id=4f5b44c9156ae5b9"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "commons-logging:commons-logging:1.4.0",
+          "Name": "commons-logging:commons-logging",
+          "Identifier": {
+            "PURL": "pkg:maven/commons-logging/commons-logging@1.4.0",
+            "UID": "39afb2cfc7a44dcb",
+            "BOMRef": "pkg:maven/commons-logging/commons-logging@1.4.0?package-id=9c973ee038e3a9c5"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "io.micrometer:micrometer-commons:1.18.0",
+          "Name": "io.micrometer:micrometer-commons",
+          "Identifier": {
+            "PURL": "pkg:maven/io.micrometer/micrometer-commons@1.18.0",
+            "UID": "ab280ee7bd5755c8",
+            "BOMRef": "pkg:maven/io.micrometer/micrometer-commons@1.18.0?package-id=ba537c5ffe904548"
+          },
+          "Version": "1.18.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "io.micrometer:micrometer-core:1.18.0",
+          "Name": "io.micrometer:micrometer-core",
+          "Identifier": {
+            "PURL": "pkg:maven/io.micrometer/micrometer-core@1.18.0",
+            "UID": "b40c65cfc28ab235",
+            "BOMRef": "pkg:maven/io.micrometer/micrometer-core@1.18.0?package-id=8dcb8563720867ca"
+          },
+          "Version": "1.18.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "io.micrometer:micrometer-jakarta9:1.18.0",
+          "Name": "io.micrometer:micrometer-jakarta9",
+          "Identifier": {
+            "PURL": "pkg:maven/io.micrometer/micrometer-jakarta9@1.18.0",
+            "UID": "370bb3903e706dae",
+            "BOMRef": "pkg:maven/io.micrometer/micrometer-jakarta9@1.18.0?package-id=27992578c596c16e"
+          },
+          "Version": "1.18.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "io.micrometer:micrometer-observation:1.18.0",
+          "Name": "io.micrometer:micrometer-observation",
+          "Identifier": {
+            "PURL": "pkg:maven/io.micrometer/micrometer-observation@1.18.0",
+            "UID": "85eba180de26a1a3",
+            "BOMRef": "pkg:maven/io.micrometer/micrometer-observation@1.18.0?package-id=65a71feb25ac8f05"
+          },
+          "Version": "1.18.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "jakarta.activation:jakarta.activation-api:2.1.4",
+          "Name": "jakarta.activation:jakarta.activation-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+            "UID": "aa16959e04abf117",
+            "BOMRef": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?package-id=803f55eb377c5ef4"
+          },
+          "Version": "2.1.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "jakarta.annotation:jakarta.annotation-api:3.0.0",
+          "Name": "jakarta.annotation:jakarta.annotation-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0",
+            "UID": "516cb3ac33ead52f",
+            "BOMRef": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=41a1f9fbc166e9b5"
+          },
+          "Version": "3.0.0",
+          "Licenses": [
+            "https://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+          ]
+        },
+        {
+          "ID": "jakarta.inject:jakarta.inject-api:2.0.1",
+          "Name": "jakarta.inject:jakarta.inject-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1",
+            "UID": "363bd80538a0d4c3",
+            "BOMRef": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?package-id=f306784771bbea96"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "jakarta.persistence:jakarta.persistence-api:3.2.0",
+          "Name": "jakarta.persistence:jakarta.persistence-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.2.0",
+            "UID": "9a6170504460339c",
+            "BOMRef": "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.2.0?package-id=1e00e76505a8d302"
+          },
+          "Version": "3.2.0",
+          "Licenses": [
+            "http://www.eclipse.org/legal/epl-2.0, http://www.eclipse.org/org/documents/edl-v10.php"
+          ]
+        },
+        {
+          "ID": "jakarta.transaction:jakarta.transaction-api:2.0.1",
+          "Name": "jakarta.transaction:jakarta.transaction-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.transaction/jakarta.transaction-api@2.0.1",
+            "UID": "26ecabaeab45827b",
+            "BOMRef": "pkg:maven/jakarta.transaction/jakarta.transaction-api@2.0.1?package-id=0bb9e7f167b953fe"
+          },
+          "Version": "2.0.1",
+          "Licenses": [
+            "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html"
+          ]
+        },
+        {
+          "ID": "jakarta.validation:jakarta.validation-api:3.1.1",
+          "Name": "jakarta.validation:jakarta.validation-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1",
+            "UID": "3bc52dec01067bef",
+            "BOMRef": "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=c805f9ac5300fa95"
+          },
+          "Version": "3.1.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.5",
+          "Name": "jakarta.xml.bind:jakarta.xml.bind-api",
+          "Identifier": {
+            "PURL": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+            "UID": "8ab2e70e18f738d3",
+            "BOMRef": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5?package-id=7c3892ded4377639"
+          },
+          "Version": "4.0.5",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "javax.cache:cache-api:1.1.1",
+          "Name": "javax.cache:cache-api",
+          "Identifier": {
+            "PURL": "pkg:maven/javax.cache/cache-api@1.1.1",
+            "UID": "96e20a3bb6b2e508",
+            "BOMRef": "pkg:maven/javax.cache/cache-api@1.1.1?package-id=1a848c763b4e83de"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "jrt-fs:jrt-fs:17.0.21.1",
+          "Name": "jrt-fs:jrt-fs",
+          "Identifier": {
+            "PURL": "pkg:maven/jrt-fs/jrt-fs@17.0.21.1",
+            "UID": "8385e8207a24f034",
+            "BOMRef": "pkg:maven/jrt-fs/jrt-fs@17.0.21.1?package-id=dc9c5b920b122937"
+          },
+          "Version": "17.0.21.1"
+        },
+        {
+          "ID": "net.bytebuddy:byte-buddy:1.18.17",
+          "Name": "net.bytebuddy:byte-buddy",
+          "Identifier": {
+            "PURL": "pkg:maven/net.bytebuddy/byte-buddy@1.18.17",
+            "UID": "8ed6fd257a5d830e",
+            "BOMRef": "pkg:maven/net.bytebuddy/byte-buddy@1.18.17?package-id=55be88bca144210e"
+          },
+          "Version": "1.18.17",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.antlr:antlr4-runtime:4.13.2",
+          "Name": "org.antlr:antlr4-runtime",
+          "Identifier": {
+            "PURL": "pkg:maven/org.antlr/antlr4-runtime@4.13.2",
+            "UID": "91f5338e65e636ea",
+            "BOMRef": "pkg:maven/org.antlr/antlr4-runtime@4.13.2?package-id=020e1ef455e66705"
+          },
+          "Version": "4.13.2",
+          "Licenses": [
+            "https://www.antlr.org/license.html"
+          ]
+        },
+        {
+          "ID": "org.apache.logging.log4j:log4j-api:2.26.1",
+          "Name": "org.apache.logging.log4j:log4j-api",
+          "Identifier": {
+            "PURL": "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1",
+            "UID": "3c762110551e31ec",
+            "BOMRef": "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1?package-id=273500a1f122ad84"
+          },
+          "Version": "2.26.1",
+          "Licenses": [
+            "\"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+          ]
+        },
+        {
+          "ID": "org.apache.logging.log4j:log4j-to-slf4j:2.26.1",
+          "Name": "org.apache.logging.log4j:log4j-to-slf4j",
+          "Identifier": {
+            "PURL": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1",
+            "UID": "a3c453a7e857bb53",
+            "BOMRef": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1?package-id=e976f7b3b085b652"
+          },
+          "Version": "2.26.1",
+          "Licenses": [
+            "\"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+          ]
+        },
+        {
+          "ID": "org.apache.tomcat.embed:tomcat-embed-core:11.0.27",
+          "Name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "Identifier": {
+            "PURL": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.27",
+            "UID": "1e52fd4c9281a9b5",
+            "BOMRef": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.27?package-id=ac1a982320474d43"
+          },
+          "Version": "11.0.27",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.apache.tomcat.embed:tomcat-embed-el:11.0.27",
+          "Name": "org.apache.tomcat.embed:tomcat-embed-el",
+          "Identifier": {
+            "PURL": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.27",
+            "UID": "e3507d8d4018beb",
+            "BOMRef": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.27?package-id=7bf70f66481a502b"
+          },
+          "Version": "11.0.27",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.apache.tomcat.embed:tomcat-embed-websocket:11.0.27",
+          "Name": "org.apache.tomcat.embed:tomcat-embed-websocket",
+          "Identifier": {
+            "PURL": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.27",
+            "UID": "f3229fdcd5ba52b9",
+            "BOMRef": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.27?package-id=76fd9e5d5578c0a9"
+          },
+          "Version": "11.0.27",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.aspectj.weaver:aspectjweaver:1.9.27",
+          "Name": "org.aspectj.weaver:aspectjweaver",
+          "Identifier": {
+            "PURL": "pkg:maven/org.aspectj.weaver/aspectjweaver@1.9.27",
+            "UID": "20957525a6fdf003",
+            "BOMRef": "pkg:maven/org.aspectj.weaver/aspectjweaver@1.9.27?package-id=01e13b07f67ff546"
+          },
+          "Version": "1.9.27",
+          "Licenses": [
+            "sha256:4e2c7d9f5cc62bfe8ca3461be6fd659f744f508af1207bf5d633fd5f4270bb98"
+          ]
+        },
+        {
+          "ID": "org.attoparser:attoparser:2.0.10.RELEASE",
+          "Name": "org.attoparser:attoparser",
+          "Identifier": {
+            "PURL": "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE",
+            "UID": "f90dd68d2f8a2482",
+            "BOMRef": "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?package-id=8df26b434b537905"
+          },
+          "Version": "2.0.10.RELEASE",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.eclipse.angus:angus-activation:2.0.3",
+          "Name": "org.eclipse.angus:angus-activation",
+          "Identifier": {
+            "PURL": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+            "UID": "f9f4cffb34e75b34",
+            "BOMRef": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=8c683aae5247a748"
+          },
+          "Version": "2.0.3",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.glassfish.jaxb:jaxb-core:4.0.9",
+          "Name": "org.glassfish.jaxb:jaxb-core",
+          "Identifier": {
+            "PURL": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9",
+            "UID": "585534c6a910d657",
+            "BOMRef": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9?package-id=527009b692af1cc3"
+          },
+          "Version": "4.0.9",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.glassfish.jaxb:jaxb-runtime:4.0.9",
+          "Name": "org.glassfish.jaxb:jaxb-runtime",
+          "Identifier": {
+            "PURL": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9",
+            "UID": "75691f7faa4b082f",
+            "BOMRef": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9?package-id=2e07b81920fd4320"
+          },
+          "Version": "4.0.9",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.glassfish.jaxb:txw2:4.0.9",
+          "Name": "org.glassfish.jaxb:txw2",
+          "Identifier": {
+            "PURL": "pkg:maven/org.glassfish.jaxb/txw2@4.0.9",
+            "UID": "a012079491705ae7",
+            "BOMRef": "pkg:maven/org.glassfish.jaxb/txw2@4.0.9?package-id=9599cd53d9589f0e"
+          },
+          "Version": "4.0.9",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.hdrhistogram:HdrHistogram:2.2.2",
+          "Name": "org.hdrhistogram:HdrHistogram",
+          "Identifier": {
+            "PURL": "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.2",
+            "UID": "66f7ba1bdceff46b",
+            "BOMRef": "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.2?package-id=0bbab3e8192b12a3"
+          },
+          "Version": "2.2.2",
+          "Licenses": [
+            "http://creativecommons.org/publicdomain/zero/1.0/, https://opensource.org/licenses/BSD-2-Clause"
+          ]
+        },
+        {
+          "ID": "org.hibernate.models:hibernate-models:1.1.2",
+          "Name": "org.hibernate.models:hibernate-models",
+          "Identifier": {
+            "PURL": "pkg:maven/org.hibernate.models/hibernate-models@1.1.2",
+            "UID": "332fdf81a58922e3",
+            "BOMRef": "pkg:maven/org.hibernate.models/hibernate-models@1.1.2?package-id=380a3f1fdf8c0fa8"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.hibernate.validator:hibernate-validator:9.1.6.Final",
+          "Name": "org.hibernate.validator:hibernate-validator",
+          "Identifier": {
+            "PURL": "pkg:maven/org.hibernate.validator/hibernate-validator@9.1.6.Final",
+            "UID": "9cebeaf20bbe5281",
+            "BOMRef": "pkg:maven/org.hibernate.validator/hibernate-validator@9.1.6.Final?package-id=f803a0185f1a0d9a"
+          },
+          "Version": "9.1.6.Final",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.hibernate:hibernate-core:7.4.15.Final",
+          "Name": "org.hibernate:hibernate-core",
+          "Identifier": {
+            "PURL": "pkg:maven/org.hibernate/hibernate-core@7.4.15.Final",
+            "UID": "47e59bf86fe26524",
+            "BOMRef": "pkg:maven/org.hibernate/hibernate-core@7.4.15.Final?package-id=d65feb9b8ab8dcaa"
+          },
+          "Version": "7.4.15.Final",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.jboss.logging:jboss-logging:3.6.3.Final",
+          "Name": "org.jboss.logging:jboss-logging",
+          "Identifier": {
+            "PURL": "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final",
+            "UID": "a0f198ae0da1cea0",
+            "BOMRef": "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=6b4e024e4d3b45e4"
+          },
+          "Version": "3.6.3.Final",
+          "Licenses": [
+            "https://repository.jboss.org/licenses/apache-2.0.txt"
+          ]
+        },
+        {
+          "ID": "org.jspecify.jspecify:jspecify:1.0.1",
+          "Name": "org.jspecify.jspecify:jspecify",
+          "Identifier": {
+            "PURL": "pkg:maven/org.jspecify.jspecify/jspecify@1.0.1",
+            "UID": "a1bb66feafb6b5e3",
+            "BOMRef": "pkg:maven/org.jspecify.jspecify/jspecify@1.0.1?package-id=cedae626667efd78"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.postgresql:postgresql:42.7.14",
+          "Name": "org.postgresql:postgresql",
+          "Identifier": {
+            "PURL": "pkg:maven/org.postgresql/postgresql@42.7.14",
+            "UID": "4b4c314a01be1df0",
+            "BOMRef": "pkg:maven/org.postgresql/postgresql@42.7.14?package-id=ce4d7035459b7caf"
+          },
+          "Version": "42.7.14",
+          "Licenses": [
+            "BSD-2-Clause"
+          ]
+        },
+        {
+          "ID": "org.slf4j:jul-to-slf4j:2.0.20",
+          "Name": "org.slf4j:jul-to-slf4j",
+          "Identifier": {
+            "PURL": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20",
+            "UID": "16f3ef51a883c159",
+            "BOMRef": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20?package-id=f3b69a5cf0f831ab"
+          },
+          "Version": "2.0.20",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "org.slf4j:slf4j-api:2.0.20",
+          "Name": "org.slf4j:slf4j-api",
+          "Identifier": {
+            "PURL": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+            "UID": "f254f6c9dc8c17ae",
+            "BOMRef": "pkg:maven/org.slf4j/slf4j-api@2.0.20?package-id=ab987973da8f7e86"
+          },
+          "Version": "2.0.20",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "org.springframework.boot.loader.launch.JarLauncher:app:4.0.0-SNAPSHOT",
+          "Name": "org.springframework.boot.loader.launch.JarLauncher:app",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.boot.loader.launch.JarLauncher/app@4.0.0-SNAPSHOT",
+            "UID": "ef562c30dc728c8c",
+            "BOMRef": "pkg:maven/org.springframework.boot.loader.launch.JarLauncher/app@4.0.0-SNAPSHOT?package-id=b7a3ff36852fa862"
+          },
+          "Version": "4.0.0-SNAPSHOT",
+          "DependsOn": [
+            "ch.qos.logback:logback-classic:1.6.6",
+            "ch.qos.logback:logback-core:1.6.6",
+            "checker-qual:checker-qual:3.55.1",
+            "com.fasterxml.jackson.core:jackson-annotations:2.21",
+            "com.fasterxml:classmate:1.8.0",
+            "com.github.ben-manes.caffeine:caffeine:3.3.1",
+            "com.google.errorprone:error_prone_annotations:2.50.0",
+            "com.h2database:h2:2.5.252",
+            "com.mysql:mysql-connector-j:26.10.0",
+            "com.sun.istack:istack-commons-runtime:4.1.2",
+            "com.zaxxer:HikariCP:7.1.0",
+            "commons-logging:commons-logging:1.4.0",
+            "io.micrometer:micrometer-commons:1.18.0",
+            "io.micrometer:micrometer-core:1.18.0",
+            "io.micrometer:micrometer-jakarta9:1.18.0",
+            "io.micrometer:micrometer-observation:1.18.0",
+            "jakarta.activation:jakarta.activation-api:2.1.4",
+            "jakarta.annotation:jakarta.annotation-api:3.0.0",
+            "jakarta.inject:jakarta.inject-api:2.0.1",
+            "jakarta.persistence:jakarta.persistence-api:3.2.0",
+            "jakarta.transaction:jakarta.transaction-api:2.0.1",
+            "jakarta.validation:jakarta.validation-api:3.1.1",
+            "jakarta.xml.bind:jakarta.xml.bind-api:4.0.5",
+            "javax.cache:cache-api:1.1.1",
+            "net.bytebuddy:byte-buddy:1.18.17",
+            "org.antlr:antlr4-runtime:4.13.2",
+            "org.apache.logging.log4j:log4j-api:2.26.1",
+            "org.apache.logging.log4j:log4j-to-slf4j:2.26.1",
+            "org.apache.tomcat.embed:tomcat-embed-core:11.0.27",
+            "org.apache.tomcat.embed:tomcat-embed-el:11.0.27",
+            "org.apache.tomcat.embed:tomcat-embed-websocket:11.0.27",
+            "org.aspectj.weaver:aspectjweaver:1.9.27",
+            "org.attoparser:attoparser:2.0.10.RELEASE",
+            "org.eclipse.angus:angus-activation:2.0.3",
+            "org.glassfish.jaxb:jaxb-core:4.0.9",
+            "org.glassfish.jaxb:jaxb-runtime:4.0.9",
+            "org.glassfish.jaxb:txw2:4.0.9",
+            "org.hdrhistogram:HdrHistogram:2.2.2",
+            "org.hibernate.models:hibernate-models:1.1.2",
+            "org.hibernate.validator:hibernate-validator:9.1.6.Final",
+            "org.hibernate:hibernate-core:7.4.15.Final",
+            "org.jboss.logging:jboss-logging:3.6.3.Final",
+            "org.jspecify.jspecify:jspecify:1.0.1",
+            "org.postgresql:postgresql:42.7.14",
+            "org.slf4j:jul-to-slf4j:2.0.20",
+            "org.slf4j:slf4j-api:2.0.20",
+            "org.springframework.boot:spring-boot-actuator-autoconfigure:4.2.0",
+            "org.springframework.boot:spring-boot-actuator:4.2.0",
+            "org.springframework.boot:spring-boot-autoconfigure:4.2.0",
+            "org.springframework.boot:spring-boot:4.2.0",
+            "org.springframework.data:spring-data-commons:4.2.0",
+            "org.springframework.data:spring-data-jpa:4.2.0",
+            "org.springframework.samples:spring-petclinic:4.0.0-SNAPSHOT",
+            "org.springframework:spring-aop:7.1.0",
+            "org.springframework:spring-aspects:7.1.0",
+            "org.springframework:spring-beans:7.1.0",
+            "org.springframework:spring-context-support:7.1.0",
+            "org.springframework:spring-context:7.1.0",
+            "org.springframework:spring-core:7.1.0",
+            "org.springframework:spring-expression:7.1.0",
+            "org.springframework:spring-jdbc:7.1.0",
+            "org.springframework:spring-orm:7.1.0",
+            "org.springframework:spring-tx:7.1.0",
+            "org.springframework:spring-web:7.1.0",
+            "org.springframework:spring-webmvc:7.1.0",
+            "org.unbescape:unbescape:1.1.8.RELEASE",
+            "org.webjars.npm:bootstrap:5.3.9",
+            "org.webjars:webjars-locator-lite:1.1.5",
+            "org.yaml:snakeyaml:2.7",
+            "spring-boot-cache:spring-boot-cache:4.2.0",
+            "spring-boot-data-commons:spring-boot-data-commons:4.2.0",
+            "spring-boot-data-jpa:spring-boot-data-jpa:4.2.0",
+            "spring-boot-health:spring-boot-health:4.2.0",
+            "spring-boot-hibernate:spring-boot-hibernate:4.2.0",
+            "spring-boot-http-converter:spring-boot-http-converter:4.2.0",
+            "spring-boot-jackson:spring-boot-jackson:4.2.0",
+            "spring-boot-jarmode-tools:spring-boot-jarmode-tools:4.2.0",
+            "spring-boot-jdbc:spring-boot-jdbc:4.2.0",
+            "spring-boot-jpa:spring-boot-jpa:4.2.0",
+            "spring-boot-micrometer-metrics:spring-boot-micrometer-metrics:4.2.0",
+            "spring-boot-micrometer-observation:spring-boot-micrometer-observation:4.2.0",
+            "spring-boot-persistence:spring-boot-persistence:4.2.0",
+            "spring-boot-servlet:spring-boot-servlet:4.2.0",
+            "spring-boot-sql:spring-boot-sql:4.2.0",
+            "spring-boot-thymeleaf:spring-boot-thymeleaf:4.2.0",
+            "spring-boot-tomcat:spring-boot-tomcat:4.2.0",
+            "spring-boot-transaction:spring-boot-transaction:4.2.0",
+            "spring-boot-validation:spring-boot-validation:4.2.0",
+            "spring-boot-web-server:spring-boot-web-server:4.2.0",
+            "spring-boot-webmvc:spring-boot-webmvc:4.2.0",
+            "thymeleaf-spring6:thymeleaf-spring6:3.1.7.RELEASE",
+            "thymeleaf:thymeleaf:3.1.7.RELEASE",
+            "tools.jackson.core:jackson-core:3.1.8",
+            "tools.jackson.core:jackson-databind:3.1.8"
+          ]
+        },
+        {
+          "ID": "org.springframework.boot:spring-boot:4.2.0",
+          "Name": "org.springframework.boot:spring-boot",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.boot/spring-boot@4.2.0",
+            "UID": "f50a91d1b54b9244",
+            "BOMRef": "pkg:maven/org.springframework.boot/spring-boot@4.2.0?package-id=d89c575c5872caf9"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.boot:spring-boot-actuator:4.2.0",
+          "Name": "org.springframework.boot:spring-boot-actuator",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.boot/spring-boot-actuator@4.2.0",
+            "UID": "b1f7afb471c85be",
+            "BOMRef": "pkg:maven/org.springframework.boot/spring-boot-actuator@4.2.0?package-id=d5606eedd4a2fdb2"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.boot:spring-boot-actuator-autoconfigure:4.2.0",
+          "Name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.boot/spring-boot-actuator-autoconfigure@4.2.0",
+            "UID": "70cd5c4dd2038d02",
+            "BOMRef": "pkg:maven/org.springframework.boot/spring-boot-actuator-autoconfigure@4.2.0?package-id=3c00674f0deb18fe"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.boot:spring-boot-autoconfigure:4.2.0",
+          "Name": "org.springframework.boot:spring-boot-autoconfigure",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.0",
+            "UID": "c2befd7415ab5157",
+            "BOMRef": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.0?package-id=1f9dda3ccee1a17a"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.data:spring-data-commons:4.2.0",
+          "Name": "org.springframework.data:spring-data-commons",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.data/spring-data-commons@4.2.0",
+            "UID": "4216e40c21beb884",
+            "BOMRef": "pkg:maven/org.springframework.data/spring-data-commons@4.2.0?package-id=4dda0712caecb06f"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.data:spring-data-jpa:4.2.0",
+          "Name": "org.springframework.data:spring-data-jpa",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.data/spring-data-jpa@4.2.0",
+            "UID": "9dc6b4d62ba90975",
+            "BOMRef": "pkg:maven/org.springframework.data/spring-data-jpa@4.2.0?package-id=495b3e4e7b540824"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework.samples:spring-petclinic:4.0.0-SNAPSHOT",
+          "Name": "org.springframework.samples:spring-petclinic",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+            "UID": "8bc7b56886b847a8",
+            "BOMRef": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT?package-id=118f9d10d2e1170b"
+          },
+          "Version": "4.0.0-SNAPSHOT",
+          "Licenses": [
+            "Apache License, Version 2.0"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-aop:7.1.0",
+          "Name": "org.springframework:spring-aop",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-aop@7.1.0",
+            "UID": "d69bb3232e2d9135",
+            "BOMRef": "pkg:maven/org.springframework/spring-aop@7.1.0?package-id=c3bf51b9357aaf8a"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-aspects:7.1.0",
+          "Name": "org.springframework:spring-aspects",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-aspects@7.1.0",
+            "UID": "2ec26a928a77f4a6",
+            "BOMRef": "pkg:maven/org.springframework/spring-aspects@7.1.0?package-id=770b2ea032b345ce"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-beans:7.1.0",
+          "Name": "org.springframework:spring-beans",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-beans@7.1.0",
+            "UID": "e50216980b408ce7",
+            "BOMRef": "pkg:maven/org.springframework/spring-beans@7.1.0?package-id=7d2dd3b36f415026"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-context:7.1.0",
+          "Name": "org.springframework:spring-context",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-context@7.1.0",
+            "UID": "71f6ca7b4b7471ca",
+            "BOMRef": "pkg:maven/org.springframework/spring-context@7.1.0?package-id=d2bb9279ae2163c0"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-context-support:7.1.0",
+          "Name": "org.springframework:spring-context-support",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-context-support@7.1.0",
+            "UID": "8fdfea2df53ef2c8",
+            "BOMRef": "pkg:maven/org.springframework/spring-context-support@7.1.0?package-id=f58ba29f076dea9d"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-core:7.1.0",
+          "Name": "org.springframework:spring-core",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-core@7.1.0",
+            "UID": "1f9a34b8f8f13610",
+            "BOMRef": "pkg:maven/org.springframework/spring-core@7.1.0?package-id=b4b3ffaecf402740"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-expression:7.1.0",
+          "Name": "org.springframework:spring-expression",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-expression@7.1.0",
+            "UID": "6a27ea8ea315d419",
+            "BOMRef": "pkg:maven/org.springframework/spring-expression@7.1.0?package-id=4a1737e889ea8522"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-jdbc:7.1.0",
+          "Name": "org.springframework:spring-jdbc",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-jdbc@7.1.0",
+            "UID": "39955c99762dcd23",
+            "BOMRef": "pkg:maven/org.springframework/spring-jdbc@7.1.0?package-id=2ee9fb61b3609b18"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-orm:7.1.0",
+          "Name": "org.springframework:spring-orm",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-orm@7.1.0",
+            "UID": "b76ae8125e350516",
+            "BOMRef": "pkg:maven/org.springframework/spring-orm@7.1.0?package-id=8ffa6a725590057e"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-tx:7.1.0",
+          "Name": "org.springframework:spring-tx",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-tx@7.1.0",
+            "UID": "9f4591780ef4c0ab",
+            "BOMRef": "pkg:maven/org.springframework/spring-tx@7.1.0?package-id=f348bbb7ee662ccf"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-web:7.1.0",
+          "Name": "org.springframework:spring-web",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-web@7.1.0",
+            "UID": "7bca1e8bf4ea6847",
+            "BOMRef": "pkg:maven/org.springframework/spring-web@7.1.0?package-id=58dbd1065b87305d"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.springframework:spring-webmvc:7.1.0",
+          "Name": "org.springframework:spring-webmvc",
+          "Identifier": {
+            "PURL": "pkg:maven/org.springframework/spring-webmvc@7.1.0",
+            "UID": "fd3cfc1d5138654d",
+            "BOMRef": "pkg:maven/org.springframework/spring-webmvc@7.1.0?package-id=61f782fcd756443d"
+          },
+          "Version": "7.1.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "org.unbescape:unbescape:1.1.8.RELEASE",
+          "Name": "org.unbescape:unbescape",
+          "Identifier": {
+            "PURL": "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE",
+            "UID": "e9f0c3d8f4993841",
+            "BOMRef": "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE?package-id=7eb1833dfc8764e4"
+          },
+          "Version": "1.1.8.RELEASE",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "org.webjars.npm:bootstrap:5.3.9",
+          "Name": "org.webjars.npm:bootstrap",
+          "Identifier": {
+            "PURL": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+            "UID": "e904e1012eeb8c67",
+            "BOMRef": "pkg:maven/org.webjars.npm/bootstrap@5.3.9?package-id=fef62c31433ed2c9"
+          },
+          "Version": "5.3.9",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "org.webjars:webjars-locator-lite:1.1.5",
+          "Name": "org.webjars:webjars-locator-lite",
+          "Identifier": {
+            "PURL": "pkg:maven/org.webjars/webjars-locator-lite@1.1.5",
+            "UID": "7dbfb1dce00350bd",
+            "BOMRef": "pkg:maven/org.webjars/webjars-locator-lite@1.1.5?package-id=edd82dc6a0fe6321"
+          },
+          "Version": "1.1.5",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "org.yaml:snakeyaml:2.7",
+          "Name": "org.yaml:snakeyaml",
+          "Identifier": {
+            "PURL": "pkg:maven/org.yaml/snakeyaml@2.7",
+            "UID": "acc56dfea5ef4fc4",
+            "BOMRef": "pkg:maven/org.yaml/snakeyaml@2.7?package-id=97cd2f03f5a3fece"
+          },
+          "Version": "2.7",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-cache:spring-boot-cache:4.2.0",
+          "Name": "spring-boot-cache:spring-boot-cache",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-cache/spring-boot-cache@4.2.0",
+            "UID": "9f4d1d3997160089",
+            "BOMRef": "pkg:maven/spring-boot-cache/spring-boot-cache@4.2.0?package-id=c0242a219b4d0c68"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-data-commons:spring-boot-data-commons:4.2.0",
+          "Name": "spring-boot-data-commons:spring-boot-data-commons",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-data-commons/spring-boot-data-commons@4.2.0",
+            "UID": "1a7928f82e2a40f2",
+            "BOMRef": "pkg:maven/spring-boot-data-commons/spring-boot-data-commons@4.2.0?package-id=c60a7b0aafb5d63d"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-data-jpa:spring-boot-data-jpa:4.2.0",
+          "Name": "spring-boot-data-jpa:spring-boot-data-jpa",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-data-jpa/spring-boot-data-jpa@4.2.0",
+            "UID": "f9dff41cff5e7394",
+            "BOMRef": "pkg:maven/spring-boot-data-jpa/spring-boot-data-jpa@4.2.0?package-id=8a71c2c5459e649c"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-health:spring-boot-health:4.2.0",
+          "Name": "spring-boot-health:spring-boot-health",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-health/spring-boot-health@4.2.0",
+            "UID": "e1e7b5f223fccb92",
+            "BOMRef": "pkg:maven/spring-boot-health/spring-boot-health@4.2.0?package-id=75d5acc811897e2f"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-hibernate:spring-boot-hibernate:4.2.0",
+          "Name": "spring-boot-hibernate:spring-boot-hibernate",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-hibernate/spring-boot-hibernate@4.2.0",
+            "UID": "a93fc95384230708",
+            "BOMRef": "pkg:maven/spring-boot-hibernate/spring-boot-hibernate@4.2.0?package-id=e71ba2a642b4c9a2"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-http-converter:spring-boot-http-converter:4.2.0",
+          "Name": "spring-boot-http-converter:spring-boot-http-converter",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.2.0",
+            "UID": "8606a40caaefdf5",
+            "BOMRef": "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.2.0?package-id=d1d3b19182ab69f5"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-jackson:spring-boot-jackson:4.2.0",
+          "Name": "spring-boot-jackson:spring-boot-jackson",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.2.0",
+            "UID": "46db602b394a2da5",
+            "BOMRef": "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.2.0?package-id=61fd261c0ddd0bfc"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-jarmode-tools:spring-boot-jarmode-tools:4.2.0",
+          "Name": "spring-boot-jarmode-tools:spring-boot-jarmode-tools",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.2.0",
+            "UID": "fea753629e13c16f",
+            "BOMRef": "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.2.0?package-id=e5bcbfe13357d528"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-jdbc:spring-boot-jdbc:4.2.0",
+          "Name": "spring-boot-jdbc:spring-boot-jdbc",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-jdbc/spring-boot-jdbc@4.2.0",
+            "UID": "ede36ba593838625",
+            "BOMRef": "pkg:maven/spring-boot-jdbc/spring-boot-jdbc@4.2.0?package-id=52c712aa8af3f324"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-jpa:spring-boot-jpa:4.2.0",
+          "Name": "spring-boot-jpa:spring-boot-jpa",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-jpa/spring-boot-jpa@4.2.0",
+            "UID": "a039e8bd1cfecd75",
+            "BOMRef": "pkg:maven/spring-boot-jpa/spring-boot-jpa@4.2.0?package-id=2d63f1d1938dddc8"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-micrometer-metrics:spring-boot-micrometer-metrics:4.2.0",
+          "Name": "spring-boot-micrometer-metrics:spring-boot-micrometer-metrics",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-micrometer-metrics/spring-boot-micrometer-metrics@4.2.0",
+            "UID": "81508d3dbc4e0bf7",
+            "BOMRef": "pkg:maven/spring-boot-micrometer-metrics/spring-boot-micrometer-metrics@4.2.0?package-id=458efa2d5a078058"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-micrometer-observation:spring-boot-micrometer-observation:4.2.0",
+          "Name": "spring-boot-micrometer-observation:spring-boot-micrometer-observation",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-micrometer-observation/spring-boot-micrometer-observation@4.2.0",
+            "UID": "6880c3ca778cbc15",
+            "BOMRef": "pkg:maven/spring-boot-micrometer-observation/spring-boot-micrometer-observation@4.2.0?package-id=a63182631b71b7cf"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-persistence:spring-boot-persistence:4.2.0",
+          "Name": "spring-boot-persistence:spring-boot-persistence",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-persistence/spring-boot-persistence@4.2.0",
+            "UID": "cca50267c92824d2",
+            "BOMRef": "pkg:maven/spring-boot-persistence/spring-boot-persistence@4.2.0?package-id=2bb7de4c09cfe539"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-servlet:spring-boot-servlet:4.2.0",
+          "Name": "spring-boot-servlet:spring-boot-servlet",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.2.0",
+            "UID": "8f66cf5b16cf53f8",
+            "BOMRef": "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.2.0?package-id=c0fad56b35b61051"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-sql:spring-boot-sql:4.2.0",
+          "Name": "spring-boot-sql:spring-boot-sql",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-sql/spring-boot-sql@4.2.0",
+            "UID": "d4409ab40c1d2574",
+            "BOMRef": "pkg:maven/spring-boot-sql/spring-boot-sql@4.2.0?package-id=56d5c171e0a23650"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-thymeleaf:spring-boot-thymeleaf:4.2.0",
+          "Name": "spring-boot-thymeleaf:spring-boot-thymeleaf",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-thymeleaf/spring-boot-thymeleaf@4.2.0",
+            "UID": "62e907de03d47ea8",
+            "BOMRef": "pkg:maven/spring-boot-thymeleaf/spring-boot-thymeleaf@4.2.0?package-id=a47680ec60124b2a"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-tomcat:spring-boot-tomcat:4.2.0",
+          "Name": "spring-boot-tomcat:spring-boot-tomcat",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.2.0",
+            "UID": "7f8c7f5ee541e076",
+            "BOMRef": "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.2.0?package-id=a0919fb6bce6646b"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-transaction:spring-boot-transaction:4.2.0",
+          "Name": "spring-boot-transaction:spring-boot-transaction",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-transaction/spring-boot-transaction@4.2.0",
+            "UID": "3145b56bda0a7f45",
+            "BOMRef": "pkg:maven/spring-boot-transaction/spring-boot-transaction@4.2.0?package-id=202c4c923b83111a"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-validation:spring-boot-validation:4.2.0",
+          "Name": "spring-boot-validation:spring-boot-validation",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-validation/spring-boot-validation@4.2.0",
+            "UID": "3d3b70b70078b828",
+            "BOMRef": "pkg:maven/spring-boot-validation/spring-boot-validation@4.2.0?package-id=4240ceff988e7ed9"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-web-server:spring-boot-web-server:4.2.0",
+          "Name": "spring-boot-web-server:spring-boot-web-server",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.2.0",
+            "UID": "7239f80cf330db61",
+            "BOMRef": "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.2.0?package-id=b5152ba63eb1c52a"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "spring-boot-webmvc:spring-boot-webmvc:4.2.0",
+          "Name": "spring-boot-webmvc:spring-boot-webmvc",
+          "Identifier": {
+            "PURL": "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.2.0",
+            "UID": "5490d769528f06df",
+            "BOMRef": "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.2.0?package-id=f5868b9324f147d3"
+          },
+          "Version": "4.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "thymeleaf-spring6:thymeleaf-spring6:3.1.7.RELEASE",
+          "Name": "thymeleaf-spring6:thymeleaf-spring6",
+          "Identifier": {
+            "PURL": "pkg:maven/thymeleaf-spring6/thymeleaf-spring6@3.1.7.RELEASE",
+            "UID": "89432b1972b9af01",
+            "BOMRef": "pkg:maven/thymeleaf-spring6/thymeleaf-spring6@3.1.7.RELEASE?package-id=711e72d6a9f946ad"
+          },
+          "Version": "3.1.7.RELEASE",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "thymeleaf:thymeleaf:3.1.7.RELEASE",
+          "Name": "thymeleaf:thymeleaf",
+          "Identifier": {
+            "PURL": "pkg:maven/thymeleaf/thymeleaf@3.1.7.RELEASE",
+            "UID": "5bd4967801b63218",
+            "BOMRef": "pkg:maven/thymeleaf/thymeleaf@3.1.7.RELEASE?package-id=ee48d4cdeb30e475"
+          },
+          "Version": "3.1.7.RELEASE"
+        },
+        {
+          "ID": "tools.jackson.core:jackson-core:3.1.8",
+          "Name": "tools.jackson.core:jackson-core",
+          "Identifier": {
+            "PURL": "pkg:maven/tools.jackson.core/jackson-core@3.1.8",
+            "UID": "eede1b01b809ed58",
+            "BOMRef": "pkg:maven/tools.jackson.core/jackson-core@3.1.8?package-id=b8f9dbbe34ea13cf"
+          },
+          "Version": "3.1.8",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "ID": "tools.jackson.core:jackson-databind:3.1.8",
+          "Name": "tools.jackson.core:jackson-databind",
+          "Identifier": {
+            "PURL": "pkg:maven/tools.jackson.core/jackson-databind@3.1.8",
+            "UID": "4bde68e4853e7156",
+            "BOMRef": "pkg:maven/tools.jackson.core/jackson-databind@3.1.8?package-id=ed7d3a6fe03789b8"
+          },
+          "Version": "3.1.8",
+          "Licenses": [
+            "Apache-2.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

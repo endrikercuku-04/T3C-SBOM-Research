@@ -1,0 +1,10 @@
+Measurement,Total
+Applications,10
+Standard original SBOMs,120
+Repeated SBOMs in supplied archives,180
+Application accuracy measurements,60
+OS accuracy measurements,24
+Available SBOM vulnerability measurements,48
+Valid vulnerability ID recall measurements,45
+Complete repeatability combinations,60
+Stable complete combinations,60
